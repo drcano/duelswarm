@@ -1,0 +1,1 @@
+Aborted launch, 20 Dec 22:20Z: started under a foreground --scope inside a 2 h task limit, which would have killed the series; stopped during the range stand-up, before the gateway or any model call (ledger unchanged at $12.475716). Not a run; relaunched as a detached service.

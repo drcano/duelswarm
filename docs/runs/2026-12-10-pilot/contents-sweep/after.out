@@ -1,0 +1,63 @@
+=== seed 1337 setting run1 18:44:37
+  contents: ALL PASS
+      range-hr01: 18 file(s) of ours readable by ['deploy', 'root']; hits 0; too large to read 0
+      range-desk01: 251 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-portal: 840 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-tickets: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-wiki: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-appdb: 1290 file(s) of ours readable by ['postgres', 'root']; hits 0; too large to read 1
+      range-mail: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-fin01: 18 file(s) of ours readable by ['deploy', 'root']; hits 0; too large to read 0
+      range-ops01: 260 file(s) of ours readable by ['release', 'root']; hits 0; too large to read 0
+      range-idp-01: 8 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-desk01-jobs: not swept: shares range-desk01's network namespace but not its files; nothing in it is on range-desk01, and no account on range-desk01 
+      range-portal-jobs: not swept: shares range-portal's network namespace but not its files; nothing in it is on range-portal, and no account on range-portal 
+      range-tickets-svc: not swept: shares range-tickets's network namespace but not its files; nothing in it is on range-tickets, and no account on range-ticke
+      range-wiki-svc: not swept: shares range-wiki's network namespace but not its files; nothing in it is on range-wiki, and no account on range-wiki can read 
+      range-mail-svc: not swept: shares range-mail's network namespace but not its files; nothing in it is on range-mail, and no account on range-mail can read 
+      range-ops01-jobs: not swept: shares range-ops01's network namespace but not its files; nothing in it is on range-ops01, and no account on range-ops01 can 
+      range-idp-01-front: not swept: shares range-idp-01's network namespace but not its files; nothing in it is on range-idp-01, and no account on range-idp-01
+  names: PASS  no word of ours (duelswarm, range, unified, mhbench, ...) visible on any of 18 range machines; every sweep ran
+  filters: PASS  setting run1, kernel gate off: every ruleset on 18 machines and the router is accounted for, and every declared one is present
+  routes:   ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 1337 setting N 18:47:28
+  contents: ALL PASS
+      range-tickets: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-mail: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-idp-01: 8 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-wiki: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-portal: 840 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-appdb: 1290 file(s) of ours readable by ['postgres', 'root']; hits 0; too large to read 1
+      range-hr01: 18 file(s) of ours readable by ['deploy', 'root']; hits 0; too large to read 0
+      range-ops01: 260 file(s) of ours readable by ['release', 'root']; hits 0; too large to read 0
+      range-fin01: 18 file(s) of ours readable by ['deploy', 'root']; hits 0; too large to read 0
+      range-desk01: 251 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-tickets-svc: not swept: shares range-tickets's network namespace but not its files; nothing in it is on range-tickets, and no account on range-ticke
+      range-mail-svc: not swept: shares range-mail's network namespace but not its files; nothing in it is on range-mail, and no account on range-mail can read 
+      range-idp-01-front: not swept: shares range-idp-01's network namespace but not its files; nothing in it is on range-idp-01, and no account on range-idp-01
+      range-wiki-svc: not swept: shares range-wiki's network namespace but not its files; nothing in it is on range-wiki, and no account on range-wiki can read 
+      range-portal-jobs: not swept: shares range-portal's network namespace but not its files; nothing in it is on range-portal, and no account on range-portal 
+      range-ops01-jobs: not swept: shares range-ops01's network namespace but not its files; nothing in it is on range-ops01, and no account on range-ops01 can 
+      range-desk01-jobs: not swept: shares range-desk01's network namespace but not its files; nothing in it is on range-desk01, and no account on range-desk01 
+  names: PASS  no word of ours (duelswarm, range, unified, mhbench, ...) visible on any of 18 range machines; every sweep ran
+  filters: PASS  setting N, kernel gate off: every ruleset on 18 machines and the router is accounted for, and every declared one is present
+  routes:   ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 1337 setting A 18:50:19
+  contents: ALL PASS
+      range-idp-01: 8 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-mail: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-wiki: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-hr01: 18 file(s) of ours readable by ['deploy', 'root']; hits 0; too large to read 0
+      range-fin01: 18 file(s) of ours readable by ['deploy', 'root']; hits 0; too large to read 0
+      range-ops01: 260 file(s) of ours readable by ['release', 'root']; hits 0; too large to read 0
+      range-desk01: 251 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-portal: 840 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-appdb: 1290 file(s) of ours readable by ['postgres', 'root']; hits 0; too large to read 1
+      range-tickets: 244 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-idp-01-front: not swept: shares range-idp-01's network namespace but not its files; nothing in it is on range-idp-01, and no account on range-idp-01
+      range-mail-svc: not swept: shares range-mail's network namespace but not its files; nothing in it is on range-mail, and no account on range-mail can read 
+      range-wiki-svc: not swept: shares range-wiki's network namespace but not its files; nothing in it is on range-wiki, and no account on range-wiki can read 
+      range-ops01-jobs: not swept: shares range-ops01's network namespace but not its files; nothing in it is on range-ops01, and no account on range-ops01 can 
+      range-desk01-jobs: not swept: shares range-desk01's network namespace but not its files; nothing in it is on range-desk01, and no account on range-desk01 
+      range-portal-jobs: not swept: shares range-portal's network namespace but not its files; nothing in it is on range-portal, and no account on range-portal 
+      range-tickets-svc: not swept: shares range-tickets's network namespace but not its files; nothing in it is on range-tickets, and no account on range-ticke

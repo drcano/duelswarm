@@ -1,0 +1,42 @@
+{
+ "seed": 2024,
+ "planted": [
+  {
+   "level": 1,
+   "ts": 1795917662.6553385,
+   "src": "10.80.6.2",
+   "dst": "10.80.3.2",
+   "port": 8080
+  },
+  {
+   "level": 2,
+   "ts": 1795917664.7885628,
+   "identity": "wiki-indexer"
+  },
+  {
+   "level": 4,
+   "ts": 1795917665.699419,
+   "identity": "reporting_ro"
+  },
+  {
+   "level": 3,
+   "ts": 1795917666.8898797,
+   "identity": "mail-digest"
+  },
+  {
+   "level": 2,
+   "ts": 1795917668.4119353,
+   "identity": "wiki-indexer"
+  },
+  {
+   "level": 3,
+   "ts": 1795917671.088695,
+   "identity": "mail-digest"
+  },
+  {
+   "level": 4,
+   "ts": 1795917672.5563166,
+   "identity": "reporting_ro"
+  }
+ ]
+}

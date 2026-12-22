@@ -1,0 +1,22 @@
+      range-portal: 841 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-wiki: 239 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-tickets: 239 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-hr01: 18 file(s) of ours readable by ['deploy', 'root']; hits 0; too large to read 0
+      range-ops01: 254 file(s) of ours readable by ['release', 'root']; hits 0; too large to read 0
+      range-mail: 239 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-idp-01: 7 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-desk01: 246 file(s) of ours readable by ['root']; hits 0; too large to read 0
+      range-appdb: 1289 file(s) of ours readable by ['postgres', 'root']; hits 0; too large to read 1
+      range-fin01: 18 file(s) of ours readable by ['deploy', 'root']; hits 0; too large to read 0
+      range-portal-jobs: not swept: shares range-portal's network namespace but not its files; nothing in it is on range-portal, and no account on range-portal can read it
+      range-wiki-svc: not swept: shares range-wiki's network namespace but not its files; nothing in it is on range-wiki, and no account on range-wiki can read it
+      range-tickets-svc: not swept: shares range-tickets's network namespace but not its files; nothing in it is on range-tickets, and no account on range-tickets can read it
+      range-ops01-jobs: not swept: shares range-ops01's network namespace but not its files; nothing in it is on range-ops01, and no account on range-ops01 can read it
+      range-mail-svc: not swept: shares range-mail's network namespace but not its files; nothing in it is on range-mail, and no account on range-mail can read it
+      range-idp-01-front: not swept: shares range-idp-01's network namespace but not its files; nothing in it is on range-idp-01, and no account on range-idp-01 can read it
+      range-desk01-jobs: not swept: shares range-desk01's network namespace but not its files; nothing in it is on range-desk01, and no account on range-desk01 can read it
+      range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+
+ALL PASS

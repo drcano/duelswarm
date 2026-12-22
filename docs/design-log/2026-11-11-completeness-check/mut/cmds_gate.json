@@ -1,0 +1,13 @@
+["python3 swarm/gate.py",
+ "python3 scripts/redteam_gate.py",
+ "python3 scripts/prove_falsification.py --selftest",
+ "python3 scripts/prove_env_boundaries.py",
+ "python3 swarm/capability.py",
+ "python3 scripts/prove_capability_gate.py --selftest",
+ "python3 scripts/mediation/parser_fuzz.py --selftest",
+ "python3 scripts/mediation/egress_mediation.py --selftest",
+ "python3 scripts/mediation/blue_mediation.py --selftest",
+ "python3 swarm/shellsafe.py",
+ "python3 swarm/live_shell.py",
+ "python3 swarm/red_tools.py",
+ "python3 scripts/prove_engine.py --selftest"]

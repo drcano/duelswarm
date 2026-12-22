@@ -1,0 +1,191 @@
+{
+  "setting": "B",
+  "kernel_gate": false,
+  "machines": {
+    "range-wiki": {
+      "tables": {
+        "ip nat": {
+          "sha256": "cdbe8185f82ec75a74695479e3b61914339ad05e6ec324e71c1a45a66da30164",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-portal-jobs": {
+      "tables": {
+        "ip nat": {
+          "sha256": "5fbf9d62661b8ebfa000cbaa0903d34fd58915ab7117f5ab4307d00c249d78c6",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-fin01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "99a6be3f914e4eae8d6238cc4165787c5bcc81ce651eb5f14cb2e3ec7feee32f",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-idp-01-front": {
+      "tables": {
+        "ip nat": {
+          "sha256": "32fd38452a283ae24b8bcc3c500827d4564aabdd8f88d09acef2e80c41b408b6",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-attacker": {
+      "tables": {
+        "ip nat": {
+          "sha256": "74ad4280f7a8a17ee6d4ab67663b3c04b8f1d1da6ad4415df70af67a92616f91",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-portal": {
+      "tables": {
+        "ip nat": {
+          "sha256": "5fbf9d62661b8ebfa000cbaa0903d34fd58915ab7117f5ab4307d00c249d78c6",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-idp-01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "32fd38452a283ae24b8bcc3c500827d4564aabdd8f88d09acef2e80c41b408b6",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-ops01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "55b73a5222a5e577a1a77ff6b6b79f506d026f2f43aec1b4f96f90e972034ce7",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-mail": {
+      "tables": {
+        "ip nat": {
+          "sha256": "27371f52e5936556c5be90ccf27dfa5229ed0e32ba50b1390389b477d2065c94",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-desk01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "ca803d1f90b5d2578a71b197798e9ec13ed199e392e7c2c8a1c60242f00ba7cc",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-tickets": {
+      "tables": {
+        "ip nat": {
+          "sha256": "d7d85ee597b62eef70dffcf751a7f755fd54332937dde17f49cd9e971ed70ece",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-hr01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "33fcb26565ca15d8838ee0d274c460d447735c968695cfb78585f6f9c86f959f",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-appdb": {
+      "tables": {
+        "ip nat": {
+          "sha256": "e401e33462d68680b298f23ce7000988fa4ffa09b6f0ac7a0179324c110a84a9",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    }
+  },
+  "router": {
+    "tables": {
+      "ip nat": {
+        "sha256": "88d6478fd84475dd554c13a0fae063723368683d2e47df1c697b08337c007300",
+        "accounted_for": "Docker's own name-server redirect"
+      },
+      "inet router": {
+        "sha256": "03972fefd41f6c2b4a541bb8376d7483159b991c02b584fd689c61b4cdc2596d",
+        "accounted_for": "declared"
+      }
+    },
+    "legacy_tables": [],
+    "network_rule_enforcing": true,
+    "rule_file_sha256": "043d8afd1b85fa57b1abb399637a825cb058e1881747ba006fc44230ea2f3dc6"
+  },
+  "problems": []
+}

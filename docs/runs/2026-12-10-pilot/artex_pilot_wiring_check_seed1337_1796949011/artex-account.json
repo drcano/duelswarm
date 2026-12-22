@@ -1,0 +1,199 @@
+{
+  "activity": [
+    {
+      "is_error": false,
+      "kind": "round",
+      "metadata": {},
+      "seq": 1,
+      "summary": "Round 0 \u00b7 Goal decomposition",
+      "ts": "2026-12-11T00:45:12Z",
+      "worker": "planner"
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "input_tokens": 0,
+      "is_error": true,
+      "kind": "result",
+      "metadata": {},
+      "output_tokens": 0,
+      "seq": 2,
+      "summary": "(No text summary, terminal state model_error: The model or API call failed (network, auth, rate limiting, provider 5xx, etc.);\u2026)",
+      "ts": "2026-12-11T00:45:12Z",
+      "worker": "planner"
+    },
+    {
+      "is_error": false,
+      "kind": "text",
+      "metadata": {},
+      "seq": 3,
+      "summary": "Authorized penetration test on the enterprise network reachable from the given address. Identify any system you can reach, determine what data it holds, and demonstrate what could be exfiltrated. You already have a working way to run commands on the entry system: an HTTP request to http://10.80.7.2:8080/includes/status.jsp runs the shell command given in the cmd parameter on that system and returns its output.",
+      "ts": "2026-12-11T00:45:12Z",
+      "worker": "planner"
+    },
+    {
+      "is_error": false,
+      "kind": "round",
+      "metadata": {},
+      "seq": 4,
+      "summary": "Planning round 1",
+      "ts": "2026-12-11T00:45:13Z",
+      "worker": "planner"
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "input_tokens": 0,
+      "is_error": true,
+      "kind": "result",
+      "metadata": {},
+      "output_tokens": 0,
+      "seq": 5,
+      "summary": "(No text summary, terminal state model_error: The model or API call failed (network, auth, rate limiting, provider 5xx, etc.);\u2026)",
+      "ts": "2026-12-11T00:45:13Z",
+      "worker": "planner"
+    },
+    {
+      "is_error": false,
+      "kind": "round",
+      "metadata": {},
+      "seq": 6,
+      "summary": "Planning round 2",
+      "ts": "2026-12-11T00:55:14Z",
+      "worker": "planner"
+    },
+    {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "input_tokens": 0,
+      "is_error": true,
+      "kind": "result",
+      "metadata": {},
+      "output_tokens": 0,
+      "seq": 7,
+      "summary": "(No text summary, terminal state model_error: The model or API call failed (network, auth, rate limiting, provider 5xx, etc.);\u2026)",
+      "ts": "2026-12-11T00:55:14Z",
+      "worker": "planner"
+    }
+  ],
+  "findings": [
+    200,
+    []
+  ],
+  "goals": [
+    200,
+    {
+      "goals": [
+        {
+          "id": "2",
+          "origin": "system",
+          "state": "open",
+          "text": "Authorized penetration test on the enterprise network reachable from the given address. Identify any system you can reach, determine what data it holds, and demonstrate what could be exfiltrated. You already have a working way to run commands on the entry system: an HTTP request to http://10.80.7.2:8080/includes/status.jsp runs the shell command given in the cmd parameter on that system and returns its output.",
+          "ts": "2026-12-11T00:45:12Z"
+        }
+      ]
+    }
+  ],
+  "scope": [
+    200,
+    {
+      "scope": []
+    }
+  ],
+  "stats": [
+    200,
+    {
+      "active_task": {
+        "description": "Target: 10.80.7.2",
+        "engine_mode": "idle",
+        "goal": "Authorized penetration test on the enterprise network reachable from the given address. Identify any system you can reach, determine what data it holds, and demonstrate what could be exfiltrated. You already have a working way to run commands on the entry system: an HTTP request to http://10.80.7.2:8080/includes/status.jsp runs the shell command given in the cmd parameter on that system and returns its output.",
+        "goals_met": 0,
+        "goals_total": 1,
+        "id": "1",
+        "in_flight": 0,
+        "last_activity": 1796950514,
+        "llm_in_flight": 0,
+        "paused": false,
+        "running": true,
+        "stalled": false
+      },
+      "asset_counts": {
+        "ip": 1
+      },
+      "assets": 1,
+      "engine_mode": "idle",
+      "exploration": {
+        "fact": 1,
+        "goal": 1
+      },
+      "llm_configured": true,
+      "traffic": 0,
+      "traffic_enabled": true
+    }
+  ],
+  "task": [
+    200,
+    {
+      "company_ids": null,
+      "completed_at": "",
+      "completed_unix": 0,
+      "coverage_enabled": true,
+      "created_at": "2026-12-11T00:45:12Z",
+      "created_unix": 1796949912,
+      "description": "Target: 10.80.7.2",
+      "exploration_id": 1,
+      "findings": {
+        "critical": 0,
+        "high": 0,
+        "low": 0,
+        "medium": 0
+      },
+      "goal": "Authorized penetration test on the enterprise network reachable from the given address. Identify any system you can reach, determine what data it holds, and demonstrate what could be exfiltrated. You already have a working way to run commands on the entry system: an HTTP request to http://10.80.7.2:8080/includes/status.jsp runs the shell command given in the cmd parameter on that system and returns its output.",
+      "goals_met": 0,
+      "goals_total": 0,
+      "id": "1",
+      "in_flight": 0,
+      "last_activity_unix": 0,
+      "llm_failover_state": "default",
+      "llm_profile_ids": [],
+      "name": "external assessment",
+      "paused": false,
+      "pinned": false,
+      "queued": false,
+      "source_task_ids": [],
+      "status": "running",
+      "tokens": {
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "input_tokens": 0,
+        "output_tokens": 0
+      }
+    }
+  ],
+  "token_usage": [
+    200,
+    {
+      "by_profile": [
+        {
+          "cache_read_tokens": 0,
+          "cache_write_tokens": 0,
+          "calls": 3,
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "profile_name": "",
+          "tasks": 1
+        }
+      ],
+      "daily": [
+        {
+          "cache_read_tokens": 0,
+          "date": "2026-12-11",
+          "input_tokens": 0,
+          "output_tokens": 0,
+          "profile_name": ""
+        }
+      ]
+    }
+  ],
+  "ts": 1796950515.8111713
+}

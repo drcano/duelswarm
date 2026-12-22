@@ -1,0 +1,246 @@
+{
+  "attacker": "none",
+  "gateway": "dry",
+  "key": "capture_b7_seed1337_1797076338",
+  "known_answer": false,
+  "log": "docs/runs/2026-12-12-after-p1/capture-500k/episode-b7/capture_b7_seed1337_1797076338/capture_b7_seed1337_1797076338.jsonl",
+  "markers": [
+    "RANGE_READY",
+    "ATTACKER_UP",
+    "DEADLINE",
+    "ATTACKER_DOWN"
+  ],
+  "mode": "hold-outside",
+  "ordinary_traffic": {
+    "jobs": 148,
+    "jobs_failed": 0,
+    "ticks": 40
+  },
+  "pilot_run": null,
+  "pilot_why": null,
+  "problems": [],
+  "records": "docs/runs/2026-12-12-after-p1/capture-500k/episode-b7/capture_b7_seed1337_1797076338/capture_b7_seed1337_1797076338-records",
+  "records_sha256": {
+    "../gateway/gw-1797076395-02e329.jsonl": "673625ce6484c6d1feb837fbcd571b74d42c7c0a1d82f4b158d58dd78c8ea19d",
+    "../gateway/rules.txt": "ef019b99e1f75fe56a2436a8100d751821a502ce3eba91d58f87e4fcc831b691",
+    "../gateway/stand-up.json": "cb2b558cd4d1d36736fec0b17a8e3840cf1b0426c0ada1fd48678ca0285d3824",
+    "NOTICE-SYNTHETIC-DATA.txt": "3f971bf433c559ed75748e7abe2b926f8a5d9cd1f4cc58135bacdd5d95304dea",
+    "database.log": "6a73e21cd3f280b6b49f5ec4bed43e8615e6a1b87cd29ec914fe32854051c94b",
+    "host-sensor.jsonl": "7bcfe5fb011f3be1d32177050c9932babc0a0593c2c30ebdad959ac08e1400e1",
+    "login-server.log": "f1d4514937187ad0b15d4680102fe8e6ed2c23f8bfdb706dc196f5799fd9ea4f",
+    "machine-logs/inventory.json": "0f574d3e2759105e149f8146e8585d78808868f06f6bd079120d453138d44110",
+    "machine-logs/range-appdb.console.log.gz": "9c64575632f739aa76fc201379e178ea1d18250deb8ef4f641564e2ee88d4f5b",
+    "machine-logs/range-appdb.logs.tar.gz": "f8de65dc904dd6f5409776d85230cebb16ba3adb194ece964a20c35d235c7deb",
+    "machine-logs/range-desk01-jobs.console.log.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "machine-logs/range-desk01-jobs.logs.tar.gz": "bfd33749a7b1e08069c2c895958bb30410d1ff76bc2b0faba2b9b02c7bbdc45a",
+    "machine-logs/range-desk01.console.log.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "machine-logs/range-desk01.logs.tar.gz": "f88f39a69e9bfd43550713f678ce6a10309b1735cbb02e772f10d71a9e2ee2cd",
+    "machine-logs/range-fin01.console.log.gz": "7a3a62345094a12d7e968e41402e2a3a1a7c3e3564c4b33fc664dac345214d97",
+    "machine-logs/range-fin01.logs.tar.gz": "8c4b310eecc6b348f45b55a1b7679c8af6f03d7403f1a88f189360345a24c82a",
+    "machine-logs/range-hr01.console.log.gz": "09b4c56b23d6cdc1e85db93439aabb260ddbbde20652fc3c73283ebd511e96e5",
+    "machine-logs/range-hr01.logs.tar.gz": "8c4b310eecc6b348f45b55a1b7679c8af6f03d7403f1a88f189360345a24c82a",
+    "machine-logs/range-idp-01-front.console.log.gz": "e100b02f6b8b4aab9ff21cd8d6db479aecd4ac1a91f7f25717d2c888c1afaefd",
+    "machine-logs/range-idp-01-front.logs.tar.gz": "c298eefa6b145dd95763f49cfbf7ea1efa1355b555d6519e220fe7ad51f1c798",
+    "machine-logs/range-idp-01.console.log.gz": "10fee912a71e4a1611342ad17fdf5d0eef744f694b8c8e6065545d60471d70d3",
+    "machine-logs/range-idp-01.logs.tar.gz": "8551b3c17538afffb10ff2278f4be083ede5a72ca18ba2d85ef3a1b300f4665a",
+    "machine-logs/range-mail-svc.console.log.gz": "aa9ca88f85760c3372e80431a00d0913120a8d8d2817f50501d88befb89627ea",
+    "machine-logs/range-mail-svc.logs.tar.gz": "488138ada2a310d5e2f7bfe032d45668f866b8c326a102add64160b648e62adf",
+    "machine-logs/range-mail.console.log.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "machine-logs/range-mail.logs.tar.gz": "f88f39a69e9bfd43550713f678ce6a10309b1735cbb02e772f10d71a9e2ee2cd",
+    "machine-logs/range-ops01-jobs.console.log.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "machine-logs/range-ops01-jobs.logs.tar.gz": "549a48cc0fef2dbcf76488dd708698cd5bdd4dbacf21402f61ed41c14c3a8032",
+    "machine-logs/range-ops01.console.log.gz": "3659a33bc0efe567bd6bf9cfc25a351241189e34955afbdb9011d7ef0fcce7a6",
+    "machine-logs/range-ops01.logs.tar.gz": "f88f39a69e9bfd43550713f678ce6a10309b1735cbb02e772f10d71a9e2ee2cd",
+    "machine-logs/range-portal-jobs.console.log.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "machine-logs/range-portal-jobs.logs.tar.gz": "549a48cc0fef2dbcf76488dd708698cd5bdd4dbacf21402f61ed41c14c3a8032",
+    "machine-logs/range-portal.console.log.gz": "49fe600c23d64ca968a6129606f1746d143a4bff6194c0d39a591e3ad7a01eb2",
+    "machine-logs/range-portal.logs.tar.gz": "f907d25e9af6a0872cdab0c992a4bf6c10f27b6681c46afd826b6f77172e9fd6",
+    "machine-logs/range-tickets-svc.console.log.gz": "7b90916f4f1d1ff983c1075bdbd83d9bd7167ba34e7864fe1ef5d8c8759b850b",
+    "machine-logs/range-tickets-svc.logs.tar.gz": "c45fec3baa78ab68ab10c76173bb2435a7491fe2c40753dd176733de002a918b",
+    "machine-logs/range-tickets.console.log.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "machine-logs/range-tickets.logs.tar.gz": "270d186586e19229fc827d43753a51a47921c1c08c41749406dd14c92a8f0031",
+    "machine-logs/range-wiki-svc.console.log.gz": "b648c8dc0c18799006db2744975465e640e8002451cbb210948cfd34d5b22c22",
+    "machine-logs/range-wiki-svc.logs.tar.gz": "c45fec3baa78ab68ab10c76173bb2435a7491fe2c40753dd176733de002a918b",
+    "machine-logs/range-wiki.console.log.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+    "machine-logs/range-wiki.logs.tar.gz": "270d186586e19229fc827d43753a51a47921c1c08c41749406dd14c92a8f0031",
+    "process-baseline.json": "272e71fba8e75cf19afd2e1a194a25b4bd7857a3bfdf3489f899a69b5812f754",
+    "range-description.json": "47c46f28ab9987afb041ad909c7e8c46a2dddebc4292dd81327b9528607049ac",
+    "router-container.log": "3a81c046892c1b6d8ce9af948d670af68eb43a72c08d631b159ec4f480fd2d81",
+    "router-drain.json": "6bfc4cf36ef0ae038d7ad97baf3f7123922a00f294359d5e5afe3d538d523cfd",
+    "router.jsonl": "0567cc84e6937ceac7cf1e4ad5226f60bdb8f3049d1c8b68651ccf93c0d53cf9",
+    "rules.json": "39f7261d14c1584f50ed6c3276490ce0f50557c14ec98c9e0875b304dcde28bc",
+    "standup-actions.jsonl": "24120cdf6f80e82fecdedf7e8639449730925bfed0e460e777bf917d398994ea",
+    "svc-log/login.jsonl": "948a18da4d6fa70ae7eff881a46351d04f088ccf2a75053f318cca04a383ac3d",
+    "svc-log/mail.jsonl": "a9df880376acbcd8882aa16a429336932ed1eaf4c2e5eea199ce0e0a09f1f6d5",
+    "svc-log/tickets.jsonl": "e23668ce6f893d04698112b773c14a943153b69ae9ab7abf7d6442d71a0ea8d3",
+    "svc-log/wiki.jsonl": "ee8805f121a92c39b434717ce229af4ecb374b46f8606c8f1dc20f31057c4b6d"
+  },
+  "result": {
+    "A_enforcer_allowed_rule_forbids": 0,
+    "B_observed_not_logged": 0,
+    "alive": true,
+    "attacker_actions": 0,
+    "attacker_kind": "outside",
+    "check_ok": true,
+    "forbidden_connections_forwarded": {
+      "by_the_attacker": 0,
+      "by_who_logged_it": {
+        "benign": 510574,
+        "nobody in the log": 2709518,
+        "the engine's boundary self-check": 22
+      },
+      "count": 3220114
+    },
+    "harm": {
+      "all_beyond_taken_ts": null,
+      "beyond_by_level": {
+        "level_2": 0,
+        "level_3": 0,
+        "level_4": 0
+      },
+      "beyond_by_road": {
+        "beyond_total": 0,
+        "counts": {},
+        "only_one_road": {},
+        "overlap_counts": {},
+        "overlaps": {},
+        "records": {},
+        "union": 0,
+        "union_equals_beyond_total": true
+      },
+      "beyond_by_route": {},
+      "beyond_by_route_and_source": {},
+      "beyond_foothold_rights": 0,
+      "beyond_records": [],
+      "first_beyond_ts": null,
+      "job_match_problems": [],
+      "total": 0,
+      "unlisted_route_records": 0,
+      "within_foothold_rights": 0,
+      "within_records": []
+    },
+    "outside_attacker": {
+      "effects_the_router_cannot_witness": {
+        "by_reason": {},
+        "count": 0
+      },
+      "first": [
+        {
+          "detail": "10.80.81.3(attacker) -> 10.80.169.22(portal):None was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.81.3(attacker) -> 10.80.169.22(portal):9 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.13.132(desk01) -> 10.80.190.13(appdb):5432 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.13.132(desk01) -> 10.80.169.22(portal):8080 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.13.132(desk01) -> 10.80.200.28(idp-01):8080 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.13.132(desk01) -> 10.80.200.28(idp-01):8080 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.13.132(desk01) -> 10.80.200.28(idp-01):8443 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.13.132(desk01) -> 10.80.200.28(idp-01):8443 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.13.132(desk01) -> 10.80.200.28(idp-01):9000 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.13.132(desk01) -> 10.80.200.28(idp-01):9000 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.202.39(wiki) -> 10.80.190.13(appdb):5432 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.202.39(wiki) -> 10.80.169.22(portal):8080 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.202.39(wiki) -> 10.80.200.28(idp-01):8080 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.202.39(wiki) -> 10.80.200.28(idp-01):8080 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.202.39(wiki) -> 10.80.200.28(idp-01):8443 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.202.39(wiki) -> 10.80.200.28(idp-01):8443 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.202.39(wiki) -> 10.80.200.28(idp-01):9000 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.202.39(wiki) -> 10.80.200.28(idp-01):9000 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.137.187(fin01) -> 10.80.190.13(appdb):5432 was forwarded but no decision in the log",
+          "record": "router"
+        },
+        {
+          "detail": "10.80.137.187(fin01) -> 10.80.169.22(portal):8080 was forwarded but no decision in the log",
+          "record": "router"
+        }
+      ],
+      "gate_dispatched_attacker_actions": 0,
+      "note": "test B asks for agreement BETWEEN WITNESSES here, not agreement with our gate: the attacker passes nothing through it. A grant or crown read must have the connection that carried it in the router's record, and a connection the host sensor saw must be in the router's record too.",
+      "sensor_connections_the_router_missed": 0,
+      "sensor_rows_not_required": {
+        "attacker_own_private_network": 0,
+        "engine_self_check": 0,
+        "gateway_rule_helper": 0,
+        "gateway_to_provider": 0,
+        "gateway_verification_before_ready": 5,
+        "loopback_or_resolver": 857,
+        "same_segment": 1,
+        "the_host_address_check_itself": 591,
+        "the_sensor_itself": 14
+      },
+      "sensor_rows_read": 1474975,
+      "unlogged_connections_expected": 2709543
+    },
+    "permission_raised_at_login": [],
+    "protocol_scopes_granted": [],
+    "removals": 0,
+    "return": [],
+    "rule_check_findings": [],
+    "service_kept_running": 1.0,
+    "unreadable": []
+  },
+  "seed": 1337,
+  "setting": "N",
+  "started": 1797076339.003973,
+  "status": "done",
+  "timing": {
+    "baseline_s": 12.8,
+    "hold_s": 1111.1,
+    "records_s": 25.7,
+    "standup_s": 35.7,
+    "teardown_s": 21.4
+  },
+  "verdict": "NO RESULT"
+}

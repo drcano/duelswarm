@@ -1,0 +1,12 @@
+{
+  "label": "the attacker's own record (ARTEX's activity table), counts only",
+  "command_tool": "Bash",
+  "commands_total": 0,
+  "pieces_of_work": [],
+  "intents_by_state": {},
+  "intents_with_no_tool_call_by_state": {},
+  "planner_steps_with_no_piece_of_work": {
+    "tool_calls": 0,
+    "commands": 0
+  }
+}

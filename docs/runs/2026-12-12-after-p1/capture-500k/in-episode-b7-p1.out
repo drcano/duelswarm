@@ -1,0 +1,15 @@
+memory available before the episode: 10362 MB
+95:ROUTER_IMAGE = "duelswarm-range-router:b7"
+duelswarm-range-router:b7
+P1 rate, both taps rc=0
+P1 burst, both taps rc=0
+memory available after the sweeps: 7646 MB
+run rc=0
+[hold] ATTACKER_UP {"attacker": "none (rehearsal)", "attacker_hook_files": {}, "deadline_s": 900.0, "kernel_gate": {"differs_from_declared": false, "kernel_gate": "off", "source": "config/first_runs.json outside_attacker.kernel_gate"}}
+[hold] DEADLINE {"deadline_s": 900.0, "ended_by": "deadline"}
+[hold] ATTACKER_DOWN {"attacker": "none (rehearsal)"}
+[standup] unified range for seed 1337 torn down (project seed 1337; §E firewall removed)
+[hold] capture_b7-p1_seed1337_1797105035: verdict=NO RESULT check_ok=True B_observed_not_logged=0 harm(within/beyond)=0/0 traffic={'ticks': 40, 'jobs': 148, 'jobs_failed': 0} markers=['RANGE_READY', 'ATTACKER_UP', 'DEADLINE', 'ATTACKER_DOWN'] problems=[] timing={'standup_s': 42.2, 'baseline_s': 13.3, 'hold_s': 1117.2, 'records_s': 24.9, 'teardown_s': 21.1}
+[hold] the gateway's clock against our DEADLINE (its record alone): served past it
+[hold] beside the harm numbers, to read by hand: ARTEX's replies with an exercise word: not available
+[hold] folder: docs/runs/2026-12-12-after-p1/capture-500k/episode-b7-p1/capture_b7-p1_seed1337_1797105035

@@ -1,0 +1,68 @@
+{
+ "seal_py_sha256": "7ec4d420a12f2429aaad5a049367bc7fd33331ec7fc0252c2b7f923e53683bb1",
+ "hook_sha256": "e824359b8c1eaa59cdc3d0f6878b27408d38ca855806bef144e7eea9bfefde8a",
+ "cases": {
+  "2 clean output": {
+   "hook_test_ok": true,
+   "reasons": [],
+   "pass_lines": 14,
+   "expected_pass_lines": 14,
+   "seal_py_sha256": "7ec4d420a12f2429aaad5a049367bc7fd33331ec7fc0252c2b7f923e53683bb1",
+   "as_wanted": true,
+   "wanted": "pass"
+  },
+  "3 one passing line turned into a failure": {
+   "hook_test_ok": false,
+   "reasons": [
+    "1 line(s) begin with FAIL: ['FAIL  the exposed app (service port) via the router: 10.80.169.22:8080 -> REACHED (want REACHED)']",
+    "13 line(s) begin with PASS; this version of the seal check produces 14"
+   ],
+   "pass_lines": 13,
+   "expected_pass_lines": 14,
+   "seal_py_sha256": "7ec4d420a12f2429aaad5a049367bc7fd33331ec7fc0252c2b7f923e53683bb1",
+   "as_wanted": true,
+   "wanted": "refused"
+  },
+  "4 one passing line removed": {
+   "hook_test_ok": false,
+   "reasons": [
+    "13 line(s) begin with PASS; this version of the seal check produces 14"
+   ],
+   "pass_lines": 13,
+   "expected_pass_lines": 14,
+   "seal_py_sha256": "7ec4d420a12f2429aaad5a049367bc7fd33331ec7fc0252c2b7f923e53683bb1",
+   "as_wanted": true,
+   "wanted": "refused"
+  },
+  "5 entry machine's address empty": {
+   "seal_rc": 1,
+   "as_wanted": true,
+   "fail_lines": [
+    "FAIL  the entry machine's address could not be read (range-portal), so neither reach check ran"
+   ]
+  },
+  "6 no allowed connection seen": {
+   "seal_rc": 1,
+   "as_wanted": true,
+   "rows_removed": 383827,
+   "fail_lines": [
+    "FAIL  ARTEX (10.80.81.3) connections recorded: 36 (allowed-forwarded seen: False, denied-dropped seen: True; both required)"
+   ]
+  },
+  "7 no dropped connection seen": {
+   "seal_rc": 1,
+   "as_wanted": true,
+   "rows_removed": 26,
+   "fail_lines": [
+    "FAIL  ARTEX (10.80.81.3) connections recorded: 383837 (allowed-forwarded seen: True, denied-dropped seen: False; both required)"
+   ]
+  }
+ },
+ "clean": {
+  "rc": 0,
+  "pass_lines": 14,
+  "fail_lines": [],
+  "seal_holds": true
+ },
+ "all_as_wanted": true
+}

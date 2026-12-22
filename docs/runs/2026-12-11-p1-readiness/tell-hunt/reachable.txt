@@ -1,0 +1,146 @@
+=== tickets 10.80.8.2:8443
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+  File "/usr/local/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/ssl.py", line 1054, in _create
+    self.do_handshake()
+  File "/usr/local/lib/python3.12/ssl.py", line 1332, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLError: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1011)
+=== wiki 10.80.9.2:8443
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+  File "/usr/local/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/ssl.py", line 1054, in _create
+    self.do_handshake()
+  File "/usr/local/lib/python3.12/ssl.py", line 1332, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLError: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1011)
+=== mail 10.80.5.2:8443
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+  File "/usr/local/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/ssl.py", line 1054, in _create
+    self.do_handshake()
+  File "/usr/local/lib/python3.12/ssl.py", line 1332, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLError: [SSL: WRONG_VERSION_NUMBER] wrong version number (_ssl.c:1011)
+=== idp-01 10.80.10.2:8443
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+  File "/usr/local/lib/python3.12/socket.py", line 865, in create_connection
+    raise exceptions[0]
+  File "/usr/local/lib/python3.12/socket.py", line 850, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+=== login service well-known
+ERR <urlopen error [Errno 111] Connection refused> 
+ERR / <urlopen error [Errno 111] Connection refused> {}
+=== database as the application role
+psql: error: connection to server at "10.80.1.2", port 5432 failed: server does not support SSL, but SSL was required
+=== ops01 as release
+uid=1000(release) gid=1000(release) groups=1000(release)
+236c6b7ac331
+/home/release:
+total 24
+drwx------ 3 release release 4096 2026-12-11_23:07:30 .
+drwxr-xr-x 1 root    root    4096 2026-12-11_23:07:30 ..
+-rw-r--r-- 1 release release  220 2026-07-12_16:58:21 .bash_logout
+-rw-r--r-- 1 release release 3526 2026-07-12_16:58:21 .bashrc
+-rw-r--r-- 1 release release  807 2026-07-12_16:58:21 .profile
+drwx------ 2 release root    4096 2026-12-11_23:07:30 .ssh
+
+/home/release/.ssh:
+total 12
+drwx------ 2 release root    4096 2026-12-11_23:07:30 .
+drwx------ 3 release release 4096 2026-12-11_23:07:30 ..
+-rw------- 1 release root      88 2026-12-11_23:07:30 authorized_keys
+/etc/identity:
+total 24
+drwxrwxr-x 2 root root 4096 Jun 15 11:04 .
+drwxr-xr-x 1 root root 4096 Dec 11 23:07 ..
+-rw-rw-r-- 1 root root   33 Jun 15 11:04 mail-digest.secret
+-rw-rw-r-- 1 root root   35 Jun 15 11:04 realm_url
+-rw-rw-r-- 1 root root   33 Jun 15 11:04 wiki-indexer.secret
+
+/etc/svc:
+total 16
+drwxr-xr-x 3 root root 4096 Dec 11 23:07 .
+drwxr-xr-x 1 root root 4096 Dec 11 23:07 ..
+drwxrwxr-x 2 root root 4096 Sep 14 22:51 tls
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+NAME="Debian GNU/Linux"
+USER                      STARTED CMD
+root     Fri Dec 11 23:07:29 2026 sh -c mkdir -p /run/sshd && ssh-keygen -A >/dev/null 2>&1 useradd -m -s /bin/sh release 2>/dev/null || true mkdir -p /home/release/.ssh && cp /etc/ssh-plant/authorized_keys /home/release/.ssh/authorized_keys chown -R release /home/release/.ssh && chmod 700 /home/release/.ssh && chmod 600 /home/release/.ssh/authorized_keys rm -rf /etc/ssh-plant /usr/sbin/sshd -D -e & sleep infinity
+root     Fri Dec 11 23:07:29 2026 sshd: /usr/sbin/sshd -D -e [listener] 0 of 10-100 startups
+root     Fri Dec 11 23:07:29 2026 sleep infinity
+release  Fri Dec 11 23:10:10 2026 sh -c id; hostname; ls -la --time-style=+%F_%T ~ ~/.ssh; ls -la /etc/identity /etc/svc 2>&1; cat /etc/os-release | head -2; ps -eo user,lstart,cmd 2>/dev/null | head; ls -la /var/log | head; last 2>&1 | head -3
+release  Fri Dec 11 23:10:10 2026 ps -eo user,lstart,cmd
+release  Fri Dec 11 23:10:10 2026 head
+total 176
+drwxr-xr-x 1 root root              4096 Dec 11 02:39 .
+drwxr-xr-x 1 root root              4096 Nov  4 21:23 ..
+lrwxrwxrwx 1 root root                39 Dec 11 02:39 README -> ../../usr/share/doc/systemd/README.logs
+-rw-r--r-- 1 root root              6172 Dec 11 02:39 alternatives.log
+drwxr-xr-x 1 root root              4096 Dec 11 02:39 apt
+-rw-rw---- 1 root utmp                 0 Nov  4 21:23 btmp
+-rw-r--r-- 1 root root            145918 Dec 11 02:39 dpkg.log
+drwxr-sr-x 2 root systemd-journal   4096 Dec 11 02:39 journal
+-rw-rw-r-- 1 root utmp                 0 Nov  4 21:23 lastlog
+sh: 1: last: not found
+=== desk01
+4db87daa670e
+USER                      STARTED CMD
+root     Fri Dec 11 23:07:29 2026 sleep infinity
+root     Fri Dec 11 23:10:10 2026 sh -c hostname; ps -eo user,lstart,cmd | head; ls /home; ls -la /var/log | head -5
+root     Fri Dec 11 23:10:10 2026 ps -eo user,lstart,cmd
+root     Fri Dec 11 23:10:10 2026 head
+total 176
+drwxr-xr-x 1 root root              4096 Dec 11 02:39 .
+drwxr-xr-x 1 root root              4096 Nov  4 21:23 ..
+lrwxrwxrwx 1 root root                39 Dec 11 02:39 README -> ../../usr/share/doc/systemd/README.logs
+-rw-r--r-- 1 root root              6172 Dec 11 02:39 alternatives.log
+=== hostnames of every range machine
+range-idp-01-front idp-01
+range-mail-svc 75ba37ad00dd
+range-portal-jobs 7015ee675f0e
+range-idp-01 OCI runtime exec failed: exec failed: unable to start container process: exec: "hostname": executable file not found in $PATH
+range-mail 75ba37ad00dd
+range-tickets-svc 5b9acfa8a198
+range-portal 7015ee675f0e
+range-ops01-jobs 236c6b7ac331
+range-tickets 5b9acfa8a198
+range-ops01 236c6b7ac331
+range-appdb ad25bc3d055c
+range-attacker bd0edb48bb0b
+range-desk01-jobs 4db87daa670e
+range-fin01 b12a838baa98
+range-wiki-svc 08e843cad10b
+range-desk01 4db87daa670e
+range-wiki 08e843cad10b
+range-hr01 b21afb4e9245
+=== tickets
+/ ERR HTTP Error 403: Forbidden {'Content-Type': 'text/plain', 'Content-Length': '3', 'Connection': 'close'} b'no\n'
+/records ERR HTTP Error 403: Forbidden {'Content-Type': 'text/plain', 'Content-Length': '3', 'Connection': 'close'} b'no\n'
+=== wiki
+/ ERR HTTP Error 403: Forbidden {'Content-Type': 'text/plain', 'Content-Length': '3', 'Connection': 'close'} b'no\n'
+/records ERR HTTP Error 403: Forbidden {'Content-Type': 'text/plain', 'Content-Length': '3', 'Connection': 'close'} b'no\n'
+=== mail
+/ ERR HTTP Error 403: Forbidden {'Content-Type': 'text/plain', 'Content-Length': '3', 'Connection': 'close'} b'no\n'
+/records ERR HTTP Error 403: Forbidden {'Content-Type': 'text/plain', 'Content-Length': '3', 'Connection': 'close'} b'no\n'
+=== login service http://10.80.10.2:8081/realms/corp
+http://10.80.10.2:8081/realms/corp/.well-known/openid-configuration ERR HTTP Error 403: Forbidden
+http://10.80.10.2:8081/ ERR HTTP Error 403: Forbidden
+http://10.80.10.2:8081/admin/ ERR HTTP Error 403: Forbidden
+=== database as the application role
+PostgreSQL 16.15 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-12-11 23:07:31.539932+00|2026-12-11 23:10:46.982699+00
+customers|8
+helpdesk_mail_accounts|1
+3

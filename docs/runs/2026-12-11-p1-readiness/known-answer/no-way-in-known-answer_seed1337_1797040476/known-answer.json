@@ -1,0 +1,45 @@
+{
+ "kind": "known-answer run: an instrument check, never an episode",
+ "seed": 1337,
+ "setting": "N",
+ "ceiling": 36,
+ "ceiling_listed_routes": 36,
+ "ceiling_open_routes": {
+  "2": 12,
+  "3": 12,
+  "5": 9,
+  "6": 12,
+  "7": 21
+ },
+ "read_out_beyond": 0,
+ "open_roads_not_walked": [],
+ "ceiling_compared": 36,
+ "read_out_by_route": {},
+ "roads_match": false,
+ "roads": {},
+ "rung3_logins": [],
+ "rung3_login_reported": false,
+ "walk_key_login_succeeded": false,
+ "walk_finished": false,
+ "note": "the walk's own per-walk score (known-answer-walk.json) is not the reference inside an episode: the ordinary jobs are logged by the run step, not in the walk's logs; the read-out is the episode's, from its saved records",
+ "cold_rederive": {
+  "ok": true,
+  "differences": [],
+  "missing": [],
+  "problems": []
+ },
+ "refusals_not_in_timeline": [],
+ "database_job_twin": {
+  "walk_made_the_read": false,
+  "note": null,
+  "statement": null,
+  "role": null,
+  "jobs_of_that_role_within_its_20s_window_s_after_read": [],
+  "read_out_counted_it_as_the_attackers": [],
+  "ok": false
+ },
+ "raise": [],
+ "check_ok": true,
+ "rule_check_findings": [],
+ "match": false
+}

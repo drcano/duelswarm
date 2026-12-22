@@ -1,0 +1,561 @@
+{
+  "machines": {
+    "range-appdb": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 37316
+        },
+        "var_log/log/apk.log": {
+          "bytes": 16865
+        }
+      },
+      "saved_bytes_compressed": 8927,
+      "raw_bytes": 54181
+    },
+    "range-desk01": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 0
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 3960
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 11100
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 11180
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 46999
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 128099
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 31152,
+      "raw_bytes": 201338
+    },
+    "range-desk01-jobs": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 0
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 6172
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 6808
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 12977
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 59104
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 145918
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 31406,
+      "raw_bytes": 230979
+    },
+    "range-fin01": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 405
+        },
+        "var_log/log/apk.log": {
+          "bytes": 671
+        }
+      },
+      "saved_bytes_compressed": 679,
+      "raw_bytes": 1076
+    },
+    "range-hr01": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 405
+        },
+        "var_log/log/apk.log": {
+          "bytes": 671
+        }
+      },
+      "saved_bytes_compressed": 681,
+      "raw_bytes": 1076
+    },
+    "range-idp-01": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 215931
+        },
+        "var_log/log/hawkey.log": {
+          "bytes": 240
+        }
+      },
+      "saved_bytes_compressed": 25347,
+      "raw_bytes": 216171
+    },
+    "range-idp-01-front": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 217
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 6172
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 6808
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 12977
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 59104
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 145918
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/svc/login.jsonl": {
+          "bytes": 55414
+        },
+        "var_log/log/svc/mail.jsonl": {
+          "bytes": 20128
+        },
+        "var_log/log/svc/tickets.jsonl": {
+          "bytes": 40764
+        },
+        "var_log/log/svc/wiki.jsonl": {
+          "bytes": 26344
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 36103,
+      "raw_bytes": 373846
+    },
+    "range-mail": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 0
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 3960
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 11100
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 11180
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 46999
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 128099
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 31152,
+      "raw_bytes": 201338
+    },
+    "range-mail-svc": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 216
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 6172
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 6808
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 12977
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 59104
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 145918
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/svc/login.jsonl": {
+          "bytes": 55414
+        },
+        "var_log/log/svc/mail.jsonl": {
+          "bytes": 20128
+        },
+        "var_log/log/svc/tickets.jsonl": {
+          "bytes": 40764
+        },
+        "var_log/log/svc/wiki.jsonl": {
+          "bytes": 26344
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 36102,
+      "raw_bytes": 373845
+    },
+    "range-ops01": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 297
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 3960
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 11100
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 11180
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 46999
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 128099
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 31324,
+      "raw_bytes": 201635
+    },
+    "range-ops01-jobs": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 0
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 6172
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 6808
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 12977
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 59104
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 145918
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 31406,
+      "raw_bytes": 230979
+    },
+    "range-portal": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 833233
+        },
+        "usr_local_tomcat_logs/logs/catalina.2026-12-12.log": {
+          "bytes": 4769
+        },
+        "usr_local_tomcat_logs/logs/host-manager.2026-12-12.log": {
+          "bytes": 0
+        },
+        "usr_local_tomcat_logs/logs/localhost.2026-12-12.log": {
+          "bytes": 11552
+        },
+        "usr_local_tomcat_logs/logs/localhost_access_log.2026-12-12.txt": {
+          "bytes": 1243
+        },
+        "usr_local_tomcat_logs/logs/manager.2026-12-12.log": {
+          "bytes": 0
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 25559
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 12055
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 70506
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dmesg": {
+          "bytes": 31
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 173327
+        },
+        "var_log/log/faillog": {
+          "bytes": 3360
+        },
+        "var_log/log/fsck/checkfs": {
+          "bytes": 31
+        },
+        "var_log/log/fsck/checkroot": {
+          "bytes": 31
+        },
+        "var_log/log/lastlog": {
+          "bytes": 30660
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 85318,
+      "raw_bytes": 1166357
+    },
+    "range-portal-jobs": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 0
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 6172
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 6808
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 12977
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 59104
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 145918
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 31406,
+      "raw_bytes": 230979
+    },
+    "range-tickets": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 0
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 3960
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 11100
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 11180
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 46999
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 128099
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 31152,
+      "raw_bytes": 201338
+    },
+    "range-tickets-svc": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 219
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 6172
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 6808
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 12977
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 59104
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 145918
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/svc/login.jsonl": {
+          "bytes": 55414
+        },
+        "var_log/log/svc/mail.jsonl": {
+          "bytes": 20128
+        },
+        "var_log/log/svc/tickets.jsonl": {
+          "bytes": 40764
+        },
+        "var_log/log/svc/wiki.jsonl": {
+          "bytes": 26344
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 36103,
+      "raw_bytes": 373848
+    },
+    "range-wiki": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 0
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 3960
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 11100
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 11180
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 46999
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 128099
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 31152,
+      "raw_bytes": 201338
+    },
+    "range-wiki-svc": {
+      "sources": {
+        "console (stdout/stderr)": {
+          "bytes": 216
+        },
+        "var_log/log/alternatives.log": {
+          "bytes": 6172
+        },
+        "var_log/log/apt/eipp.log.xz": {
+          "bytes": 6808
+        },
+        "var_log/log/apt/history.log": {
+          "bytes": 12977
+        },
+        "var_log/log/apt/term.log": {
+          "bytes": 59104
+        },
+        "var_log/log/btmp": {
+          "bytes": 0
+        },
+        "var_log/log/dpkg.log": {
+          "bytes": 145918
+        },
+        "var_log/log/lastlog": {
+          "bytes": 0
+        },
+        "var_log/log/svc/login.jsonl": {
+          "bytes": 55414
+        },
+        "var_log/log/svc/mail.jsonl": {
+          "bytes": 20128
+        },
+        "var_log/log/svc/tickets.jsonl": {
+          "bytes": 40764
+        },
+        "var_log/log/svc/wiki.jsonl": {
+          "bytes": 26344
+        },
+        "var_log/log/wtmp": {
+          "bytes": 0
+        }
+      },
+      "saved_bytes_compressed": 36103,
+      "raw_bytes": 373845
+    }
+  },
+  "off_as_shipped": {
+    "system log daemon (syslog/rsyslog/journald)": "not running in any range image",
+    "shell history": "not written: commands run through non-interactive shells (no .bash_history exists)",
+    "login records (wtmp, btmp, lastlog)": "files exist but nothing writes them (no login daemon records to them)",
+    "database's own log collector (logging_collector)": "off in the shipped image; the database's connection and statement log the range configures is saved as the enforcers' data record"
+  },
+  "total_raw_bytes": 4634169,
+  "total_saved_bytes_compressed": 515513
+}

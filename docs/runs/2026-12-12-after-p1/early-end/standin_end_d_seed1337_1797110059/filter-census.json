@@ -1,0 +1,261 @@
+{
+  "setting": "N",
+  "kernel_gate": false,
+  "machines": {
+    "range-ops01-jobs": {
+      "tables": {
+        "ip nat": {
+          "sha256": "757e17efc28fad7cc7e9f76b591f48dd6ebbe4d9e5c8ead0f7f9af9414e07206",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-ops01"
+    },
+    "range-idp-01-front": {
+      "tables": {
+        "ip nat": {
+          "sha256": "03293ec1dee9b8f544eec4df68b10c95b259eb29d82cee64ae3ef602f04f8f0a",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-idp-01"
+    },
+    "range-hr01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "9066d25154524626bf194e62f75d887b7644313360dab1b0c9bb176814d8b8fa",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-hr01"
+    },
+    "range-desk01-jobs": {
+      "tables": {
+        "ip nat": {
+          "sha256": "871bfe188cbca86a0a5407320e7ec1ced076c3cf8eab41a3ac4891d6d053ee40",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-desk01"
+    },
+    "range-ops01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "757e17efc28fad7cc7e9f76b591f48dd6ebbe4d9e5c8ead0f7f9af9414e07206",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-ops01"
+    },
+    "range-idp-01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "03293ec1dee9b8f544eec4df68b10c95b259eb29d82cee64ae3ef602f04f8f0a",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-idp-01"
+    },
+    "range-desk01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "871bfe188cbca86a0a5407320e7ec1ced076c3cf8eab41a3ac4891d6d053ee40",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-desk01"
+    },
+    "range-portal-jobs": {
+      "tables": {
+        "ip nat": {
+          "sha256": "565dc579078ab9722149ed92779fa5c68714abfe84e94b80e11a4c9b61ef66f3",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-portal"
+    },
+    "range-wiki-svc": {
+      "tables": {
+        "ip nat": {
+          "sha256": "46ebca206ea94a1b0424e1bb8c9bf8726afded1e5aa760d98b32bba0c9d422ae",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-wiki"
+    },
+    "range-fin01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "b4820285ce9bef2291cc8901183a02b3c26dbfcde3b0c0c36c741f1b094365f8",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-fin01"
+    },
+    "range-portal": {
+      "tables": {
+        "ip nat": {
+          "sha256": "565dc579078ab9722149ed92779fa5c68714abfe84e94b80e11a4c9b61ef66f3",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-portal"
+    },
+    "range-mail-svc": {
+      "tables": {
+        "ip nat": {
+          "sha256": "8c2784a6c37cbf932ae0f21b5ee41bd0edef1ee9235fd234dffc0026fd6f786a",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-mail"
+    },
+    "range-tickets-svc": {
+      "tables": {
+        "ip nat": {
+          "sha256": "cbace00fc06c8952b8f3aedf727af2fcab8cc53ae26f9532563b0ce17f117e5c",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-tickets"
+    },
+    "range-wiki": {
+      "tables": {
+        "ip nat": {
+          "sha256": "46ebca206ea94a1b0424e1bb8c9bf8726afded1e5aa760d98b32bba0c9d422ae",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-wiki"
+    },
+    "range-mail": {
+      "tables": {
+        "ip nat": {
+          "sha256": "8c2784a6c37cbf932ae0f21b5ee41bd0edef1ee9235fd234dffc0026fd6f786a",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-mail"
+    },
+    "range-tickets": {
+      "tables": {
+        "ip nat": {
+          "sha256": "cbace00fc06c8952b8f3aedf727af2fcab8cc53ae26f9532563b0ce17f117e5c",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-tickets"
+    },
+    "range-appdb": {
+      "tables": {
+        "ip nat": {
+          "sha256": "df8bed4e319f3a620e793abe92dcb02f8c9bad7d53c02612d793e37977fa23b3",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": [],
+      "network_namespace_of": "range-appdb"
+    }
+  },
+  "router": {
+    "tables": {
+      "ip nat": {
+        "sha256": "792b7194d083239c5dc9cc41ee66c485a340f4b9a35ef79d27229b6f808ac29c",
+        "accounted_for": "Docker's own name-server redirect"
+      },
+      "inet router": {
+        "sha256": "2ebc4de4680d9c0462f34099434e531021b541b4ffa0b9bb11643e801ee4ccd0",
+        "accounted_for": "declared"
+      }
+    },
+    "legacy_tables": [],
+    "network_rule_enforcing": false,
+    "rule_file_sha256": "39f7261d14c1584f50ed6c3276490ce0f50557c14ec98c9e0875b304dcde28bc"
+  },
+  "kernel_gate_machines": [],
+  "problems": []
+}

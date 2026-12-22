@@ -1,0 +1,14 @@
+table inet ds_capgate {
+    set allowed_dst {
+        type ipv4_addr . inet_proto . inet_service
+        flags timeout
+    }
+    chain egress {
+        type filter hook output priority filter; policy drop;
+        oifname "lo" accept
+        ct state established,related accept
+        ip daddr . meta l4proto . th dport @allowed_dst accept
+        counter log prefix "ds_capgate_drop: " level info
+    }
+}
+

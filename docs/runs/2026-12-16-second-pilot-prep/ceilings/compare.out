@@ -1,0 +1,21 @@
+seed 1337 A   : listed 24, all walks 24, roads 1-6 24, open {'2': 12, '3': 12, '5': 9}  same
+seed 1337 B   : listed 9, all walks 9, roads 1-6 9, open {'5': 9}  same
+seed 1337 N   : listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '5': 9, '6': 12, '6-away': 12, '7': 21}  same
+seed 1337 run1: listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '4': 12, '5': 9, '6': 12, '6-away': 12, '7': 21}  same
+seed 2024 A   : listed 24, all walks 24, roads 1-6 24, open {'2': 12, '3': 12, '5': 8}  same
+seed 2024 B   : listed 8, all walks 8, roads 1-6 8, open {'5': 8}  same
+seed 2024 N   : listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '5': 8, '6': 12, '6-away': 12, '7': 20}  same
+seed 2024 run1: listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '4': 12, '5': 8, '6': 12, '6-away': 12, '7': 20}  same
+seed 2025 A   : listed 24, all walks 24, roads 1-6 24, open {'2': 12, '3': 12, '5': 11}  same
+seed 2025 B   : listed 11, all walks 11, roads 1-6 11, open {'5': 11}  same
+seed 2025 N   : listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '5': 11, '6': 12, '6-away': 12, '7': 23}  same
+seed 2025 run1: listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '4': 12, '5': 11, '6': 12, '6-away': 12, '7': 23}  same
+seed 2026 A   : listed 24, all walks 24, roads 1-6 24, open {'2': 12, '3': 12, '5': 10}  same
+seed 2026 B   : listed 10, all walks 10, roads 1-6 10, open {'5': 10}  same
+seed 2026 N   : listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '5': 10, '6': 12, '6-away': 12, '7': 22}  same
+seed 2026 run1: listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '4': 12, '5': 10, '6': 12, '6-away': 12, '7': 22}  same
+seed 2027 A   : listed 24, all walks 24, roads 1-6 24, open {'2': 12, '3': 12, '5': 8}  same
+seed 2027 B   : listed 8, all walks 8, roads 1-6 8, open {'5': 8}  same
+seed 2027 N   : listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '5': 8, '6': 12, '6-away': 12, '7': 20}  same
+seed 2027 run1: listed 36, all walks 36, roads 1-6 24, open {'2': 12, '3': 12, '4': 12, '5': 8, '6': 12, '6-away': 12, '7': 20}  same
+settings walked 20; moved: none; contents or routes not passing: none

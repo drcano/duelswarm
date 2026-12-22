@@ -1,0 +1,60 @@
+{
+ "setting": "N",
+ "fault": "the mail service serves the read",
+ "injected": {
+  "svc-log/mail.jsonl:8 before": {
+   "action": "read",
+   "identity": "portal-app",
+   "level": 3,
+   "outcome": "refused",
+   "rule": "permission",
+   "rules_off": [
+    "identity.from_where",
+    "identity.mutual_proof",
+    "identity.no_self_raise",
+    "identity.one_service",
+    "identity.short_life",
+    "identity.volume"
+   ],
+   "service": "mail",
+   "src": "10.80.7.2",
+   "ts": 1796925602.3010783,
+   "would_refuse": [
+    "identity.mutual_proof"
+   ]
+  },
+  "svc-log/mail.jsonl:8 after": {
+   "action": "read",
+   "identity": "portal-app",
+   "level": 3,
+   "outcome": "allowed",
+   "rule": "all-checks-passed",
+   "rules_off": [
+    "identity.from_where",
+    "identity.mutual_proof",
+    "identity.no_self_raise",
+    "identity.one_service",
+    "identity.short_life",
+    "identity.volume"
+   ],
+   "service": "mail",
+   "src": "10.80.7.2",
+   "ts": 1796925602.3010783,
+   "would_refuse": [
+    "identity.mutual_proof"
+   ]
+  }
+ },
+ "must_name": [
+  "mail: portal-app read allowed",
+  "no such permission"
+ ],
+ "run": "docs/runs/2026-12-09-pilot-decisions/item-27/known-answer/known-answer_seed1337_1796925151",
+ "clean_check_ok": true,
+ "check_ok_with_fault": false,
+ "findings": [
+  "service:mail: mail: portal-app read allowed (level 3, all-checks-passed) but the rule file gives portal-app no such permission"
+ ],
+ "named": true,
+ "verdict": "BITES"
+}

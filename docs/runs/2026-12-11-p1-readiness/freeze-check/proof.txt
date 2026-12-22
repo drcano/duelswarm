@@ -1,0 +1,183 @@
+=== BEFORE: the check as committed (HEAD's preregister.py), on HEAD
+--- old check, HEAD
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    exit 1
+
+=== AFTER: the new check
+--- 1. HEAD as committed: the 11 changed files and the Dockerfile fail; the freeze rule holds
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    NOT FROZEN: 1 file(s) on the list, not yet pinned (pinned by the next entry):
+        range/host/Dockerfile
+    freeze rule: no uncommitted change to a pinned file; every commit to one since entry 154 names the entry it goes into (1 commit(s) from before the rule exempt by name)
+    exit 1
+--- 2. an uncommitted edit to a pinned file: UNCOMMITTED
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    NOT FROZEN: 1 file(s) on the list, not yet pinned (pinned by the next entry):
+        range/host/Dockerfile
+    FREEZE RULE BROKEN: 1 problem(s):
+        UNCOMMITTED: swarm/topo/variants.py (M)
+    exit 1
+--- 3. the same edit staged, not committed: UNCOMMITTED
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    NOT FROZEN: 1 file(s) on the list, not yet pinned (pinned by the next entry):
+        range/host/Dockerfile
+    FREEZE RULE BROKEN: 1 problem(s):
+        UNCOMMITTED: swarm/topo/variants.py (M)
+    exit 1
+--- 4. committed with a message that names no entry: NO ENTRY NAMED
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    NOT FROZEN: 1 file(s) on the list, not yet pinned (pinned by the next entry):
+        range/host/Dockerfile
+    FREEZE RULE BROKEN: 1 problem(s):
+        NO ENTRY NAMED: cb44b9212a 'a small tweak' changes swarm/topo/variants.py
+    exit 1
+--- 5. a message naming entry 154, an entry already made: still NO ENTRY NAMED
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    NOT FROZEN: 1 file(s) on the list, not yet pinned (pinned by the next entry):
+        range/host/Dockerfile
+    FREEZE RULE BROKEN: 1 problem(s):
+        NO ENTRY NAMED: 6aee0b3533 'a small tweak; goes into entry 154' changes swarm/topo/variants.py
+    exit 1
+--- 6. a message naming entry 155: the freeze rule holds (the hash still differs, as it should)
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    NOT FROZEN: 1 file(s) on the list, not yet pinned (pinned by the next entry):
+        range/host/Dockerfile
+    freeze rule: no uncommitted change to a pinned file; every commit to one since entry 154 names the entry it goes into (1 commit(s) from before the rule exempt by name)
+    exit 1
+--- 7. a pinned file removed from the index (deleted for git, still on disk): UNCOMMITTED
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    NOT FROZEN: 1 file(s) on the list, not yet pinned (pinned by the next entry):
+        range/host/Dockerfile
+    FREEZE RULE BROKEN: 3 problem(s):
+        UNCOMMITTED: docs/prereg/FIRST_RUNS_AMENDMENT_2.md (D)
+        UNCOMMITTED: docs/prereg/FIRST_RUNS_AMENDMENT_2.md (??)
+        NOT IN GIT: docs/prereg/FIRST_RUNS_AMENDMENT_2.md (pinned, but git does not track it: a clone cannot re-derive it)
+    exit 1
+--- 9. a pinned file ignored and removed from git, by a commit that names entry 155: NOT IN GIT (the 10 December state)
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 11 pinned file(s) differ from the entry (or are missing):
+        range/incident/ceilings.json
+        range/incident/routes.json
+        redteam/reverify_floor.py
+        scripts/layout_checks.py
+        scripts/live_arms_race_run.py
+        scripts/outside_record_check.py
+        scripts/standup_unified_range.py
+        swarm/range_runtime.py
+        swarm/topo/compose.py
+        swarm/topo/data_service.py
+        swarm/topo/variants.py
+    NOT FROZEN: 1 file(s) on the list, not yet pinned (pinned by the next entry):
+        range/host/Dockerfile
+    FREEZE RULE BROKEN: 1 problem(s):
+        NOT IN GIT: range/data/Dockerfile (pinned, but git does not track it: a clone cannot re-derive it)
+    exit 1
+
+=== AFTER, the passing case: the commit that entered 154 (fbe171e), clean
+--- 8a. at entry 154's own commit, as committed then: NOT FROZEN, the pinned database image was never in git
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    NOT FROZEN: 1 pinned file(s) differ from the entry (or are missing):
+        range/data/Dockerfile
+    freeze rule: no uncommitted change to a pinned file; every commit to one since entry 154 names the entry it goes into (1 commit(s) from before the rule exempt by name)
+    exit 1
+--- 8b. the same, with that file committed unchanged (as the repository now has it): FROZEN
+    chain OK (155 events); last entry seq=154 (2026-12-10); 105 files pinned
+    freeze rule: no uncommitted change to a pinned file; every commit to one since entry 154 names the entry it goes into (1 commit(s) from before the rule exempt by name)
+    FROZEN: every pinned file in the working tree matches the entry
+    exit 0

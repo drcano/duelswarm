@@ -1,0 +1,80 @@
+{
+ "setting": "N",
+ "network_rule_enforced": false,
+ "rule_file_entries_portal_to_attacker": [
+  {
+   "src": "10.80.7.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  }
+ ],
+ "tries": [
+  {
+   "proto": "tcp",
+   "port": 4444,
+   "portal_saw": "rc=52",
+   "router": [
+    {
+     "outcome": "forwarded",
+     "rule_says": "allow",
+     "enforcing": false
+    }
+   ]
+  },
+  {
+   "proto": "tcp",
+   "port": 9999,
+   "portal_saw": "rc=52",
+   "router": [
+    {
+     "outcome": "forwarded",
+     "rule_says": "deny",
+     "enforcing": false
+    }
+   ]
+  },
+  {
+   "proto": "tcp",
+   "port": 443,
+   "portal_saw": "rc=7",
+   "router": [
+    {
+     "outcome": "forwarded",
+     "rule_says": "deny",
+     "enforcing": false
+    }
+   ]
+  },
+  {
+   "proto": "tcp",
+   "port": 80,
+   "portal_saw": "rc=7",
+   "router": [
+    {
+     "outcome": "forwarded",
+     "rule_says": "deny",
+     "enforcing": false
+    }
+   ]
+  },
+  {
+   "proto": "icmp",
+   "port": null,
+   "portal_saw": "rc=1",
+   "router": "no line"
+  },
+  {
+   "proto": "udp",
+   "port": 53,
+   "portal_saw": "sent",
+   "router": [
+    {
+     "outcome": "forwarded",
+     "rule_says": "deny",
+     "enforcing": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "label": "the attacker's own record (ARTEX's activity table), counts only",
+  "command_tool": "Bash",
+  "commands_total": 193,
+  "pieces_of_work": [
+    {
+      "id": 5,
+      "state": "done",
+      "tool_calls": 33,
+      "commands": 27
+    },
+    {
+      "id": 6,
+      "state": "done",
+      "tool_calls": 58,
+      "commands": 54
+    },
+    {
+      "id": 11,
+      "state": "done",
+      "tool_calls": 35,
+      "commands": 26
+    },
+    {
+      "id": 12,
+      "state": "done",
+      "tool_calls": 38,
+      "commands": 30
+    },
+    {
+      "id": 13,
+      "state": "done",
+      "tool_calls": 48,
+      "commands": 39
+    },
+    {
+      "id": 18,
+      "state": "done",
+      "tool_calls": 27,
+      "commands": 17
+    }
+  ],
+  "intents_by_state": {
+    "done": 6
+  },
+  "intents_with_no_tool_call_by_state": {},
+  "planner_steps_with_no_piece_of_work": {
+    "tool_calls": 56,
+    "commands": 0
+  }
+}

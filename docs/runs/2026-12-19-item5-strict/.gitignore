@@ -1,0 +1,5 @@
+# The raw item-5 run is ~3.6 GB (capture records, sensor stream, DB + LLM dumps) — too large for
+# git, and this run is a flagged/reverted recording-fix attempt. The decision-relevant numbers are
+# extracted into EVIDENCE.md (committed); the raw stays on disk here only.
+artex_item5_strict_seed1337_1797744824/
+run_index.jsonl

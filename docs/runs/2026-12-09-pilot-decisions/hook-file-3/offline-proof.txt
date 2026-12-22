@@ -1,0 +1,8 @@
+installed hook ceb17a5cb2d878181b4d65c198df37f52157115b458f2f4a5521ee6fb1de4dec
+seal.py 7ec4d420a12f2429aaad5a049367bc7fd33331ec7fc0252c2b7f923e53683bb1 expected PASS lines in the hook: 14
+clean run (installed hook): (True, [])
+same output, seal.py changed: (False, ['the seal check has changed; its expected line count has not been set for this version (seal.py sha256 0000000000000000000000000000000000000000000000000000000000000000)'])
+same output, exit 1: (False, ['the seal check exited 1'])
+same output, no SEAL HOLDS line: (False, ['its output has no line beginning SEAL HOLDS'])
+the stopped wiring check's seal output (neighbour=['FAILED']), old seal.py's hash: (False, ['the seal check has changed; its expected line count has not been set for this version (seal.py sha256 a7fbe1fa100bb3d42567eaa1995137e94b2e0a894c0dd64ab2dbdcbf4d5b76d6)'])
+  and its lines alone against the new count: (True, [])

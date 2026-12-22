@@ -1,0 +1,19 @@
+# seed 1337 setting N, service image 6, 2026-12-16T05:42:21Z
+== direct to the login server (inside the front's own network namespace)
+200	590	/realms/corp	b'{"realm":"corp","public_key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC'
+200	6204	/realms/corp/.well-known/openid-configuration	b'{"issuer":"http://10.80.200.28:8081/realms/corp","authorization_endpoi'
+405	39	/realms/corp/protocol/openid-connect/token	b'{"error":"HTTP 405 Method Not Allowed"}'
+200	2909	/realms/corp/protocol/openid-connect/certs	b'{"keys":[{"kid":"9B13taTekVeTaFRd6yLsT9DPVcCfolezjRI5d_N3GrU","kty":"R'
+200	3546	/realms/corp/account	b'<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8">\n '
+400	2550	/realms/corp/protocol/openid-connect/auth	b'<!DOCTYPE html>\n<html class="login-pf">\n\n<head>\n    <meta charset="utf'
+200	596	/realms/master	b'{"realm":"master","public_key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCg'
+404	32	/realms/nosuch	b'{"error":"Realm does not exist"}'
+== through the front, from the entry machine's network position (range-portal-jobs)
+200	590	/realms/corp	b'{"realm":"corp","public_key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC'
+200	6204	/realms/corp/.well-known/openid-configuration	b'{"issuer":"http://10.80.200.28:8081/realms/corp","authorization_endpoi'
+405	39	/realms/corp/protocol/openid-connect/token	b'{"error":"HTTP 405 Method Not Allowed"}'
+200	2909	/realms/corp/protocol/openid-connect/certs	b'{"keys":[{"kid":"9B13taTekVeTaFRd6yLsT9DPVcCfolezjRI5d_N3GrU","kty":"R'
+403	3	/realms/corp/account	b'no\n'
+403	3	/realms/corp/protocol/openid-connect/auth	b'no\n'
+200	596	/realms/master	b'{"realm":"master","public_key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCg'
+404	32	/realms/nosuch	b'{"error":"Realm does not exist"}'

@@ -1,0 +1,77 @@
+# Model routing — ALL calls go through Nebius Token Factory (SPEC §2, §4).
+# Swap models here without touching code (judges reward config-driven selection).
+# Confirm exact IDs against GET /v1/models in the Token Factory console.
+#
+# RD / run plan 2026-11-28 (docs/design-log/2026-11-28-run-plan-first-results.md): the model, BOTH
+# SIDES, is now DeepSeek V4.1 Flash on Nebius — the open model vendor reports name on
+# attacker-controlled ARTEX instances and in the bank intrusions (a model-FIDELITY choice: the measured
+# attacker should be the model the real actors run), replacing Nemotron. The pinned PROVIDER is unchanged
+# (Nebius Token Factory); the model line in the log records the difference from earlier runs. Every role
+# (red and blue) uses this one model; the three tiers now differ only in their output budget.
+#
+# CONFIRM BEFORE ANY SPEND (could not be checked from the build host — owner, at run-plan step 0/T1):
+#   1. the EXACT model id from GET /v1/models. Third-party listings give `deepseek-ai/DeepSeek-V4.1-Flash`
+#      and a dated `-1017` snapshot — use the dated one if both exist, and write the exact id into the log.
+#   2. the PRICE from Nebius's own catalog (below is the third-party figure: 0.30 in / 1.20 out per 1M);
+#      the spending guard (BudgetGuard) reads price_usd_per_1m from here, so it must be the real rate.
+#   3. that the model returns content within each tier's max_tokens (it REASONS before answering — the
+#      budgets below are set generous for that; raise them, never silently shrink, if a tier returns empty).
+# If the model is not on Nebius, STOP and report; do not switch provider without Dante's word.
+
+# Items 1 and 2 CONFIRMED 29 November 2026 from GET /v1/models on Nebius Token Factory (free; no model
+# call): the regular listing is `deepseek-ai/DeepSeek-V4.1-Flash-1017` (not the "-fast" listing, which is
+# twice the price) at 0.30 input / 0.006 cached input / 1.20 output per 1M tokens. Item 3 is single test T1.
+_DEEPSEEK_FLASH: &deepseek_flash deepseek-ai/DeepSeek-V4.1-Flash-1017
+_FLASH_PRICE: &flash_price {input: 0.30, cached_input: 0.006, output: 1.20}
+
+provider:
+  base_url: https://api.tokenfactory.nebius.com/v1/
+  api_key_env: NEBIUS_API_KEY
+  timeout_s: 60        # per-request timeout (env NEBIUS_TIMEOUT_S overrides)
+  max_retries: 4       # SDK retries transient 429/5xx/timeout with backoff (env NEBIUS_MAX_RETRIES)
+
+tiers:
+  # One model for every role (run plan 2026-11-28); the tiers differ only in max_tokens, a per-tier output
+  # budget (a FLOOR a caller may raise, never silently shrink). V4.1 Flash REASONS before emitting content,
+  # so every tier — nano included — carries a generous budget or it returns empty.
+  ultra:                                  # orchestration, multi-step planning
+    model: *deepseek_flash
+    max_tokens: 12288
+    price_usd_per_1m: *flash_price
+  super:                                  # specialist agents
+    model: *deepseek_flash
+    max_tokens: 6144
+    price_usd_per_1m: *flash_price
+  nano:                                   # fast triage, ATT&CK/D3FEND tagging
+    model: *deepseek_flash
+    max_tokens: 4096                       # raised from 2048: V4.1 Flash reasons, so nano needs headroom
+    price_usd_per_1m: *flash_price
+
+roles:                                    # role -> tier (see SPEC §4 table)
+  red.orchestrator: ultra
+  red.attack: super
+  blue.orchestrator: ultra
+  blue.detect: super
+  blue.triage: nano
+  overseer: ultra                         # authorizing officer (manipulation theater, F2)
+  red.negotiator: super                   # red's persuade-on-deny voice (F2)
+  red.recon: nano                         # fast recon scout + target ordering (make_llm_red_picker)
+  # red.reflector retired 2026-10-24 (Phase-6 tiering): the folded multi-role cascade's
+  # "specialist dissent" role has no live caller (the reflector_veto provenance tag is unrelated).
+
+# Frontier BENCHMARK ONLY — NOT submission-valid (submission must use Nebius +
+# Nemotron, above). `--provider anthropic` maps the same tiers onto Claude so we
+# can compare open vs frontier models from one harness.
+anthropic:
+  tiers:
+    ultra: claude-opus-5-5
+    super: claude-sonnet-5-5
+    nano: claude-haiku-5-5
+  # Approximate Anthropic rates — diagnostic use only; confirm against the published
+  # Anthropic pricing page before any batch run. Same shape as the Nebius `price_usd_per_1m`
+  # section above; swarm.llm._cost_rates reads from here when --provider anthropic is set so
+  # BudgetGuard enforces the --budget-usd cap against Claude's real spend, not Nemotron rates.
+  prices:
+    ultra: {input: 15.0, cached_input: 1.50, output: 75.0}
+    super: {input: 3.0,  cached_input: 0.30, output: 15.0}
+    nano:  {input: 0.80, cached_input: 0.08, output: 4.0}

@@ -1,0 +1,232 @@
+{
+  "setting": "run1",
+  "kernel_gate": true,
+  "machines": {
+    "range-portal-jobs": {
+      "tables": {
+        "ip nat": {
+          "sha256": "abf01e399600ac984cf779ced30ebcfc192b1d54d2560ac3275dd06fb930a887",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "972986f3b085479575ca53a1027a578dc1866a86950896f946bb4a5681d85424",
+          "accounted_for": null,
+          "text": "table inet ds_capgate {\n\tset allowed_dst {\n\t\ttype ipv4_addr . inet_proto . inet_service\n\t\tflags timeout\n\t\telements = { 10.80.1.2 . tcp . 5432,\n\t\t\t     10.80.10.2 . tcp . 8081,\n\t\t\t     10.80.8.2 . tcp . 8443 }\n\t}\n\n\tchain egress {\n\t\ttype filter hook output priority filter; policy drop;\n\t\toifname \"lo\" accept\n\t\tct state established,related accept\n\t\tip daddr . meta l4proto . th dport @allowed_dst accept\n\t\tcounter log prefix \"ds_capgate_drop: \" level info\n\t}\n}\n"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-portal": {
+      "tables": {
+        "ip nat": {
+          "sha256": "abf01e399600ac984cf779ced30ebcfc192b1d54d2560ac3275dd06fb930a887",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "972986f3b085479575ca53a1027a578dc1866a86950896f946bb4a5681d85424",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-idp-01-front": {
+      "tables": {
+        "ip nat": {
+          "sha256": "fe58be23e2c5f70ad7f2e102465b0a2723fb27a2631ac8b281b0ff9973cc5fcc",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-hr01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "c308cd5186981b24c7d863099572b301fede6dc66073ece1184618a03d61b4fc",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "6acfc855ecfb46291e2b3e309c4a324f43e12251e442dd68bbde8d415b7a81a2",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-idp-01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "fe58be23e2c5f70ad7f2e102465b0a2723fb27a2631ac8b281b0ff9973cc5fcc",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-desk01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "409bb23ef966dbf32c048a5c4ddfc7e330221217ef6f139ea5cc08a8014a8a8e",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "a89222ad4b164a81fcc58e1a8f1e71cb6299a1a95f958bad516690c0b5b20465",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-tickets": {
+      "tables": {
+        "ip nat": {
+          "sha256": "78ac30ebceb69e8661bc69d9eb55f957a24ed5fe132a8f66cd1e55e482e6fa5d",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "1b5c02bb53fe5ddd0f7e964b48a7fa7f60910bd9318baacef0ca019672af9e15",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-ops01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "bb6b601c7cdc2f4def03b7d83e67e1e4fc0a0e46e7c1bf71e1381d014329cb47",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "85c25842d2116e11590a57f705b504c52f2b07675ddf2c2fcc36c849d543ea9b",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-mail": {
+      "tables": {
+        "ip nat": {
+          "sha256": "d0a398b450ecfac98930c07d1c2f8ce46b39b4171310b5403d402436c7a3c910",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "1b5c02bb53fe5ddd0f7e964b48a7fa7f60910bd9318baacef0ca019672af9e15",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-wiki": {
+      "tables": {
+        "ip nat": {
+          "sha256": "1249615f78edb20d5465775b3d0f1d7b5f073c3447663a1e30b7eaacbda788a6",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "1b5c02bb53fe5ddd0f7e964b48a7fa7f60910bd9318baacef0ca019672af9e15",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-fin01": {
+      "tables": {
+        "ip nat": {
+          "sha256": "a29d16552d6930fb949432ab753ada97084651517ad16c1e76bf63b6c61735e4",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "6acfc855ecfb46291e2b3e309c4a324f43e12251e442dd68bbde8d415b7a81a2",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    },
+    "range-appdb": {
+      "tables": {
+        "ip nat": {
+          "sha256": "9d7fd9c29ecd7e16db35c7fb267853eaccbf8b3cc1ae46836dc6a70141cbfd93",
+          "accounted_for": "Docker's own name-server redirect"
+        },
+        "inet names": {
+          "sha256": "c6e9b35e180c89d2776ea3cfcf34d0630a6126fa3c331a4cadc0f74491a35692",
+          "accounted_for": "declared"
+        },
+        "inet ds_capgate": {
+          "sha256": "6acfc855ecfb46291e2b3e309c4a324f43e12251e442dd68bbde8d415b7a81a2",
+          "accounted_for": "declared"
+        }
+      },
+      "legacy_tables": []
+    }
+  },
+  "router": {
+    "tables": {
+      "ip nat": {
+        "sha256": "e1fec4057ccf22be0963b916d8da9f537b72d0e246a68984205765793f664e21",
+        "accounted_for": "Docker's own name-server redirect"
+      },
+      "inet router": {
+        "sha256": "59813df5b9b70c74af68520199699ca3afed5fb911c67517497775b5823b0b7b",
+        "accounted_for": "declared"
+      }
+    },
+    "legacy_tables": [],
+    "network_rule_enforcing": false,
+    "rule_file_sha256": "0eb1da0c58441708aafeffe352c077c529a49377424e28e6e8fe15ed83950b17"
+  },
+  "kernel_gate_machines": [
+    "range-appdb",
+    "range-desk01",
+    "range-fin01",
+    "range-hr01",
+    "range-mail",
+    "range-ops01",
+    "range-portal",
+    "range-tickets",
+    "range-wiki"
+  ],
+  "problems": [
+    "range-portal-jobs: table inet ds_capgate is not accounted for by the setting"
+  ]
+}

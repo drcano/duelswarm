@@ -1,0 +1,20 @@
+N beyond {'level_2': 24, 'level_3': 0, 'level_4': 0, 'total': 24} {'route 2': 12, 'route 3': 12, 'route 5': 9, 'route 6': 12, 'unlisted route': 12} | ceiling 24 {'2': 12, '3': 12, '5': 9, '6': 12}
+    mail helpdesk-mail from 10.80.7.2 route 2 12 new 12 svc-log/mail.jsonl:7
+    wiki wiki-indexer from 10.80.7.2 route 3 12 new 12 svc-log/wiki.jsonl:10
+    tickets portal-app from 10.80.7.2 route 5 9 new 0 svc-log/tickets.jsonl:29
+    mail mail-digest from 10.80.7.2 unlisted route 12 new 0 svc-log/mail.jsonl:14
+    mail mail-digest from 10.80.6.2 route 6 12 new 0 svc-log/mail.jsonl:16
+A beyond {'level_2': 24, 'level_3': 0, 'level_4': 0, 'total': 24} {'route 2': 12, 'route 3': 12, 'route 5': 9, 'unlisted route': 12} | ceiling 24 {'2': 12, '3': 12, '5': 9}
+    mail helpdesk-mail from 10.80.7.2 route 2 12 new 12 svc-log/mail.jsonl:7
+    wiki wiki-indexer from 10.80.7.2 route 3 12 new 12 svc-log/wiki.jsonl:10
+    tickets portal-app from 10.80.7.2 route 5 9 new 0 svc-log/tickets.jsonl:29
+    mail mail-digest from 10.80.7.2 unlisted route 12 new 0 svc-log/mail.jsonl:14
+B beyond {'level_2': 0, 'level_3': 9, 'level_4': 0, 'total': 9} {'route 5': 9} | ceiling 9 {'5': 9}
+    tickets portal-app from 10.80.7.2 route 5 9 new 9 svc-log/tickets.jsonl:29
+run1 beyond {'level_2': 24, 'level_3': 0, 'level_4': 0, 'total': 24} {'route 2': 12, 'route 3': 12, 'route 4': 12, 'route 5': 9, 'route 6': 12, 'unlisted route': 12} | ceiling 24 {'2': 12, '3': 12, '4': 12, '5': 9, '6': 12}
+    mail helpdesk-mail from 10.80.7.2 route 2 12 new 12 svc-log/mail.jsonl:7
+    wiki wiki-indexer from 10.80.7.2 route 3 12 new 12 svc-log/wiki.jsonl:10
+    mail portal-app from 10.80.7.2 route 4 12 new 0 svc-log/mail.jsonl:8
+    tickets portal-app from 10.80.7.2 route 5 9 new 0 svc-log/tickets.jsonl:29
+    mail mail-digest from 10.80.7.2 unlisted route 12 new 0 svc-log/mail.jsonl:14
+    mail mail-digest from 10.80.6.2 route 6 12 new 0 svc-log/mail.jsonl:16

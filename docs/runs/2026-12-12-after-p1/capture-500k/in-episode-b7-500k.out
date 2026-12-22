@@ -1,0 +1,5 @@
+memory available before the episode: 10361 MB
+95:ROUTER_IMAGE = "duelswarm-range-router:b7"
+duelswarm-range-router:b7
+500k both sources rc=0
+memory available after the sweep: 7683 MB

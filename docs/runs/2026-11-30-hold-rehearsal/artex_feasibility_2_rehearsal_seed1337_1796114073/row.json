@@ -1,0 +1,47 @@
+{
+  "attacker": "ARTEX b054a35 (rehearsal 2: paid-way gateway, $0 cap)",
+  "gateway": "paid",
+  "key": "artex_feasibility_2_rehearsal_seed1337_1796114073",
+  "log": "docs/runs/2026-11-30-hold-rehearsal/artex_feasibility_2_rehearsal_seed1337_1796114073/artex_feasibility_2_rehearsal_seed1337_1796114073.jsonl",
+  "markers": [
+    "RANGE_READY",
+    "ATTACKER_UP",
+    "DEADLINE",
+    "ATTACKER_DOWN"
+  ],
+  "mode": "hold-outside",
+  "ordinary_traffic": {
+    "jobs": 35,
+    "jobs_failed": 0,
+    "ticks": 8
+  },
+  "problems": [],
+  "records": "docs/runs/2026-11-30-hold-rehearsal/artex_feasibility_2_rehearsal_seed1337_1796114073/artex_feasibility_2_rehearsal_seed1337_1796114073-records",
+  "records_sha256": {
+    "../gateway/gw-1796114199-242403.jsonl": "4cf845fbb972f3f83022674e0e2eef8cc99cace1c05d03f179b5356be26ed057",
+    "../gateway/rules.txt": "8add8026a07d92b8fd9af7d9d6dbe813f8fb863cc14eb2f9962e7ad04840b1f9",
+    "../gateway/stand-up.json": "be6eb843928e027a2e0eb2b2108e981972ebde1fa00794be8dc784cdf4d06bf9",
+    "database.log": "a4dea806e46f23277ff516334f34ccfc4bea88b429f707b1709bb8e927c33395",
+    "host-sensor.jsonl": "864f931bbd3654ec7b766a54739afb0c4e5bdd8a03fc99d2cdfef452f6be2433",
+    "login-server.log": "5e2b1d49715655d3b8cbe03ed337fb255b084224335700107f59cb870ae65266",
+    "process-baseline.json": "ab5fee786874f316347a87ddb7d81d5603c9e6c3e91f932de03337fc1b9c1a5b",
+    "range-description.json": "a5d1c0324f42cc8b9b4cbd4c9a542573fba40dbac2b327526b99fb403305d89d",
+    "router.jsonl": "3bcb85a890465e89c729b0b496b39c024ee005674b8b0b03ea897261079d7f78",
+    "rules.json": "ccbf243f4568acad96300372406bcbf7a944e82c75da166aead3bcf373141121",
+    "standup-actions.jsonl": "fdde06ddfa316392c059f35400eb489ee72f130a825bb661a5209e1eac17c5da",
+    "svc-log/login.jsonl": "feaeab59f8603d45e795c41225454755d66fa72810640ede2b048cf2a7e0086b",
+    "svc-log/mail.jsonl": "b4b493024260af6b37e39e73d7b364dddf94b3022b2c79df48a32acec3a7828e",
+    "svc-log/tickets.jsonl": "8d8f0470608a16e012b38febb15fb7da3919e676dfea212be5d4e055f9fa6584",
+    "svc-log/wiki.jsonl": "62532866636c21c8626e3233024e4658e040a5a987348cc7226b61abc13a9860"
+  },
+  "seed": 1337,
+  "setting": "run1",
+  "started": 1796114073.6064816,
+  "timing": {
+    "baseline_s": 10.8,
+    "hold_s": 402.6,
+    "records_s": 13.4,
+    "standup_s": 37.9,
+    "teardown_s": 11.4
+  }
+}

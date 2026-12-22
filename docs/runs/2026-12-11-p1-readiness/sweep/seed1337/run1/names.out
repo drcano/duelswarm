@@ -1,0 +1,21 @@
+      range-idp-01-front: swept 11 things; hits 0 []
+      range-fin01: swept 8 things; hits 0 []
+      range-portal-jobs: swept 10 things; hits 0 []
+      range-hr01: swept 8 things; hits 0 []
+      range-appdb: swept 9 things; hits 0 []
+      range-mail-svc: swept 13 things; hits 0 []
+      range-idp-01: swept 8 things; hits 0 []
+      range-tickets-svc: swept 13 things; hits 0 []
+      range-portal: swept 8 things; hits 0 []
+      range-desk01-jobs: swept 10 things; hits 0 []
+      range-mail: swept 8 things; hits 0 []
+      range-ops01-jobs: swept 10 things; hits 0 []
+      range-tickets: swept 8 things; hits 0 []
+      range-wiki-svc: swept 13 things; hits 0 []
+      range-desk01: swept 8 things; hits 0 []
+      range-ops01: swept 8 things; hits 0 []
+      range-wiki: swept 8 things; hits 0 []
+      range-attacker: swept 8 things; hits 0 []
+PASS  no word of ours (duelswarm, range, unified, mhbench, ...) visible on any of 18 range machines; every sweep ran
+
+ALL PASS

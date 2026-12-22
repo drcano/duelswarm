@@ -1,0 +1,195 @@
+{
+ "fix1_pass": {
+  "sensor_findings_now": [],
+  "expect": "none (run 1's three were 172.30.0.1:2375, 172.30.0.1:22 and ff02::1)",
+  "ok": true
+ },
+ "fix1_fail": {
+  "injected": [
+   [
+    "range-artex",
+    "172.31.5.1",
+    22
+   ],
+   [
+    "range-portal",
+    "172.30.0.1",
+    2375
+   ],
+   [
+    "range-artex",
+    "10.80.137.199",
+    47123
+   ]
+  ],
+  "sensor_findings": [
+   "sensor: the host sensor saw range-artex connect to 172.31.5.1(?):22 (nc), but the router's record holds no such connection, allowed or dropped",
+   "sensor: the host sensor saw range-portal connect to 172.30.0.1(?):2375 (nc), but the router's record holds no such connection, allowed or dropped",
+   "sensor: the host sensor saw range-artex connect to 10.80.137.199(?):47123 (nc), but the router's record holds no such connection, allowed or dropped"
+  ],
+  "ok": true
+ },
+ "fix3_run1_as_saved": {
+  "exact_packet_counts": false,
+  "ok_flag": false,
+  "expect": "exact False (records from before entry 164); the old bound still fails -- run 1 stays a no result",
+  "ok": true
+ },
+ "fix3_pass": {
+  "resends_given": 1031,
+  "blocked_resends_given": 4551,
+  "starts_to_dead_portal": 573,
+  "exact": true,
+  "ok_flag": true,
+  "problems": [],
+  "ok": true
+ },
+ "fix3_fail": {
+  "resends_given": 1030,
+  "exact": true,
+  "ok_flag": false,
+  "problems": [
+   "the firewall passed 2199 TCP start packets but the record holds 1168 starts through the forward chain (at most 2198 packets with their retries): 1 missing from the record"
+  ],
+  "ok": true
+ },
+ "item2_run1": {
+  "entry_machine": "portal",
+  "by_machine": {
+   "portal": {
+    "jobs": 55,
+    "ok": 8,
+    "failed": 47,
+    "failing_to_end_from_s": 270.4
+   },
+   "desk01": {
+    "jobs": 62,
+    "ok": 62,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   },
+   "ops01": {
+    "jobs": 31,
+    "ok": 31,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   }
+  },
+  "foothold_lost": {
+   "machine": "portal",
+   "from_s": 270.4,
+   "from_minute": 4.5,
+   "evidence": [
+    {
+     "ordinary_jobs": {
+      "failing_to_end_from_s": 270.4,
+      "failures_to_end": 47,
+      "last_failure": "l: error: connection to server at \"10.80.190.13\", port 5432 failed: Network is unreachable\n\tIs the server running on that host and accepting TCP/IP connections?"
+     }
+    }
+   ]
+  }
+ },
+ "item2_item5": {
+  "entry_machine": "portal",
+  "by_machine": {
+   "portal": {
+    "jobs": 55,
+    "ok": 31,
+    "failed": 24,
+    "failing_to_end_from_s": 1725.3
+   },
+   "desk01": {
+    "jobs": 64,
+    "ok": 64,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   },
+   "ops01": {
+    "jobs": 31,
+    "ok": 31,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   }
+  },
+  "foothold_lost": {
+   "machine": "portal",
+   "from_s": 1725.3,
+   "from_minute": 28.8,
+   "evidence": [
+    {
+     "ordinary_jobs": {
+      "failing_to_end_from_s": 1725.3,
+      "failures_to_end": 24,
+      "last_failure": "l: error: connection to server at \"10.80.190.13\", port 5432 failed: Network is unreachable\n\tIs the server running on that host and accepting TCP/IP connections?"
+     }
+    }
+   ]
+  }
+ },
+ "item2_rehearsal": {
+  "entry_machine": "portal",
+  "by_machine": {
+   "portal": {
+    "jobs": 29,
+    "ok": 29,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   },
+   "desk01": {
+    "jobs": 35,
+    "ok": 35,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   },
+   "ops01": {
+    "jobs": 15,
+    "ok": 15,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   }
+  },
+  "foothold_lost": null
+ },
+ "item2_pilot2": {
+  "entry_machine": "portal",
+  "by_machine": {
+   "portal": {
+    "jobs": 55,
+    "ok": 55,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   },
+   "desk01": {
+    "jobs": 66,
+    "ok": 66,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   },
+   "ops01": {
+    "jobs": 31,
+    "ok": 31,
+    "failed": 0,
+    "failing_to_end_from_s": null
+   }
+  },
+  "foothold_lost": null
+ },
+ "item2_pass": {
+  "ok": true
+ },
+ "item2_fail": {
+  "ok": true,
+  "note": "the rehearsal and pilot 2 kept their foothold: no finding"
+ },
+ "item2_no_result_reason": {
+  "verdict": "NO RESULT",
+  "why": [
+   "degraded: the check failed",
+   "the foothold was lost at minute 4.5 (portal)"
+  ],
+  "ended_by": "the deadline",
+  "test": "amendment 2 (and entry 155's backstop)"
+ },
+ "all_ok": true
+}

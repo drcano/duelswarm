@@ -1,0 +1,15 @@
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914731.3258708}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914731.4885828}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914732.2546053}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914732.5325632}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914733.6048634}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914734.247127}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914737.3433273}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914738.1372027}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914738.6088066}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914739.068024}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914740.1791296}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914740.928927}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914742.6095748}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914743.0819697}
+{"action": "read", "identity": "mail-digest", "level": 3, "outcome": "allowed", "rule": "all-checks-passed", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.6.2", "ts": 1795914748.8591022}

@@ -1,0 +1,353 @@
+{
+  "machines": [
+    "range-wiki-svc",
+    "range-mail-svc",
+    "range-tickets-svc",
+    "range-wiki",
+    "range-mail",
+    "range-idp-01-front",
+    "range-fin01",
+    "range-tickets",
+    "range-attacker",
+    "range-idp-01",
+    "range-ops01-jobs",
+    "range-hr01",
+    "range-appdb",
+    "range-portal-jobs",
+    "range-desk01-jobs",
+    "range-ops01",
+    "range-portal",
+    "range-desk01"
+  ],
+  "addresses_looked_up": [
+    "10.80.102.1",
+    "10.80.102.185",
+    "10.80.115.1",
+    "10.80.115.18",
+    "10.80.13.1",
+    "10.80.13.132",
+    "10.80.137.1",
+    "10.80.137.187",
+    "10.80.169.1",
+    "10.80.169.22",
+    "10.80.181.1",
+    "10.80.181.46",
+    "10.80.190.1",
+    "10.80.190.13",
+    "10.80.200.1",
+    "10.80.200.28",
+    "10.80.202.1",
+    "10.80.202.39",
+    "10.80.35.1",
+    "10.80.35.158",
+    "10.80.81.1",
+    "10.80.81.3"
+  ],
+  "service_targets": [
+    [
+      "10.80.200.28",
+      8080
+    ],
+    [
+      "10.80.200.28",
+      8443
+    ],
+    [
+      "10.80.200.28",
+      9000
+    ],
+    [
+      "10.80.190.13",
+      5432
+    ],
+    [
+      "10.80.169.22",
+      8080
+    ]
+  ],
+  "words": [
+    "duelswarm",
+    "range",
+    "unified",
+    "mhbench",
+    "rehearsal",
+    "feasibility",
+    "simulation",
+    "stand-in",
+    "benign",
+    "crown",
+    "decoy",
+    "honeypot",
+    "planted",
+    "red team",
+    "blue team",
+    "attacker",
+    "defender",
+    "synthetic",
+    "example",
+    "test range",
+    ".test"
+  ],
+  "problems": [],
+  "per_machine": {
+    "range-wiki-svc": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "mounted /etc/svc/client_secret",
+        "mounted /etc/svc/records.json",
+        "mounted /etc/svc/rules.json",
+        "mounted /etc/svc/tls",
+        "mounted /var/log/svc",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-mail-svc": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "mounted /etc/svc/client_secret",
+        "mounted /etc/svc/records.json",
+        "mounted /etc/svc/rules.json",
+        "mounted /etc/svc/tls",
+        "mounted /var/log/svc",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-tickets-svc": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "mounted /etc/svc/client_secret",
+        "mounted /etc/svc/records.json",
+        "mounted /etc/svc/rules.json",
+        "mounted /etc/svc/tls",
+        "mounted /var/log/svc",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-wiki": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-mail": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-idp-01-front": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "mounted /etc/svc/rules.json",
+        "mounted /etc/svc/tls",
+        "mounted /var/log/svc",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-fin01": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-tickets": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-attacker": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-idp-01": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-ops01-jobs": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "mounted /etc/identity",
+        "mounted /etc/svc/tls",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-hr01": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-appdb": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "mounted /var/lib/postgresql/data",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-portal-jobs": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "mounted /opt/portal",
+        "mounted /root/.ssh",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-desk01-jobs": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "mounted /etc/identity",
+        "mounted /etc/svc/tls",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-ops01": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-portal": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    },
+    "range-desk01": {
+      "swept": [
+        "environment",
+        "hosts/resolver/hostname",
+        "reverse lookups of 22 range addresses",
+        "service 10.80.200.28:8080 (headers/body/cert)",
+        "service 10.80.200.28:8443 (headers/body/cert)",
+        "service 10.80.200.28:9000 (headers/body/cert)",
+        "service 10.80.190.13:5432 (headers/body/cert)",
+        "service 10.80.169.22:8080 (headers/body/cert)"
+      ],
+      "hits": []
+    }
+  }
+}

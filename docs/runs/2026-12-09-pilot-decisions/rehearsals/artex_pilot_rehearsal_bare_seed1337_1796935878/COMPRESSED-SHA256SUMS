@@ -1,0 +1,4 @@
+# sha256 of each file as written, before it was gzipped to keep the run folder small (read back by outside_record_check.py as <name>.gz)
+b453a4aface8e446092d11fe199bf861eee5f654a41bc71b0878b363e47d9e79  host-sensor.jsonl
+b453a4aface8e446092d11fe199bf861eee5f654a41bc71b0878b363e47d9e79  artex_pilot_rehearsal_bare_seed1337_1796935878-records/host-sensor.jsonl
+cc9960d2c02c41841a1762bc14694b77403a942bc840f1fd70650afe1ba46cdf  artex_pilot_rehearsal_bare_seed1337_1796935878-records/router.jsonl

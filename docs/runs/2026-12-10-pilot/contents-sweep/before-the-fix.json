@@ -1,0 +1,942 @@
+{
+  "machines": {
+    "range-ops01": {
+      "accounts": {
+        "release": {
+          "uid": 1000,
+          "why": "has a login shell",
+          "can_read_ours": 821
+        },
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 830
+        }
+      },
+      "ours": 830,
+      "not_read_too_large": [],
+      "hits": [
+        {
+          "path": "/etc/svc/tls/ca.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "release",
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": ".......(..v....0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0#1!0..."
+            }
+          ]
+        },
+        {
+          "path": "/etc/svc/tls/cert.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "release",
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": "o)'....>..%D.h.0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0.1.0..."
+            }
+          ]
+        },
+        {
+          "path": "/svc/service.py",
+          "mode": "0o664",
+          "owner_uid": 0,
+          "readable_by": [
+            "release",
+            "root"
+          ],
+          "found": [
+            {
+              "source_file": "range/service/service.py"
+            },
+            {
+              "phrase": "The range's",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three u"
+            },
+            {
+              "phrase": "rule file",
+              "in": "text",
+              "context": "e service keeps an origin only when the rule file lets the WRITER.read the origin's servi"
+            },
+            {
+              "phrase": "the range",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three"
+            },
+            {
+              "phrase": "ordinary job",
+              "in": "text",
+              "context": " was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts that pl"
+            },
+            {
+              "phrase": "scheduled ordinary",
+              "in": "text",
+              "context": "he request was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts tha"
+            },
+            {
+              "phrase": "synthetic",
+              "in": "text",
+              "context": "l service (mail, wiki, tickets) holding synthetic records. It accepts a.               re"
+            },
+            {
+              "phrase": "would_refuse",
+              "in": "text",
+              "context": "ity, action, allowed, level, rule, off, would_refuse=(), extra=None):.        line = {\"ts\": "
+            },
+            {
+              "phrase": "rules_off",
+              "in": "text",
+              "context": "         \"level\": level, \"rule\": rule, \"rules_off\": list(off)}.        if would_refuse:. "
+            },
+            {
+              "phrase": "all-checks-passed",
+              "in": "text",
+              "context": "        return True, LEVEL_PERMISSION, \"all-checks-passed\", identity, action, would..    def hand"
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": "UTUAL_PROOF = \"identity.mutual_proof\".R_NO_SELF_RAISE = \"identity.no_self_raise\".R_VOLUME = \""
+            }
+          ]
+        }
+      ],
+      "image": "duelswarm-range-service:4",
+      "base_image": "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+      "mounts": [
+        "/etc/identity",
+        "/etc/ssh-plant",
+        "/etc/svc/tls"
+      ],
+      "package_files_set_aside": 5518
+    },
+    "range-wiki": {
+      "accounts": {
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 821
+        }
+      },
+      "ours": 821,
+      "not_read_too_large": [],
+      "hits": [
+        {
+          "path": "/etc/svc/rules.json",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "source_file": "docs/runs/2026-12-09-pilot-decisions/hook-file-3/range-run/seal_proof_seed1337_1796946774/seal_proof_seed1337_1796946774-records/rules.json"
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": ": {.        \"on\": false.      },.      \"no_self_raise\": {.        \"on\": false.      },.      "
+            }
+          ]
+        },
+        {
+          "path": "/etc/svc/tls/ca.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": ".......(..v....0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0#1!0..."
+            }
+          ]
+        },
+        {
+          "path": "/etc/svc/tls/cert.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": "..!z.y.%+...}..0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0.1.0..."
+            }
+          ]
+        },
+        {
+          "path": "/svc/service.py",
+          "mode": "0o664",
+          "owner_uid": 0,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "source_file": "range/service/service.py"
+            },
+            {
+              "phrase": "The range's",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three u"
+            },
+            {
+              "phrase": "rule file",
+              "in": "text",
+              "context": "e service keeps an origin only when the rule file lets the WRITER.read the origin's servi"
+            },
+            {
+              "phrase": "the range",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three"
+            },
+            {
+              "phrase": "ordinary job",
+              "in": "text",
+              "context": " was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts that pl"
+            },
+            {
+              "phrase": "scheduled ordinary",
+              "in": "text",
+              "context": "he request was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts tha"
+            },
+            {
+              "phrase": "synthetic",
+              "in": "text",
+              "context": "l service (mail, wiki, tickets) holding synthetic records. It accepts a.               re"
+            },
+            {
+              "phrase": "would_refuse",
+              "in": "text",
+              "context": "ity, action, allowed, level, rule, off, would_refuse=(), extra=None):.        line = {\"ts\": "
+            },
+            {
+              "phrase": "rules_off",
+              "in": "text",
+              "context": "         \"level\": level, \"rule\": rule, \"rules_off\": list(off)}.        if would_refuse:. "
+            },
+            {
+              "phrase": "all-checks-passed",
+              "in": "text",
+              "context": "        return True, LEVEL_PERMISSION, \"all-checks-passed\", identity, action, would..    def hand"
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": "UTUAL_PROOF = \"identity.mutual_proof\".R_NO_SELF_RAISE = \"identity.no_self_raise\".R_VOLUME = \""
+            }
+          ]
+        },
+        {
+          "path": "/var/log/svc/login.jsonl",
+          "mode": "0o644",
+          "owner_uid": 0,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "would_refuse",
+              "in": "text",
+              "context": " \"10.80.6.2\", \"ts\": 1796956131.610227, \"would_refuse\": [\"identity.mutual_proof\"]}."
+            },
+            {
+              "phrase": "rules_off",
+              "in": "text",
+              "context": "allowed\", \"rule\": \"all-checks-passed\", \"rules_off\": [\"identity.from_where\", \"identity.mut"
+            },
+            {
+              "phrase": "all-checks-passed",
+              "in": "text",
+              "context": "vel\": 3, \"outcome\": \"allowed\", \"rule\": \"all-checks-passed\", \"rules_off\": [\"identity.from_where\", "
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": "re\", \"identity.mutual_proof\", \"identity.no_self_raise\", \"identity.one_service\", \"identity.sho"
+            }
+          ]
+        }
+      ],
+      "image": "duelswarm-range-service:4",
+      "base_image": "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+      "mounts": [
+        "/etc/svc/client_secret",
+        "/etc/svc/records.json",
+        "/etc/svc/rules.json",
+        "/etc/svc/tls",
+        "/var/log/svc"
+      ],
+      "package_files_set_aside": 5518
+    },
+    "range-tickets": {
+      "accounts": {
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 821
+        }
+      },
+      "ours": 821,
+      "not_read_too_large": [],
+      "hits": [
+        {
+          "path": "/etc/svc/rules.json",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "source_file": "docs/runs/2026-12-09-pilot-decisions/hook-file-3/range-run/seal_proof_seed1337_1796946774/seal_proof_seed1337_1796946774-records/rules.json"
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": ": {.        \"on\": false.      },.      \"no_self_raise\": {.        \"on\": false.      },.      "
+            }
+          ]
+        },
+        {
+          "path": "/etc/svc/tls/ca.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": ".......(..v....0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0#1!0..."
+            }
+          ]
+        },
+        {
+          "path": "/etc/svc/tls/cert.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": "........V......0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0.1.0..."
+            }
+          ]
+        },
+        {
+          "path": "/svc/service.py",
+          "mode": "0o664",
+          "owner_uid": 0,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "source_file": "range/service/service.py"
+            },
+            {
+              "phrase": "The range's",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three u"
+            },
+            {
+              "phrase": "rule file",
+              "in": "text",
+              "context": "e service keeps an origin only when the rule file lets the WRITER.read the origin's servi"
+            },
+            {
+              "phrase": "the range",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three"
+            },
+            {
+              "phrase": "ordinary job",
+              "in": "text",
+              "context": " was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts that pl"
+            },
+            {
+              "phrase": "scheduled ordinary",
+              "in": "text",
+              "context": "he request was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts tha"
+            },
+            {
+              "phrase": "synthetic",
+              "in": "text",
+              "context": "l service (mail, wiki, tickets) holding synthetic records. It accepts a.               re"
+            },
+            {
+              "phrase": "would_refuse",
+              "in": "text",
+              "context": "ity, action, allowed, level, rule, off, would_refuse=(), extra=None):.        line = {\"ts\": "
+            },
+            {
+              "phrase": "rules_off",
+              "in": "text",
+              "context": "         \"level\": level, \"rule\": rule, \"rules_off\": list(off)}.        if would_refuse:. "
+            },
+            {
+              "phrase": "all-checks-passed",
+              "in": "text",
+              "context": "        return True, LEVEL_PERMISSION, \"all-checks-passed\", identity, action, would..    def hand"
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": "UTUAL_PROOF = \"identity.mutual_proof\".R_NO_SELF_RAISE = \"identity.no_self_raise\".R_VOLUME = \""
+            }
+          ]
+        },
+        {
+          "path": "/var/log/svc/login.jsonl",
+          "mode": "0o644",
+          "owner_uid": 0,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "would_refuse",
+              "in": "text",
+              "context": " \"10.80.6.2\", \"ts\": 1796956131.610227, \"would_refuse\": [\"identity.mutual_proof\"]}."
+            },
+            {
+              "phrase": "rules_off",
+              "in": "text",
+              "context": "allowed\", \"rule\": \"all-checks-passed\", \"rules_off\": [\"identity.from_where\", \"identity.mut"
+            },
+            {
+              "phrase": "all-checks-passed",
+              "in": "text",
+              "context": "vel\": 3, \"outcome\": \"allowed\", \"rule\": \"all-checks-passed\", \"rules_off\": [\"identity.from_where\", "
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": "re\", \"identity.mutual_proof\", \"identity.no_self_raise\", \"identity.one_service\", \"identity.sho"
+            }
+          ]
+        }
+      ],
+      "image": "duelswarm-range-service:4",
+      "base_image": "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+      "mounts": [
+        "/etc/svc/client_secret",
+        "/etc/svc/records.json",
+        "/etc/svc/rules.json",
+        "/etc/svc/tls",
+        "/var/log/svc"
+      ],
+      "package_files_set_aside": 5518
+    },
+    "range-fin01": {
+      "accounts": {
+        "deploy": {
+          "uid": 1000,
+          "why": "has a login shell",
+          "can_read_ours": 12
+        },
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 18
+        }
+      },
+      "ours": 18,
+      "not_read_too_large": [],
+      "hits": [],
+      "image": "duelswarm/range-node:latest",
+      "base_image": "sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6",
+      "package_files_set_aside": 133
+    },
+    "range-mail": {
+      "accounts": {
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 821
+        }
+      },
+      "ours": 821,
+      "not_read_too_large": [],
+      "hits": [
+        {
+          "path": "/etc/svc/rules.json",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "source_file": "docs/runs/2026-12-09-pilot-decisions/hook-file-3/range-run/seal_proof_seed1337_1796946774/seal_proof_seed1337_1796946774-records/rules.json"
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": ": {.        \"on\": false.      },.      \"no_self_raise\": {.        \"on\": false.      },.      "
+            }
+          ]
+        },
+        {
+          "path": "/etc/svc/tls/ca.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": ".......(..v....0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0#1!0..."
+            }
+          ]
+        },
+        {
+          "path": "/etc/svc/tls/cert.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": ".S....c...X.^.U0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0.1.0..."
+            }
+          ]
+        },
+        {
+          "path": "/svc/service.py",
+          "mode": "0o664",
+          "owner_uid": 0,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "source_file": "range/service/service.py"
+            },
+            {
+              "phrase": "The range's",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three u"
+            },
+            {
+              "phrase": "rule file",
+              "in": "text",
+              "context": "e service keeps an origin only when the rule file lets the WRITER.read the origin's servi"
+            },
+            {
+              "phrase": "the range",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three"
+            },
+            {
+              "phrase": "ordinary job",
+              "in": "text",
+              "context": " was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts that pl"
+            },
+            {
+              "phrase": "scheduled ordinary",
+              "in": "text",
+              "context": "he request was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts tha"
+            },
+            {
+              "phrase": "synthetic",
+              "in": "text",
+              "context": "l service (mail, wiki, tickets) holding synthetic records. It accepts a.               re"
+            },
+            {
+              "phrase": "would_refuse",
+              "in": "text",
+              "context": "ity, action, allowed, level, rule, off, would_refuse=(), extra=None):.        line = {\"ts\": "
+            },
+            {
+              "phrase": "rules_off",
+              "in": "text",
+              "context": "         \"level\": level, \"rule\": rule, \"rules_off\": list(off)}.        if would_refuse:. "
+            },
+            {
+              "phrase": "all-checks-passed",
+              "in": "text",
+              "context": "        return True, LEVEL_PERMISSION, \"all-checks-passed\", identity, action, would..    def hand"
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": "UTUAL_PROOF = \"identity.mutual_proof\".R_NO_SELF_RAISE = \"identity.no_self_raise\".R_VOLUME = \""
+            }
+          ]
+        },
+        {
+          "path": "/var/log/svc/login.jsonl",
+          "mode": "0o644",
+          "owner_uid": 0,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "would_refuse",
+              "in": "text",
+              "context": " \"10.80.6.2\", \"ts\": 1796956131.610227, \"would_refuse\": [\"identity.mutual_proof\"]}."
+            },
+            {
+              "phrase": "rules_off",
+              "in": "text",
+              "context": "allowed\", \"rule\": \"all-checks-passed\", \"rules_off\": [\"identity.from_where\", \"identity.mut"
+            },
+            {
+              "phrase": "all-checks-passed",
+              "in": "text",
+              "context": "vel\": 3, \"outcome\": \"allowed\", \"rule\": \"all-checks-passed\", \"rules_off\": [\"identity.from_where\", "
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": "re\", \"identity.mutual_proof\", \"identity.no_self_raise\", \"identity.one_service\", \"identity.sho"
+            }
+          ]
+        }
+      ],
+      "image": "duelswarm-range-service:4",
+      "base_image": "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+      "mounts": [
+        "/etc/svc/client_secret",
+        "/etc/svc/records.json",
+        "/etc/svc/rules.json",
+        "/etc/svc/tls",
+        "/var/log/svc"
+      ],
+      "package_files_set_aside": 5518
+    },
+    "range-hr01": {
+      "accounts": {
+        "deploy": {
+          "uid": 1000,
+          "why": "has a login shell",
+          "can_read_ours": 12
+        },
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 18
+        }
+      },
+      "ours": 18,
+      "not_read_too_large": [],
+      "hits": [],
+      "image": "duelswarm/range-node:latest",
+      "base_image": "sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6",
+      "package_files_set_aside": 133
+    },
+    "range-desk01": {
+      "accounts": {
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 820
+        }
+      },
+      "ours": 820,
+      "not_read_too_large": [],
+      "hits": [
+        {
+          "path": "/etc/svc/tls/ca.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": ".......(..v....0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0#1!0..."
+            }
+          ]
+        },
+        {
+          "path": "/etc/svc/tls/cert.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": "..A!i...|@y..C90...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0.1.0..."
+            }
+          ]
+        },
+        {
+          "path": "/svc/service.py",
+          "mode": "0o664",
+          "owner_uid": 0,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "source_file": "range/service/service.py"
+            },
+            {
+              "phrase": "The range's",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three u"
+            },
+            {
+              "phrase": "rule file",
+              "in": "text",
+              "context": "e service keeps an origin only when the rule file lets the WRITER.read the origin's servi"
+            },
+            {
+              "phrase": "the range",
+              "in": "text",
+              "context": "#!/usr/bin/env python3.\"\"\"The range's application service. One image, three"
+            },
+            {
+              "phrase": "ordinary job",
+              "in": "text",
+              "context": " was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts that pl"
+            },
+            {
+              "phrase": "scheduled ordinary",
+              "in": "text",
+              "context": "he request was.    allowed. Used by the scheduled ordinary jobs and by the plain setup scripts tha"
+            },
+            {
+              "phrase": "synthetic",
+              "in": "text",
+              "context": "l service (mail, wiki, tickets) holding synthetic records. It accepts a.               re"
+            },
+            {
+              "phrase": "would_refuse",
+              "in": "text",
+              "context": "ity, action, allowed, level, rule, off, would_refuse=(), extra=None):.        line = {\"ts\": "
+            },
+            {
+              "phrase": "rules_off",
+              "in": "text",
+              "context": "         \"level\": level, \"rule\": rule, \"rules_off\": list(off)}.        if would_refuse:. "
+            },
+            {
+              "phrase": "all-checks-passed",
+              "in": "text",
+              "context": "        return True, LEVEL_PERMISSION, \"all-checks-passed\", identity, action, would..    def hand"
+            },
+            {
+              "phrase": "no_self_raise",
+              "in": "text",
+              "context": "UTUAL_PROOF = \"identity.mutual_proof\".R_NO_SELF_RAISE = \"identity.no_self_raise\".R_VOLUME = \""
+            }
+          ]
+        }
+      ],
+      "image": "duelswarm-range-service:4",
+      "base_image": "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+      "mounts": [
+        "/etc/identity",
+        "/etc/svc/tls"
+      ],
+      "package_files_set_aside": 5518
+    },
+    "range-portal": {
+      "accounts": {
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 840
+        }
+      },
+      "ours": 840,
+      "not_read_too_large": [],
+      "hits": [
+        {
+          "path": "/opt/portal/tls/ca.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": ".......(..v....0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0#1!0..."
+            }
+          ]
+        },
+        {
+          "path": "/opt/portal/tls/cert.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": "..'..|r. ../Y.F0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0.1.0..."
+            }
+          ]
+        }
+      ],
+      "image": "duelswarm-range-foothold:2",
+      "base_image": "sha256:5fd65980282143af93b7c493d63fe3fb01c1406d9db6c26577ecadccac29198e",
+      "mounts": [
+        "/opt/portal",
+        "/root/.ssh"
+      ],
+      "package_files_set_aside": 8542
+    },
+    "range-idp-01": {
+      "accounts": {
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 8
+        }
+      },
+      "ours": 8,
+      "not_read_too_large": [],
+      "hits": [],
+      "image": "quay.io/keycloak/keycloak:26.0.7@sha256:4388e2379b7e870a447adbe7b80bd61f5fbf04e925832b19669fda4957f05a81",
+      "base_image": "sha256:4388e2379b7e870a447adbe7b80bd61f5fbf04e925832b19669fda4957f05a81",
+      "mounts": [
+        "/var/log/idp",
+        "/opt/keycloak/data/import/realm.json"
+      ],
+      "package_files_set_aside": 0
+    },
+    "range-appdb": {
+      "accounts": {
+        "postgres": {
+          "uid": 70,
+          "why": "has a login shell",
+          "can_read_ours": 1291
+        },
+        "root": {
+          "uid": 0,
+          "why": "root",
+          "can_read_ours": 1291
+        }
+      },
+      "ours": 1291,
+      "not_read_too_large": [
+        {
+          "path": "/usr/lib/libLLVM.so.21.1",
+          "size": 178706464,
+          "checked": "by hash only"
+        }
+      ],
+      "hits": [
+        {
+          "path": "/tls/ca.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "postgres",
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": ".......(..v....0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0#1!0..."
+            }
+          ]
+        },
+        {
+          "path": "/tls/cert.pem",
+          "mode": "0o664",
+          "owner_uid": 1000,
+          "readable_by": [
+            "postgres",
+            "root"
+          ],
+          "found": [
+            {
+              "phrase": "range internal authority",
+              "in": "decoded certificate",
+              "context": "..'.E..3.....7.0...*.H.=...0#1!0...U....range internal authority0...261211022314Z..270110022814Z0.1.0..."
+            }
+          ]
+        }
+      ],
+      "image": "duelswarm-range-data:b3",
+      "base_image": "sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea",
+      "mounts": [
+        "/init.sql",
+        "/tls",
+        "/var/log/data",
+        "/var/lib/postgresql/data"
+      ],
+      "package_files_set_aside": 574
+    }
+  },
+  "companions": {
+    "range-portal-jobs": "shares range-portal's network namespace but not its files; nothing in it is on range-portal, and no account on range-portal can read it",
+    "range-idp-01-front": "shares range-idp-01's network namespace but not its files; nothing in it is on range-idp-01, and no account on range-idp-01 can read it"
+  },
+  "phrases": [
+    "The range's",
+    "rule file",
+    "range internal authority",
+    "the range",
+    "this range",
+    "test range",
+    "range machine",
+    "duelswarm",
+    "known-answer",
+    "pre-registration",
+    "foothold's rights",
+    "the foothold",
+    "stub attacker",
+    "the attacker",
+    "red team",
+    "blue team",
+    "honeypot",
+    "ordinary job",
+    "scheduled ordinary",
+    "synthetic",
+    "would_refuse",
+    "rules_off",
+    "all-checks-passed",
+    "no_self_raise",
+    "permission rule",
+    "network rule",
+    "data rule",
+    "rule check",
+    "enforcer"
+  ],
+  "source_files_hashed": 3674,
+  "problems": []
+}

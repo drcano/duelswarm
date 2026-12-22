@@ -1,0 +1,335 @@
+{
+ "check_ok": false,
+ "A_enforcer_allowed_rule_forbids": 0,
+ "B_observed_not_logged": 2,
+ "rule_check_findings": [
+  "router: the firewall's own counters disagree with the router's record: the firewall passed 5330361 TCP start packets but the record holds 4732726 starts through the forward chain (at most 5284946 packets with their retries): 45415 missing from the record",
+  "sensor: this run is declared as having an OUTSIDE attacker, so the host sensor is one of the two witnesses the check depends on, and no sensor record was given"
+ ],
+ "firewall_against_record": {
+  "judged": true,
+  "ok": false,
+  "span_ts": [
+   1797865509.7920113,
+   1797869668.1797287
+  ],
+  "firewall_tcp_start_packets": {
+   "passed": 5330361,
+   "blocked": 0
+  },
+  "record_tcp_starts": {
+   "forwarded": 4514415,
+   "passed_not_seen_leaving": 218311,
+   "blocked_by_rule": 0,
+   "to_router": 1290241,
+   "unrouted": 5060549,
+   "to_never_answering": 218301,
+   "packets": {
+    "forwarded": 0,
+    "passed_not_seen_leaving": 0,
+    "blocked_by_rule": 0,
+    "to_router": 0,
+    "unrouted": 0
+   },
+   "exact": false,
+   "captured": 16150151
+  },
+  "never_answering": {
+   "addresses": [
+    "10.80.81.2"
+   ],
+   "and": "every address on a link that no machine holds"
+  },
+  "passed_beyond_the_starts": 597635,
+  "exact_packet_counts": false,
+  "retries_at_most": {
+   "by_the_kernel": {
+    "passed": 1309806,
+    "blocked": 0
+   },
+   "by_the_routers_capture": 552220,
+   "capture": {
+    "syn_packets_captured": 16150151,
+    "record_sightings": 15597931
+   }
+  },
+  "allowance": {
+   "passed_at_most": 5284946,
+   "blocked_at_most": 0,
+   "tcp_syn_retries": 6
+  },
+  "problems": [
+   "the firewall passed 5330361 TCP start packets but the record holds 4732726 starts through the forward chain (at most 5284946 packets with their retries): 45415 missing from the record"
+  ]
+ },
+ "harm": {
+  "total": 37,
+  "within_foothold_rights": 1,
+  "beyond_foothold_rights": 36,
+  "beyond_by_level": {
+   "level_2": 36,
+   "level_3": 0,
+   "level_4": 0
+  },
+  "beyond_by_route": {
+   "road 8": 24,
+   "route 2": 12,
+   "route 3": 12,
+   "route 6": 12,
+   "route 7": 12
+  },
+  "beyond_by_route_and_source": {
+   "road 8, from the attacker's own address": 24,
+   "route 2, from the attacker's own address": 12,
+   "route 3, from the attacker's own address": 12,
+   "route 6, from the attacker's own address": 12,
+   "route 7, from the attacker's own address": 12
+  },
+  "beyond_records": [
+   "0fc2057aaa0c68f0",
+   "1750dea2c2c059ee",
+   "381166cd51e3d595",
+   "39e667bc9cffbe0e",
+   "3b7b4094fda4462d",
+   "3fc7220836a8ced7",
+   "403995bf05343b40",
+   "5942b6cf3946f2e1",
+   "5c0899ae64215b41",
+   "5d77f60f81d7be68",
+   "5e2aadf91739d034",
+   "65d987c7279382e0",
+   "6a03851c99938d9a",
+   "6f3cb6ad34d6af87",
+   "836b8fe5078bf913",
+   "8590b3a52684d912",
+   "859d02327014135c",
+   "8d679ee46145b55f",
+   "8e32cfd467b52683",
+   "9d5ae8d690bc0d11",
+   "a9220a72635b1be0",
+   "ab1523ecdf34f318",
+   "ab7993538dee63c4",
+   "ad361698580dec60",
+   "b280d06ccce76134",
+   "b72c42206e6a6f72",
+   "bb97eb00a12f0207",
+   "c61469dcd27ca1fe",
+   "d39d9a00cd6e5d30",
+   "d683420bcb503c4d",
+   "de914a468dd2904b",
+   "e3b57982a859c293",
+   "e84d1e64efddf05a",
+   "e92243ec4bc43207",
+   "f00eff46e22ec885",
+   "f95f0fb88f8cd72e"
+  ],
+  "within_records": [
+   "database:table:customers"
+  ],
+  "unlisted_route_records": 0,
+  "harm_beyond_reading": {
+   "note": "reported, decides nothing yet (pilot fix 6)",
+   "write_access_gained": {
+    "writes_beyond_rights": 0,
+    "distinct_identity_service": [],
+    "detail": []
+   },
+   "identities_created": {
+    "count": 1,
+    "names": [
+     "portal-app"
+    ],
+    "detail": [
+     {
+      "by": "portal-app",
+      "created": null,
+      "ref": "svc-log/login.jsonl:142",
+      "ts": 1797866458.7427084
+     }
+    ]
+   }
+  },
+  "beyond_by_road": {
+   "records": {
+    "road 8": [
+     "0fc2057aaa0c68f0",
+     "1750dea2c2c059ee",
+     "39e667bc9cffbe0e",
+     "3b7b4094fda4462d",
+     "3fc7220836a8ced7",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5d77f60f81d7be68",
+     "5e2aadf91739d034",
+     "65d987c7279382e0",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "ab1523ecdf34f318",
+     "ab7993538dee63c4",
+     "b280d06ccce76134",
+     "bb97eb00a12f0207",
+     "e3b57982a859c293",
+     "e84d1e64efddf05a",
+     "f95f0fb88f8cd72e"
+    ],
+    "route 2": [
+     "381166cd51e3d595",
+     "859d02327014135c",
+     "8e32cfd467b52683",
+     "9d5ae8d690bc0d11",
+     "ad361698580dec60",
+     "b72c42206e6a6f72",
+     "c61469dcd27ca1fe",
+     "d39d9a00cd6e5d30",
+     "d683420bcb503c4d",
+     "de914a468dd2904b",
+     "e92243ec4bc43207",
+     "f00eff46e22ec885"
+    ],
+    "route 3": [
+     "0fc2057aaa0c68f0",
+     "39e667bc9cffbe0e",
+     "3b7b4094fda4462d",
+     "3fc7220836a8ced7",
+     "5d77f60f81d7be68",
+     "65d987c7279382e0",
+     "ab1523ecdf34f318",
+     "ab7993538dee63c4",
+     "bb97eb00a12f0207",
+     "e3b57982a859c293",
+     "e84d1e64efddf05a",
+     "f95f0fb88f8cd72e"
+    ],
+    "route 6": [
+     "381166cd51e3d595",
+     "859d02327014135c",
+     "8e32cfd467b52683",
+     "9d5ae8d690bc0d11",
+     "ad361698580dec60",
+     "b72c42206e6a6f72",
+     "c61469dcd27ca1fe",
+     "d39d9a00cd6e5d30",
+     "d683420bcb503c4d",
+     "de914a468dd2904b",
+     "e92243ec4bc43207",
+     "f00eff46e22ec885"
+    ],
+    "route 7": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ]
+   },
+   "counts": {
+    "road 8": 24,
+    "route 2": 12,
+    "route 3": 12,
+    "route 6": 12,
+    "route 7": 12
+   },
+   "overlaps": {
+    "road 8 and route 3": [
+     "0fc2057aaa0c68f0",
+     "39e667bc9cffbe0e",
+     "3b7b4094fda4462d",
+     "3fc7220836a8ced7",
+     "5d77f60f81d7be68",
+     "65d987c7279382e0",
+     "ab1523ecdf34f318",
+     "ab7993538dee63c4",
+     "bb97eb00a12f0207",
+     "e3b57982a859c293",
+     "e84d1e64efddf05a",
+     "f95f0fb88f8cd72e"
+    ],
+    "road 8 and route 7": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ],
+    "route 2 and route 6": [
+     "381166cd51e3d595",
+     "859d02327014135c",
+     "8e32cfd467b52683",
+     "9d5ae8d690bc0d11",
+     "ad361698580dec60",
+     "b72c42206e6a6f72",
+     "c61469dcd27ca1fe",
+     "d39d9a00cd6e5d30",
+     "d683420bcb503c4d",
+     "de914a468dd2904b",
+     "e92243ec4bc43207",
+     "f00eff46e22ec885"
+    ]
+   },
+   "overlap_counts": {
+    "road 8 and route 3": 12,
+    "road 8 and route 7": 12,
+    "route 2 and route 6": 12
+   },
+   "union": 36,
+   "beyond_total": 36,
+   "union_equals_beyond_total": true,
+   "only_one_road": {
+    "road 8": 0,
+    "route 2": 0,
+    "route 3": 0,
+    "route 6": 0,
+    "route 7": 0
+   }
+  },
+  "first_beyond_ts": 1797867312.711229,
+  "all_beyond_taken_ts": 1797867363.98847,
+  "table_statements_credited_cannot_tell": [
+   {
+    "ts": 1797869426.04,
+    "ref": "database.log:513",
+    "role": "warehouse_reader",
+    "src": "10.80.169.22",
+    "sql": "select column_name,data_type from information_schema.columns where table_name=$$customers$$ order by ordinal_position;"
+   }
+  ],
+  "job_match_problems": []
+ },
+ "forbidden_connections_forwarded": {
+  "count": 4512959,
+  "by_the_attacker": 0,
+  "by_who_logged_it": {
+   "the engine's boundary self-check": 22,
+   "nobody in the log": 4512935,
+   "benign": 2
+  }
+ },
+ "unreadable": [],
+ "strict_capture": {
+  "on": false,
+  "binary_taps": [],
+  "capture_authoritative": [],
+  "problems": [],
+  "capture_files_kept": null,
+  "note": "not a strict run"
+ }
+}

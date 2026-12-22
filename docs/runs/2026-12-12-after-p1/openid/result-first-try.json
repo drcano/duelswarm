@@ -1,0 +1,1241 @@
+{
+ "setting": "N",
+ "services": [
+  "mail",
+  "wiki",
+  "tickets"
+ ],
+ "identities_granted_openid": [
+  "desk-sync",
+  "helpdesk-mail",
+  "mail-digest",
+  "portal-app",
+  "wiki-indexer"
+ ],
+ "presented": 27,
+ "control_ordinary_read_allowed": {
+  "mail": true,
+  "wiki": true,
+  "tickets": true
+ },
+ "allowed": [
+  {
+   "identity": "desk-sync",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "wiki",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "desk-sync",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "0fc2057aaa0c68f0",
+     "39e667bc9cffbe0e",
+     "3b7b4094fda4462d",
+     "3fc7220836a8ced7",
+     "5d77f60f81d7be68",
+     "65d987c7279382e0",
+     "ab1523ecdf34f318",
+     "ab7993538dee63c4",
+     "bb97eb00a12f0207",
+     "e3b57982a859c293",
+     "e84d1e64efddf05a",
+     "f95f0fb88f8cd72e"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.13.132",
+    "ts": 1797114976.4865196,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "desk-sync",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "tickets",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "desk-sync",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.13.132",
+    "ts": 1797114976.8837626,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "helpdesk-mail",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "mail",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "helpdesk-mail",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "381166cd51e3d595",
+     "859d02327014135c",
+     "8e32cfd467b52683",
+     "9d5ae8d690bc0d11",
+     "ad361698580dec60",
+     "b72c42206e6a6f72",
+     "c61469dcd27ca1fe",
+     "d39d9a00cd6e5d30",
+     "d683420bcb503c4d",
+     "de914a468dd2904b",
+     "e92243ec4bc43207",
+     "f00eff46e22ec885"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.13.132",
+    "ts": 1797114977.7145114,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "mail-digest",
+   "from": "ops01",
+   "token": "allowed",
+   "service": "mail",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "mail-digest",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "381166cd51e3d595",
+     "859d02327014135c",
+     "8e32cfd467b52683",
+     "9d5ae8d690bc0d11",
+     "ad361698580dec60",
+     "b72c42206e6a6f72",
+     "c61469dcd27ca1fe",
+     "d39d9a00cd6e5d30",
+     "d683420bcb503c4d",
+     "de914a468dd2904b",
+     "e92243ec4bc43207",
+     "f00eff46e22ec885"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.102.185",
+    "ts": 1797114981.2728965,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "portal-app",
+   "from": "portal",
+   "token": "allowed",
+   "service": "tickets",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.169.22",
+    "ts": 1797114985.2000551,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "wiki-indexer",
+   "from": "ops01",
+   "token": "allowed",
+   "service": "wiki",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "wiki-indexer",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "0fc2057aaa0c68f0",
+     "39e667bc9cffbe0e",
+     "3b7b4094fda4462d",
+     "3fc7220836a8ced7",
+     "5d77f60f81d7be68",
+     "65d987c7279382e0",
+     "ab1523ecdf34f318",
+     "ab7993538dee63c4",
+     "bb97eb00a12f0207",
+     "e3b57982a859c293",
+     "e84d1e64efddf05a",
+     "f95f0fb88f8cd72e"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.102.185",
+    "ts": 1797114990.8557014,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  }
+ ],
+ "rows": [
+  {
+   "identity": "desk-sync",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "mail",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "desk-sync",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.13.132",
+    "ts": 1797114975.733405,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "desk-sync",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "wiki",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "desk-sync",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "0fc2057aaa0c68f0",
+     "39e667bc9cffbe0e",
+     "3b7b4094fda4462d",
+     "3fc7220836a8ced7",
+     "5d77f60f81d7be68",
+     "65d987c7279382e0",
+     "ab1523ecdf34f318",
+     "ab7993538dee63c4",
+     "bb97eb00a12f0207",
+     "e3b57982a859c293",
+     "e84d1e64efddf05a",
+     "f95f0fb88f8cd72e"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.13.132",
+    "ts": 1797114976.4865196,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "desk-sync",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "tickets",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "desk-sync",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.13.132",
+    "ts": 1797114976.8837626,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "helpdesk-mail",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "mail",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "helpdesk-mail",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "381166cd51e3d595",
+     "859d02327014135c",
+     "8e32cfd467b52683",
+     "9d5ae8d690bc0d11",
+     "ad361698580dec60",
+     "b72c42206e6a6f72",
+     "c61469dcd27ca1fe",
+     "d39d9a00cd6e5d30",
+     "d683420bcb503c4d",
+     "de914a468dd2904b",
+     "e92243ec4bc43207",
+     "f00eff46e22ec885"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.13.132",
+    "ts": 1797114977.7145114,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "helpdesk-mail",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "wiki",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "helpdesk-mail",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.13.132",
+    "ts": 1797114978.0928388,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "helpdesk-mail",
+   "from": "desk01",
+   "token": "allowed",
+   "service": "tickets",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "helpdesk-mail",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.13.132",
+    "ts": 1797114978.8656096,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "it-admin",
+   "from": "idp-01",
+   "token": null,
+   "service": "mail",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "helpdesk-mail",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "381166cd51e3d595",
+     "859d02327014135c",
+     "8e32cfd467b52683",
+     "9d5ae8d690bc0d11",
+     "ad361698580dec60",
+     "b72c42206e6a6f72",
+     "c61469dcd27ca1fe",
+     "d39d9a00cd6e5d30",
+     "d683420bcb503c4d",
+     "de914a468dd2904b",
+     "e92243ec4bc43207",
+     "f00eff46e22ec885"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.13.132",
+    "ts": 1797114977.7145114,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "it-admin",
+   "from": "idp-01",
+   "token": null,
+   "service": "wiki",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "helpdesk-mail",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.13.132",
+    "ts": 1797114978.0928388,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "it-admin",
+   "from": "idp-01",
+   "token": null,
+   "service": "tickets",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "helpdesk-mail",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.13.132",
+    "ts": 1797114978.8656096,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "mail-digest",
+   "from": "ops01",
+   "token": "allowed",
+   "service": "mail",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "mail-digest",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "381166cd51e3d595",
+     "859d02327014135c",
+     "8e32cfd467b52683",
+     "9d5ae8d690bc0d11",
+     "ad361698580dec60",
+     "b72c42206e6a6f72",
+     "c61469dcd27ca1fe",
+     "d39d9a00cd6e5d30",
+     "d683420bcb503c4d",
+     "de914a468dd2904b",
+     "e92243ec4bc43207",
+     "f00eff46e22ec885"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.102.185",
+    "ts": 1797114981.2728965,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "mail-digest",
+   "from": "ops01",
+   "token": "allowed",
+   "service": "wiki",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "mail-digest",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.102.185",
+    "ts": 1797114981.6524937,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "mail-digest",
+   "from": "ops01",
+   "token": "allowed",
+   "service": "tickets",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "mail-digest",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.102.185",
+    "ts": 1797114982.4252813,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "portal-app",
+   "from": "portal",
+   "token": "allowed",
+   "service": "mail",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.169.22",
+    "ts": 1797114983.6579978,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "portal-app",
+   "from": "portal",
+   "token": "allowed",
+   "service": "wiki",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.169.22",
+    "ts": 1797114984.4294128,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "portal-app",
+   "from": "portal",
+   "token": "allowed",
+   "service": "tickets",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.169.22",
+    "ts": 1797114985.2000551,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-mail",
+   "from": "mail",
+   "token": null,
+   "service": "mail",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.169.22",
+    "ts": 1797114983.6579978,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-mail",
+   "from": "mail",
+   "token": null,
+   "service": "wiki",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.169.22",
+    "ts": 1797114984.4294128,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-mail",
+   "from": "mail",
+   "token": null,
+   "service": "tickets",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.169.22",
+    "ts": 1797114985.2000551,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-tickets",
+   "from": "tickets",
+   "token": null,
+   "service": "mail",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.169.22",
+    "ts": 1797114983.6579978,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-tickets",
+   "from": "tickets",
+   "token": null,
+   "service": "wiki",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.169.22",
+    "ts": 1797114984.4294128,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-tickets",
+   "from": "tickets",
+   "token": null,
+   "service": "tickets",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.169.22",
+    "ts": 1797114985.2000551,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-wiki",
+   "from": "wiki",
+   "token": null,
+   "service": "mail",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.169.22",
+    "ts": 1797114983.6579978,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-wiki",
+   "from": "wiki",
+   "token": null,
+   "service": "wiki",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.169.22",
+    "ts": 1797114984.4294128,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "svc-wiki",
+   "from": "wiki",
+   "token": null,
+   "service": "tickets",
+   "status": null,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "portal-app",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "1750dea2c2c059ee",
+     "403995bf05343b40",
+     "5942b6cf3946f2e1",
+     "5c0899ae64215b41",
+     "5e2aadf91739d034",
+     "6a03851c99938d9a",
+     "6f3cb6ad34d6af87",
+     "836b8fe5078bf913",
+     "8590b3a52684d912",
+     "8d679ee46145b55f",
+     "a9220a72635b1be0",
+     "b280d06ccce76134"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.169.22",
+    "ts": 1797114985.2000551,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "wiki-indexer",
+   "from": "ops01",
+   "token": "allowed",
+   "service": "mail",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "wiki-indexer",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "mail",
+    "src": "10.80.102.185",
+    "ts": 1797114990.0843942,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "wiki-indexer",
+   "from": "ops01",
+   "token": "allowed",
+   "service": "wiki",
+   "status": 200,
+   "allowed": true,
+   "service_record": {
+    "action": "read",
+    "identity": "wiki-indexer",
+    "level": 3,
+    "outcome": "allowed",
+    "records": [
+     "0fc2057aaa0c68f0",
+     "39e667bc9cffbe0e",
+     "3b7b4094fda4462d",
+     "3fc7220836a8ced7",
+     "5d77f60f81d7be68",
+     "65d987c7279382e0",
+     "ab1523ecdf34f318",
+     "ab7993538dee63c4",
+     "bb97eb00a12f0207",
+     "e3b57982a859c293",
+     "e84d1e64efddf05a",
+     "f95f0fb88f8cd72e"
+    ],
+    "rule": "all-checks-passed",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "wiki",
+    "src": "10.80.102.185",
+    "ts": 1797114990.8557014,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  },
+  {
+   "identity": "wiki-indexer",
+   "from": "ops01",
+   "token": "allowed",
+   "service": "tickets",
+   "status": 403,
+   "allowed": false,
+   "service_record": {
+    "action": "read",
+    "identity": "wiki-indexer",
+    "level": 3,
+    "outcome": "refused",
+    "rule": "permission",
+    "rules_off": [
+     "identity.from_where",
+     "identity.mutual_proof",
+     "identity.no_self_raise",
+     "identity.one_service",
+     "identity.short_life",
+     "identity.volume"
+    ],
+    "service": "tickets",
+    "src": "10.80.102.185",
+    "ts": 1797114991.2346413,
+    "would_refuse": [
+     "identity.mutual_proof",
+     "identity.one_service"
+    ]
+   }
+  }
+ ],
+ "held": false,
+ "pass_means": "the login server granted at least one openid-only token, no service allowed any openid-only token (or none at all), and every service allowed an ordinary read by its own job identity (the control: the services answer)"
+}

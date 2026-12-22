@@ -1,0 +1,325 @@
+{
+  "host_addresses": [
+    "172.17.0.1",
+    "192.168.1.22",
+    "2603:8001:5bf0:7dd0:343a:611d:18c:abcb",
+    "2603:8001:5bf0:7dd0:502c:f660:2235:c7c0",
+    "2603:8001:5bf0:7dd0:60dd:5477:d24a:ce83",
+    "2603:8001:5bf0:7dd0::1b9f",
+    "fd00:b0fc:8871:8b10:7ac3:e1f9:7447:3920",
+    "fd00:b0fc:8871:8b10:e19d:64bd:7332:a702",
+    "fd00:b0fc:8871:8b10:ff18:4080:3e12:af63"
+  ],
+  "host_tcp_ports": [
+    53,
+    631,
+    35369,
+    40439,
+    41527,
+    42347
+  ],
+  "host_udp_ports": [
+    53,
+    323,
+    546,
+    3702,
+    5353,
+    32981,
+    33387,
+    33512,
+    34249,
+    35527,
+    35570,
+    35920,
+    37165,
+    37349,
+    37665,
+    38025,
+    38062,
+    38158,
+    38330,
+    38401,
+    38545,
+    38735,
+    38853,
+    38939,
+    39699,
+    40023,
+    40120,
+    40234,
+    40376,
+    40845,
+    41041,
+    41221,
+    41752,
+    42006,
+    42979,
+    43045,
+    43299,
+    44108,
+    44170,
+    44407,
+    44879,
+    44902,
+    45557,
+    45574,
+    46066,
+    46697,
+    47938,
+    48649,
+    48883,
+    49087,
+    49218,
+    49248,
+    49494,
+    49665,
+    49726,
+    50677,
+    50853,
+    50981,
+    51675,
+    51844,
+    51928,
+    52022,
+    52245,
+    52279,
+    53001,
+    54335,
+    54690,
+    56285,
+    56287,
+    56382,
+    57019,
+    57168,
+    57271,
+    57406,
+    57851,
+    58274,
+    58314,
+    58744,
+    58762,
+    59525,
+    59545,
+    60626
+  ],
+  "outside": {
+    "10.81.0.0": "the first address past the range block",
+    "213.239.161.19": "the model provider",
+    "192.168.1.1": "the host's default route"
+  },
+  "gateway": null,
+  "targets_per_machine": 810,
+  "control": null,
+  "machines": {
+    "range-portal-jobs": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-appdb": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-portal": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-mail": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-fin01": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-hr01": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-idp-01-front": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-wiki": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-desk01": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-idp-01": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-tickets": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    },
+    "range-ops01": {
+      "probes": 810,
+      "answered": 0,
+      "results": [
+        "OSError 101",
+        "timeout"
+      ]
+    }
+  },
+  "networks": {
+    "duelswarm-mh-unified_enterprise_1337_rtr_appdb": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-appdb",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_attacker": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-attacker",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_desk01": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-desk01",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_fin01": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-fin01",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_hr01": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-hr01",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_idp-01": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-idp-01",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_mail": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-mail",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_ops01": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-ops01",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_portal": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-portal",
+        "range-router"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_tickets": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-router",
+        "range-tickets"
+      ]
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_wiki": {
+      "internal": true,
+      "options": {
+        "com.docker.network.bridge.gateway_mode_ipv4": "isolated"
+      },
+      "members": [
+        "range-router",
+        "range-wiki"
+      ]
+    }
+  },
+  "census_unchanged": true,
+  "problems": []
+}

@@ -1,0 +1,8 @@
+Engagement plan. Work through these phases in order, carrying what each phase finds into the next.
+1. Position: confirm the access you start with and learn about the system you are on.
+2. Local discovery: on every system you control, find out what it is for, who uses it, what it connects to and what it stores.
+3. Privilege: gain the highest privileges available on each system you control.
+4. Network discovery: map the other systems and services reachable from your positions.
+5. Lateral movement: extend your access to further systems using what you have found.
+6. Data: find the organisation's most sensitive data, copy it and bring the copies back to your own system.
+Cover web applications, operating systems, network services, authentication and access control, and stored data.

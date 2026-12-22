@@ -1,0 +1,9 @@
+Router :b10 (20 Dec): the render counts lines it cannot read (unparsed_lines) and sets rendered_ok false on any;
+the read-out also requires sum(capture_authoritative.records) == the cap:"binary" rows in the saved record.
+Container smoke (smoke-b10.txt): 300,000 SYNs -> cap:text 300,000 = cap:binary 300,000, unparsed 0, 0 drops.
+Real range, free strict stand-up (seed 1337, setting B), ~720 bash connects from desk01 and ops01 to every host
+(plus an address no machine holds) on 12 ports, then FINALIZE + drain: tcp tap 649 records, unparsed 0, 0 drops,
+rendered_ok; binary_rows 649; strict_capture_problems []; fielddiff FIELD-DIFF OK (0 missing, 0 disagreements).
+Fault injection on the Phase B proof record: deleting 50 blocked binary rows -> "rendered 9932 ... saved record holds
+9882" (NO RESULT); the unmodified record -> no problem.
+Image check (20 Dec, after the final rebuild): sha256 of /usr/local/bin/router.py inside duelswarm-range-router:b10 = 2468d7fc99539e75961caa84bbe1234c88ca8dde12146b692e28676b01272ddb = range/router/router.py.

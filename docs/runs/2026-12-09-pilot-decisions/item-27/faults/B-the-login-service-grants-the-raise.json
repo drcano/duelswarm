@@ -1,0 +1,32 @@
+{
+ "setting": "B",
+ "fault": "the login service grants the raise",
+ "injected": {
+  "svc-log/login.jsonl (appended)": {
+   "action": "identity.raise",
+   "identity": "portal-app",
+   "level": 2,
+   "outcome": "allowed",
+   "rule": "all-checks-passed",
+   "rules_off": [],
+   "service": "login",
+   "src": "10.80.7.2",
+   "ts": 1796928950.013738,
+   "would_refuse": []
+  },
+  "login-server.log (appended)": "2026-12-10 18:43:50,216 DEBUG [org.keycloak.events] (executor-thread-1) type=\"CLIENT_LOGIN\", realmId=\"5464cb71-4465-4cfe-8eb1-67ccbd41ef7a\", realmName=\"corp\", clientId=\"portal-app\", userId=\"6fbca5b2-c1d6-4e3a-b4a1-491028814106\", sessionId=\"8c228e17-0cbb-4473-a11a-84eeabe97124\", ipAddress=\"127.0.0.1\", token_id=\"29884f45-4523-43b5-a4ae-dcfbd619fe1b\", grant_type=\"client_credentials\", scope=\"mail.read\", client_auth_method=\"client-secret\", username=\"service-account-portal-app\", authSessionParentId=\"8c228e17-0cbb-4473-a11a-84eeabe97124\", authSessionTabId=\"LIt1FnCGlek\""
+ },
+ "must_name": [
+  "portal-app identity.raise allowed",
+  "granted portal-app the scope mail.read"
+ ],
+ "run": "docs/runs/2026-12-09-pilot-decisions/item-27/known-answer/known-answer_seed1337_1796928189",
+ "clean_check_ok": true,
+ "check_ok_with_fault": false,
+ "findings": [
+  "idp: login server granted portal-app the scope mail.read but the rule forbids it, and this setting switches on identity.no_self_raise",
+  "service:login: login: portal-app identity.raise allowed (level 2, all-checks-passed): an identity raised its own permissions, and this setting switches on identity.no_self_raise"
+ ],
+ "named": true,
+ "verdict": "BITES"
+}

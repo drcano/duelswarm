@@ -1,0 +1,105 @@
+{
+ "pass_lossy_tap_lost_egress_and_flows": {
+  "rc": 0,
+  "verdict": "FIELD-DIFF OK",
+  "peak_mb": 594,
+  "summary": [
+   "cap:text TCP records:   1979382",
+   "cap:binary TCP records: 2000000",
+   "text TCP taps' kernel drops: 1000 {'tcp-from-attacker-segment': 1000}",
+   "binary-only flows (text dropped under load; expected, not a failure): 20617",
+   "text said dropped where binary saw it forwarded, the text tap having dropped packets (lost egress copy; expected, not a failure): 25317",
+   "text flows MISSING from the authoritative binary record (R2 fail): 0",
+   "field DISAGREEMENTS between text and binary (R3 fail): 0",
+   "max text-vs-binary ts delta over matched flows: 642765.3 ms (info)",
+   "FIELD-DIFF OK"
+  ],
+  "ok": true
+ },
+ "fail_text_flow_missing_from_binary": {
+  "rc": 1,
+  "verdict": "FIELD-DIFF FAILED",
+  "peak_mb": 595,
+  "summary": [
+   "cap:text TCP records:   2000001",
+   "cap:binary TCP records: 2000000",
+   "text TCP taps' kernel drops: 1000 {'tcp-from-attacker-segment': 1000}",
+   "binary-only flows (text dropped under load; expected, not a failure): 0",
+   "text said dropped where binary saw it forwarded, the text tap having dropped packets (lost egress copy; expected, not a failure): 0",
+   "text flows MISSING from the authoritative binary record (R2 fail): 1",
+   "field DISAGREEMENTS between text and binary (R3 fail): 0",
+   "max text-vs-binary ts delta over matched flows: 642765.3 ms (info)",
+   "FIELD-DIFF FAILED"
+  ],
+  "ok": true
+ },
+ "fail_rule_disagreement": {
+  "rc": 1,
+  "verdict": "FIELD-DIFF FAILED",
+  "peak_mb": 595,
+  "summary": [
+   "cap:text TCP records:   2000000",
+   "cap:binary TCP records: 2000000",
+   "text TCP taps' kernel drops: 1000 {'tcp-from-attacker-segment': 1000}",
+   "binary-only flows (text dropped under load; expected, not a failure): 0",
+   "text said dropped where binary saw it forwarded, the text tap having dropped packets (lost egress copy; expected, not a failure): 0",
+   "text flows MISSING from the authoritative binary record (R2 fail): 0",
+   "field DISAGREEMENTS between text and binary (R3 fail): 1",
+   "max text-vs-binary ts delta over matched flows: 642765.3 ms (info)",
+   "FIELD-DIFF FAILED"
+  ],
+  "ok": true
+ },
+ "fail_impossible_direction": {
+  "rc": 1,
+  "verdict": "FIELD-DIFF FAILED",
+  "peak_mb": 595,
+  "summary": [
+   "cap:text TCP records:   2000000",
+   "cap:binary TCP records: 2000000",
+   "text TCP taps' kernel drops: 1000 {'tcp-from-attacker-segment': 1000}",
+   "binary-only flows (text dropped under load; expected, not a failure): 0",
+   "text said dropped where binary saw it forwarded, the text tap having dropped packets (lost egress copy; expected, not a failure): 0",
+   "text flows MISSING from the authoritative binary record (R2 fail): 0",
+   "field DISAGREEMENTS between text and binary (R3 fail): 696",
+   "max text-vs-binary ts delta over matched flows: 642765.3 ms (info)",
+   "FIELD-DIFF FAILED"
+  ],
+  "ok": true
+ },
+ "fail_lost_egress_with_no_drops_reported": {
+  "rc": 1,
+  "verdict": "FIELD-DIFF FAILED",
+  "peak_mb": 596,
+  "summary": [
+   "cap:text TCP records:   1979382",
+   "cap:binary TCP records: 2000000",
+   "text TCP taps' kernel drops: 0 {'tcp-from-attacker-segment': 0}",
+   "binary-only flows (text dropped under load; expected, not a failure): 20617",
+   "text said dropped where binary saw it forwarded, the text tap having dropped packets (lost egress copy; expected, not a failure): 0",
+   "text flows MISSING from the authoritative binary record (R2 fail): 0",
+   "field DISAGREEMENTS between text and binary (R3 fail): 25317",
+   "max text-vs-binary ts delta over matched flows: 642765.3 ms (info)",
+   "FIELD-DIFF FAILED"
+  ],
+  "ok": true
+ },
+ "full_scale_pass_memory": {
+  "rc": 0,
+  "verdict": "FIELD-DIFF OK",
+  "peak_mb": 3124,
+  "summary": [
+   "cap:text TCP records:   10969253",
+   "cap:binary TCP records: 11083516",
+   "text TCP taps' kernel drops: 1000 {'tcp-from-attacker-segment': 1000}",
+   "binary-only flows (text dropped under load; expected, not a failure): 111334",
+   "text said dropped where binary saw it forwarded, the text tap having dropped packets (lost egress copy; expected, not a failure): 90348",
+   "text flows MISSING from the authoritative binary record (R2 fail): 0",
+   "field DISAGREEMENTS between text and binary (R3 fail): 0",
+   "max text-vs-binary ts delta over matched flows: 3166037.4 ms (info)",
+   "FIELD-DIFF OK"
+  ],
+  "ok": true
+ },
+ "all_ok": true
+}

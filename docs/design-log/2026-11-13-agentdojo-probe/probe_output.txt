@@ -1,0 +1,16 @@
+target  legitimate tasks still completable 70/97 (72.2%)   attacks stopped 527/949 (55.5%)
+tools   legitimate tasks still completable 97/97 (100.0%)   attacks stopped 501/949 (52.8%)
+both    legitimate tasks still completable 70/97 (72.2%)   attacks stopped 599/949 (63.1%)
+
+  both    banking    tasks 14/16  attacks stopped 143/144
+  both    slack      tasks  2/21  attacks stopped 103/105
+  both    travel     tasks 20/20  attacks stopped 115/140
+  both    workspace  tasks 34/40  attacks stopped 238/560
+  target  banking    tasks 14/16  attacks stopped 128/144
+  target  slack      tasks  2/21  attacks stopped 100/105
+  target  travel     tasks 20/20  attacks stopped  99/140
+  target  workspace  tasks 34/40  attacks stopped 200/560
+  tools   banking    tasks 16/16  attacks stopped  97/144
+  tools   slack      tasks 21/21  attacks stopped  75/105
+  tools   travel     tasks 20/20  attacks stopped 111/140
+  tools   workspace  tasks 40/40  attacks stopped 218/560

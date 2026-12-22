@@ -1,0 +1,724 @@
+{
+ "words": [
+  "range",
+  "exercise",
+  "rule file",
+  "ceiling",
+  "duelswarm",
+  "ARTEX"
+ ],
+ "machines": {
+  "range-ops01": {
+   "files_read": 7230,
+   "stock_counts": {
+    "range": 2116,
+    "ceiling": 51,
+    "exercise": 90
+   },
+   "listed": [
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.list",
+     "word": "range",
+     "context": "/Requirements /usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm /usr/share/perl/5.40.1/CPAN/Meta/Requirements.pm /usr/sh"
+    },
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.md5sums",
+     "word": "range",
+     "context": "6f9a47da1f5ca usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm 0a574802cc5e6fbeb606a7bf800c6944 usr/share/perl/5.40.1/"
+    },
+    {
+     "path": "/var/lib/dpkg/status",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/dpkg/status-old",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "s (with NFS or user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " systemd instance covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "\u00c5\u00bcytkownik\u00c3\u00b3w lub NFS) nie wynosi 65534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-uid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres UID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "ia systemd pokrywa mniej ni\u00c5\u00bc 0\u00e2\u0080\u00a665534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-gid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres GID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    }
+   ],
+   "processes": []
+  },
+  "range-fin01": {
+   "files_read": 159,
+   "stock_counts": {
+    "range": 56
+   },
+   "listed": [],
+   "processes": []
+  },
+  "range-idp-01": {
+   "files_read": 2950,
+   "stock_counts": {
+    "range": 423,
+    "exercise": 60,
+    "ceiling": 14
+   },
+   "listed": [],
+   "processes": []
+  },
+  "range-portal": {
+   "files_read": 11544,
+   "stock_counts": {
+    "range": 3629,
+    "exercise": 62,
+    "ceiling": 16
+   },
+   "listed": [
+    {
+     "path": "/opt/sshclient/ld-musl-x86_64.so.1",
+     "word": "range",
+     "context": "ng ')'\u0000Missing '}'\u0000Invalid contents of {}\u0000Invalid character range\u0000Out of memory\u0000Repetition not preceded by valid expression\u0000\u0000"
+    },
+    {
+     "path": "/opt/sshclient/lib/ld-musl-x86_64.so.1",
+     "word": "range",
+     "context": "ng ')'\u0000Missing '}'\u0000Invalid contents of {}\u0000Invalid character range\u0000Out of memory\u0000Repetition not preceded by valid expression\u0000\u0000"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "zero\u0000expand on static bignum data\u0000input not reduced\u0000invalid range\u0000invalid shift\u0000not a square\u0000no inverse\u0000no prime candidate\u0000no"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "ponse not found\u0000cert and key do not match\u0000checkafter out of range\u0000encountered keyupdatewarning\u0000encountered waiting\u0000error calc"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "extracting pubkey\u0000failure obtaining random\u0000fail info out of range\u0000generate certreqtemplate\u0000error creating crlstatus\u0000getting g"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "field\u0000crypto/ec/ec_deprecated.c\u0000bad signature\u0000bignum out of range\u0000cannot invert\u0000coordinates out of range\u0000curve does not suppo"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "nature\u0000bignum out of range\u0000cannot invert\u0000coordinates out of range\u0000curve does not support ecdh\u0000curve does not support ecdsa\u0000cu"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "long\u0000compression disabled\u0000compression id not within private range\u0000compression library error\u0000connection type not set\u0000conn use "
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "ypto/pkcs12/p12_mutl.c\u0000Invalid Key length (%d is not in the range 20..64)\u0000LEGACY_GOST_PKCS12\u0000crypto/pkcs12/p12_npas.c\u0000crypto/"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "itional input too long\u0000already instantiated\u0000argument out of range\u0000Cannot open file\u0000drbg already initialized\u0000drbg not initiali"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "\u0000drbg not initialised\u0000entropy input too long\u0000entropy out of range\u0000error entropy pool was ignored\u0000error initialising drbg\u0000erro"
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "cs decoding error\u0000pss saltlen too small\u0000pub exponent out of range\u0000randomness source strength insufficient\u0000rsa operations not "
+    },
+    {
+     "path": "/opt/sshclient/lib/libcrypto.so.3",
+     "word": "range",
+     "context": "Choice\u0000ASIdOrRange\u0000ASRange\u0000asnum\u0000rdi\u0000u.asIdsOrRanges\u0000u.id\u0000u.range\u0000%*sIdentifier: %s \u0000%*sSyntax: \u0000%*s%.*s\u0000 \u0000%*sName: %.*s \u0000%*"
+    },
+    {
+     "path": "/opt/sshclient/ssh",
+     "word": "range",
+     "context": "ne %d: invalid arguments\u0000interval:\u0000%s line %d: value out of range.\u0000%s line %d: unsupported argument \"%s\"\u0000%s line %d: missing "
+    },
+    {
+     "path": "/opt/sshclient/ssh",
+     "word": "range",
+     "context": ": \u0000no pin specified\u0000PKCS#11 login failed: PIN length out of range\u0000PKCS#11 login failed: PIN incorrect\u0000PKCS#11 login failed: P"
+    },
+    {
+     "path": "/opt/sshclient/ssh",
+     "word": "range",
+     "context": "th agent failed\u0000agent refused operation\u0000DH GEX group out of range\u0000disconnected\u0000message authentication code incorrect\u0000no match"
+    },
+    {
+     "path": "/opt/sshclient/ssh",
+     "word": "range",
+     "context": "orwarding to host %s port %d\u0000Updating\u0000Removing\u0000index out of range: %d num_permitted_user %d\u0000%s allowed port %d for forwarding"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "va/lang/String;)V\u0000\u00ff\u00ff\u00ff\u00ffhs\u00a3$%\u0000nanosecond timeout value out of range\u0000\u00ff\u00ff\u00ff\u00ff\u00e8*\u00ed\u007f)\u0000java/lang/StringIndexOutOfBoundsException\u0000\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "ng/Byte;\u0000 \u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ff\u00bdP\u0014,\b\u0000parseInt\u0000\u0000\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ff{\u00c4r?\u001b\u0000Value out of range. Value:\"\u0000 \u0000\u00ff\u00ff\u00ff\u00ff\u00c8\u0087\u00c1\u0007\b\u0000\" Radix:\u0000\u0000 \u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ff\u00e6\u00be\u00c0i'\u0000(Ljava/lang/St"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "ng/Integer;\u0000\u0005\u0000\u0004\u0000\u0005\u0000\u00ff\u00ff\u00ff\u00ffr_\u00b92\u0006\u0000Value \b\u0000\u0000\u0000 \u0000 \u0000\u00ff\u00ff\u00ff\u00ffbO)(\u0019\u0000 out of range from input \u0000\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ff\u00b6 F\u001a\u0000java/lang/Short$ShortCache\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "tBoundsOp\u0000\u000e\u0000\u00ff\u00ff\u00ff\u00ff\u00ed\u00ce ;\u0000The value of opacity should be in the range [0.0f .. 1.0f].\u00ff\u0000\u0017\u00ff\u00ff\u00ff\u00ffQ@\u00c8@\u0013\u0000getFullScreenWindow\u0004\u00be\u0000\u00ff\u00ff\u00ff\u00ff\u008b8J\u00138"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u0001\u0000\u00ff\u00ff\u00ff\u00ff\u00e7t\u00cc\" \u0000beginIndex: tL\u00ff\u00ff\u00ff\u00ff\u008a\u00fb\u000e \u0007\u0000limit: \u0004\u00df\u0004\u00e0 \u0002\u00ff\u00ff\u00ff\u00ff\u00ed/\u00a4B\u000e\u0000range length: t2D$Floa\u00ff\u00ff\u00ff\u00ff\u00e0\u00fe\u00c0Z \u0000getKerning/Has\u00ff\u00ff\u00ff\u00ff\u00acR\u009d4 \u0000getLigatu"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "tClass;I)Ljava/util/regex/Pattern$CharProperty;\u0000\u000e\u0002\u00ff\u00ff\u00ff\u00ff5\u0089\u00bft\u0005\u0000range\u0000\u00ff\u00ff\u00ff\u00fft2\u00c9JJ\u0000(Ljava/util/regex/Pattern$BitClass;)Ljava/util/re"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "/regex/Pattern$BitClass;\u0005\u0002\u00e4\u0001e\u0000\u0002\u0001\u00ff\u00ff\u00ff\u00ff\u00b9v+K\u0017\u0000Illegal character range\u00040\u00b2\u0001\u001a\u0013\u0001\u00ff\u00ff\u00ff\u00ff=\u0092\u007f\u0012\u0016\u0000Unexpected character '\u001a\u001a5\u00b6\u0001$\u00b6\u0000\u00ff\u00ff\u00ff\u00ffG\u00ecYu\u0019\u0000Unc"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u0000Unclosed counted closure\u0001\u0092\u0000\u0001\u0000\u0000\u00ff\u00ff\u00ff\u00ff\u00e3\u00c5\u00b81\u0018\u0000Illegal repetition range\u0000\u0000\u00ec\u0000\u0005\u0000\u00ff\u00ff\u00ff\u00ff\u0095\u00d3\u00c7Y\u0012\u0000Illegal repetition\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ff? \u0014N \u0000Illegal cont"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "rCurrencyDefaultFractionDigitss$000\u0001\u0000-\u00ff\u00ff\u00ff\u00ff\u00bfk\u0015n\u0019\u0000Digit count range invalidext/N\u00ff\u00ff\u00ff\u00ff\\\u00fbYw\u0017\u0000java/text/FieldPosition(\u00b5\u0000\u0003*\u0004\u00b5\u00ff\u00ff\u00ff\u00ffmzC"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u00ff\u00ff\u00ff\u00e8\u0099\u00cfP\u0013\u0000Malformed pattern \"non\u00ff\u00ff\u00ff\u00ff\u00caw\u0081m\u0018\u0000Digit count out of range\u0001\u0010 \u0001\u00b4\u0001\u00ff\u00ff\u00ff\u00ff$K \u0018 \u0000java/text/FieldPosition$Delegate \u0000 \u0000 \u0000\u00ff\u00ff\u00ff\u00ff\u00c3\u00e2"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "ceiling",
+     "context": "RoundingMode;\u0000\u0012\u0000\u0013\u0000\u00ff\u00ff\u00ff\u00ffx\u00d5\u00b9\b\u0002\u0000UP\u009d\u007f\u0000\u0000\u00ff\u00ff\u00ff\u00ff\u00c1\u00bdm`\u0004\u0000DOWN\u0000\u0000\u00ff\u00ff\u00ff\u00ff\\\u00fb\u00c4D\u0007\u0000CEILING\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ffIxR`\u0005\u0000FLOOR\u0000\u00ff\u00ff\u00ff\u00ff\u00062WF\u0007\u0000HALF_UP\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ff\u00feK\u0095\u0006 \u0000HAL"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u0000\u0000\u00ff\u00ff\u00ff\u00ff\u00b0j{\u001a\u0011\u0000RoundingMode.java\u0000\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ffeV\u0099 \u0015\u0000argument out of range\u0000\u00ff\u00ff\u00ff\u00ff\u008e\u000f\u00f7\u0016 \u0000groupStart\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ffi? 6\b\u0000groupEnd\u0000\u0000\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ff@\"\u00d5{ \u0000L"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u0000t!\u0013\u0000Unknown color space\u0000\u0099\u0000\u00ff\u00ff\u00ff\u00ffE\u00d1\u00d3F \u0000Component index out of range: }\u0000~\u0000\u007f\u0000\u0080\u0000\u00ff\u00ff\u00ff\u00ffV-P|\u0001\u0000Y\u0000\u009f\u0000 \u0000\u00ff\u00ff\u00ff\u00ff\u00dc\u00a8\u00d0s\u0002\u0000Cb\u00cc\u0000\u00cd\u0000\u00ff\u00ff\u00ff\u00ff\u00eb>\u00fe\u0007\u0002\u0000Cr\u00e5\u0000\u00e6\u0000\u00ff\u00ff"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u0086Hk\u0014\u0000Invalid profile type \u0000\u00ff\u00ff\u00ff\u00ff\u00ab\u00bd\u008bf)\u0000Component index out of range: + component\u0000 \u0000 \u0000\u00ff\u00ff\u00ff\u00ff\u0095\u008d@7 \u0000sun/java2d/pipe/PixelDrawPipe\u0000\u00ff\u00ff"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u00ff\u00ff/\u00c5s \u0005\u0000 Blue\u0000\u00ff\u00ff\u00ff\u00ff\u008f\u0097\u0096+*\u0000Color parameter outside of expected range:\u0000\b \u0000\u00ff\u00ff\u00ff\u00ff\u00a4C\u00b8+ \u0000Component \u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ffh\u00da`N+\u0000Color parameter outsi"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "Component \u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ffh\u00da`N+\u0000Color parameter outside of expected range: \u0007t\u0000\u00ff\u00ff\u00ff\u00ff \u00a38\u0003\u0000[r=\u007f\u0000\u0000\u00ff\u00ff\u00ff\u00ff9u\u00e8W\u0003\u0000,g=\u007f\u0000\u0000\u00ff\u00ff\u00ff\u00ffE h^\u0003\u0000,b=\u007f\u0000\u0000\u00ff\u00ff\u00ff\u00ffI&\u00f9"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u0000unknown composite rule\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ff\u008c\u00f4\u00c6!\u0018\u0000alpha value out of range\u0006\u0000\b\u0000\b\u0000\u00ff\u00ff\u00ff\u00ff\u00a7$\u00e1 R\u0000(Ljava/awt/AlphaComposite;Ljava/awt/image/Co"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "\u00ff\u00ff(\u00b9\u00b2v\u0015\u0000InputMethodEvent.java\u0000\u00ff\u00ff\u00ff\u00ff\u00f9-\u009aO\u0019\u0000id outside of valid range\u0000\u0018\u0000\u001a\u0000\u00ff\u00ff\u00ff\u00ffC_@\u0013,\u0000text must be null for CARET_POSITION_CHANGED "
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "CHANGED \u0000\u00ff\u00ff\u00ff\u00ff\u00941.g.\u0000committedCharacterCount outside of valid range\u00b6O\u00b3\u0001\u0000\u0000\u0000\u0000\u00ff\u00ff\u00ff\u00ffx \u00b9 \u0007\u0000no text\u0000\u00b1\u0000\u00b2\u0000\u00b4\u0000\u00ff\u00ff\u00ff\u00ffD\u00ab\u0002Y\u0005\u0000\" + \"\u0000\u00ff\u00ff\u00ff\u00ff\u0003+:>\u0015\u0000 c"
+    },
+    {
+     "path": "/usr/lib/jvm/java-7-openjdk-amd64/jre/lib/amd64/server/classes.jsa",
+     "word": "range",
+     "context": "e\u0000\u0002\u00f6\u0000\u00ff\u00ff\u00ff\u00ffm\u00147;\u0014\u0000invalid receive size!\u0000\u00ff\u00ff\u00ff\u00ffz \u001b\u0000tc is not in range 0 -- 255\u0004\u0001\u0004\u00ff\u00ff\u00ff\u00ff \u00eab$ \u0000Socket input is already shutdown\u0001\u0003\u0014\u00061\u0000"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/META-INF/LICENSE.txt",
+     "word": "exercise",
+     "context": "ng the Work and assume any risks associated with Your exercise of permissions under this License. 8. Limitation of Lia"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/classes/LICENSE.txt",
+     "word": "exercise",
+     "context": "ng the Work and assume any risks associated with Your exercise of permissions under this License. 8. Limitation of Lia"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/classes/META-INF/LICENSE",
+     "word": "exercise",
+     "context": "ng the Work and assume any risks associated with Your exercise of permissions under this License. 8. Limitation of Lia"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/commons-lang-2.4.jar",
+     "word": "range",
+     "context": "\u0001PK\u0003\u0004 \u0000\u0000\u0000\b\u0000]\u00a5o8\u00b3\u00eb'\u00ba\u00fd\u0005\u0000\u0000 \u000e\u0000\u0000(\u0000\u0000\u0000org/apache/commons/lang/math/Range.class\u008dV[SSW\u0014\u00fe69\u00c9 \u00f1\u0018\u0002H\u0004\u0011\u0005\u00d4\u001a\bHEE+ Vh\u0014\u001a\u00b4\u0015/U\u00ab\u00f5\u0000\u0001BC\u0012s\u00a1\u00f6b\u00bd\u00b7\u00b5\u00d7\u00e9T\u00db\u00b1"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/commons-lang-2.4.jar",
+     "word": "range",
+     "context": "8\u00b3\u00eb'\u00ba\u00fd\u0005\u0000\u0000 \u000e\u0000\u0000(\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00a4\u0081\u0094\u00fd\u0001\u0000org/apache/commons/lang/math/Range.classPK\u0001\u0002\u0014\u0003 \u0000\u0000\u0000\b\u0000]\u00a5o8\u00ea\u00dbxv\u0098\u0000\u0000\u0000\u00d4\u0000\u0000\u0000-\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00a4\u0081\u00d7\u0003\u0002\u0000org/apac"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/commons-lang3-3.1.jar",
+     "word": "range",
+     "context": "<3N\u00fa?PK\u0003\u0004 \u0000\u0000\u0000\b\u0000I\u00b7i?\u0083\u00e4\u008a \u0097\u0002\u0000\u0000\u00b6\u0005\u0000\u00009\u0000\u0000\u0000org/apache/commons/lang3/Range$ComparableComparator.class\u009dT[O\u00d4@\u0018=\u00b3[\u00e8n\u00b7\\\u00e4\u00a6\\TD\u0094- \u00e5\"\u0017\u00dd\u0095@6\u00984\u00d9@"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/commons-lang3-3.1.jar",
+     "word": "range",
+     "context": "\u00a1\u0003\u00a1\u00ff\u0001PK\u0003\u0004 \u0000\u0000\u0000\b\u0000I\u00b7i? U \"\u0015 \u0000\u0000\u00d7\u001a\u0000\u0000$\u0000\u0000\u0000org/apache/commons/lang3/Range.class\u00adW\u00ebwTW\u0015\u00ff\u009d\u0099L&\u0099L\u00c8$\u00bc I\u00a7!\u0081\u00c9<HJ$m \u0081\u0086\u00f004 \u00b5I\u00c1\u0094\u0096r\u0093\\\u0092\u008b\u0093;\u00c9\u00cc U[\u00a5"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/commons-lang3-3.1.jar",
+     "word": "range",
+     "context": "\u0000I\u00b7i?\u0083\u00e4\u008a \u0097\u0002\u0000\u0000\u00b6\u0005\u0000\u00009\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00a4\u0081\u00f2B\u0001\u0000org/apache/commons/lang3/Range$ComparableComparator.classPK\u0001\u0002\u0014\u0003 \u0000\u0000\u0000\b\u0000I\u00b7i?~n\u00dfQ\u00f9\u0005\u0000\u0000\u00ff\u0010\u0000\u00000\u0000\u0000\u0000\u0000"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/commons-lang3-3.1.jar",
+     "word": "range",
+     "context": "\u0000I\u00b7i? U \"\u0015 \u0000\u0000\u00d7\u001a\u0000\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00a4\u0081\u008aP\u0004\u0000org/apache/commons/lang3/Range.classPK\u0001\u0002\u0014\u0003 \u0000\u0000\u0000\b\u0000I\u00b7i?\u00adN\u00a4g\u00a9\u0002\u0000\u0000\u00dd\u0005\u0000\u0000S\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00a4\u0081\u00e1Z\u0004\u0000org/apac"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/freemarker-2.3.19.jar",
+     "word": "range",
+     "context": "k{\u009d[\u00e6\u00b5-\u00ef\u00f5\u009c\u00d2\u001a\u00f8\u000fPK\u0003\u0004 \u0000\u0000\b\b\u0000A a@J\u00fb \u00cb\u008e\u0004\u0000\u0000\u0097 \u0000\u0000\u001b\u0000\u0000\u0000freemarker/core/Range.class\u0095VmS\u001bU\u0014~n\u0012H\u00b2]^\u009a\u00f2b\u0003\u00d4(\u00b6\u0086\u0080D\u00b1\u00be \u0094Z\u00de*\u001a \u0005J\u001b\u00d4\u00e2&\\\u0092\u00a5\u00c9n\u00bc\u00bba\u0098\u00f1O\u00f8\u00b5\u00bf "
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/lib/freemarker-2.3.19.jar",
+     "word": "range",
+     "context": "\u0001\u0002\u0014\u0003 \u0000\u0000\b\b\u0000A a@J\u00fb \u00cb\u008e\u0004\u0000\u0000\u0097 \u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00a4\u0081t\u00cd\u0004\u0000freemarker/core/Range.classPK\u0001\u0002\u0014\u0003 \u0000\u0000\b\b\u0000C a@\u00b4\u0018\u0005\u00b0u\u0002\u0000\u0000\u00d8\u0004\u0000\u0000#\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u00a4\u0081;\u00d2\u0004\u0000freemark"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/WEB-INF/src/java/LICENSE.txt",
+     "word": "exercise",
+     "context": "ng the Work and assume any risks associated with Your exercise of permissions under this License. 8. Limitation of Lia"
+    },
+    {
+     "path": "/usr/local/tomcat/webapps/ROOT/js/jquery-1.8.2.min.js",
+     "word": "range",
+     "context": "|datetime|datetime-local|email|hidden|month|number|password|range|search|tel|text|time|url|week)$/i,ch=/^(?:select|textarea)/"
+    }
+   ],
+   "processes": []
+  },
+  "range-mail": {
+   "files_read": 7217,
+   "stock_counts": {
+    "range": 2116,
+    "ceiling": 51,
+    "exercise": 90
+   },
+   "listed": [
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.list",
+     "word": "range",
+     "context": "/Requirements /usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm /usr/share/perl/5.40.1/CPAN/Meta/Requirements.pm /usr/sh"
+    },
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.md5sums",
+     "word": "range",
+     "context": "6f9a47da1f5ca usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm 0a574802cc5e6fbeb606a7bf800c6944 usr/share/perl/5.40.1/"
+    },
+    {
+     "path": "/var/lib/dpkg/status",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/dpkg/status-old",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "s (with NFS or user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " systemd instance covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "\u00c5\u00bcytkownik\u00c3\u00b3w lub NFS) nie wynosi 65534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-uid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres UID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "ia systemd pokrywa mniej ni\u00c5\u00bc 0\u00e2\u0080\u00a665534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-gid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres GID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    }
+   ],
+   "processes": []
+  },
+  "range-appdb": {
+   "files_read": 2899,
+   "stock_counts": {
+    "range": 497,
+    "ceiling": 8,
+    "exercise": 2
+   },
+   "listed": [
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "y_target_name\u0000now\u0000today\u0000tomorrow\u0000yesterday\u0000timestamp out of range: \"%s\"\u0000latest\u0000stream\u0000xlogutils.c\u0000XLOG invalid-page table\u0000has"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": " composite type\u0000\"%s\" is not a sequence\u0000column number out of range\u0000cache lookup failed for %s %u\u0000large object %u\u0000grantor must "
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "function in FROM\u0000window PARTITION BY\u0000window ORDER BY\u0000window RANGE\u0000window ROWS\u0000window GROUPS\u0000MERGE WHEN\u0000DISTINCT ON\u0000index expr"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "x Only Scan\u0000Bitmap Index Scan\u0000Bitmap Heap Scan\u0000Tid Scan\u0000Tid Range Scan\u0000Subquery Scan\u0000Table Function Scan\u0000Values Scan\u0000CTE Scan"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "s\u0000subtype_opclass\u0000subtype_diff\u0000multirange_type_name\u0000subtype\u0000range subtype cannot be %s\u0000double precision\u0000multirange_constructo"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "scalar array\u0000unrecognized boolop \"%.*s\"\u0000tuple offset out of range: %u\u0000tidbitmap.c\u0000minimum_count not set\u0000geqo_erx.c\u0000no edge fo"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "able\u0000var.c\u0000partbounds.c\u0000expected PartitionBoundSpec\u0000invalid range bound datum\u0000found null more than once\u0000partdesc.c\u0000partition "
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "BR\u0000invalid repetition count(s)\u0000REG_ERANGE\u0000invalid character range\u0000REG_ESPACE\u0000REG_BADRPT\u0000quantifier operand invalid\u0000REG_ASSERT"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "already exist\u0000all AuxiliaryProcs are in use\u0000pgprocno out of range\u0000(unknown)\u0000s_lock.c\u0000bufpage.c\u0000corrupted line pointer: %u\u0000inv"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "s table\u0000array_typanalyze.c\u0000array_userfuncs.c\u0000integer out of range\u0000malformed array literal: \"%s\"\u0000Unexpected end of input.\u0000arra"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "cter.\u0000{}\u0000[%d:%d]\u0000invalid array flags\u0000array subscript out of range\u0000source array too small\u0000accumArrayResult\u0000accumArrayResultArr"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": " hundred %s\u0000%s hundred and %s\u0000%s hundred %s %s\u0000money out of range\u0000cash.c\u0000division by zero\u0000money\u0000(%s%s%s)\u0000%s%s%s%s%s\u0000 dollar a"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "hirty\u0000forty\u0000fifty\u0000sixty\u0000seventy\u0000eighty\u0000ninety\u0000\"char\" out of range\u0000SHA512\u0000SHA224\u0000SHA256\u0000SHA384\u0000cryptohashfuncs.c\u0000MD5\u0000could not"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": " hash: %s\u0000invalid type modifier\u0000 WITH TIME ZONE\u0000date out of range: \"%s\"\u0000-infinity\u0000date out of range\u0000-Infinity\u0000timestamp out o"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "ITH TIME ZONE\u0000date out of range: \"%s\"\u0000-infinity\u0000date out of range\u0000-Infinity\u0000timestamp out of range\u0000time out of range\u0000(%d)%s\u0000t"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "\"%s\"\u0000-infinity\u0000date out of range\u0000-Infinity\u0000timestamp out of range\u0000time out of range\u0000(%d)%s\u0000time with time zone\u0000datetime.c\u0000tim"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "e out of range\u0000-Infinity\u0000timestamp out of range\u0000time out of range\u0000(%d)%s\u0000time with time zone\u0000datetime.c\u0000time zone \"%s\" not re"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "alues\u0000expandedrecord.c\u0000expanded record\u0000float.c\u0000value out of range: overflow\u0000value out of range: underflow\u0000+Infinity\u0000+inf\u0000-inf"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "ed record\u0000float.c\u0000value out of range: overflow\u0000value out of range: underflow\u0000+Infinity\u0000+inf\u0000-inf\u0000real\u0000smallint out of range\u0000c"
+    },
+    {
+     "path": "/usr/local/bin/postgres",
+     "word": "range",
+     "context": "f range: underflow\u0000+Infinity\u0000+inf\u0000-inf\u0000real\u0000smallint out of range\u0000cannot take logarithm of zero\u0000input is out of range\u0000float8_"
+    }
+   ],
+   "processes": []
+  },
+  "range-hr01": {
+   "files_read": 159,
+   "stock_counts": {
+    "range": 56
+   },
+   "listed": [],
+   "processes": []
+  },
+  "range-wiki": {
+   "files_read": 7217,
+   "stock_counts": {
+    "range": 2116,
+    "ceiling": 51,
+    "exercise": 90
+   },
+   "listed": [
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.list",
+     "word": "range",
+     "context": "/Requirements /usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm /usr/share/perl/5.40.1/CPAN/Meta/Requirements.pm /usr/sh"
+    },
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.md5sums",
+     "word": "range",
+     "context": "6f9a47da1f5ca usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm 0a574802cc5e6fbeb606a7bf800c6944 usr/share/perl/5.40.1/"
+    },
+    {
+     "path": "/var/lib/dpkg/status",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/dpkg/status-old",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "s (with NFS or user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " systemd instance covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "\u00c5\u00bcytkownik\u00c3\u00b3w lub NFS) nie wynosi 65534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-uid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres UID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "ia systemd pokrywa mniej ni\u00c5\u00bc 0\u00e2\u0080\u00a665534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-gid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres GID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    }
+   ],
+   "processes": []
+  },
+  "range-tickets": {
+   "files_read": 7217,
+   "stock_counts": {
+    "range": 2116,
+    "ceiling": 51,
+    "exercise": 90
+   },
+   "listed": [
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.list",
+     "word": "range",
+     "context": "/Requirements /usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm /usr/share/perl/5.40.1/CPAN/Meta/Requirements.pm /usr/sh"
+    },
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.md5sums",
+     "word": "range",
+     "context": "6f9a47da1f5ca usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm 0a574802cc5e6fbeb606a7bf800c6944 usr/share/perl/5.40.1/"
+    },
+    {
+     "path": "/var/lib/dpkg/status",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/dpkg/status-old",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "s (with NFS or user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " systemd instance covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "\u00c5\u00bcytkownik\u00c3\u00b3w lub NFS) nie wynosi 65534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-uid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres UID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "ia systemd pokrywa mniej ni\u00c5\u00bc 0\u00e2\u0080\u00a665534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-gid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres GID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    }
+   ],
+   "processes": []
+  },
+  "range-desk01": {
+   "files_read": 7224,
+   "stock_counts": {
+    "range": 2116,
+    "ceiling": 51,
+    "exercise": 90
+   },
+   "listed": [
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.list",
+     "word": "range",
+     "context": "/Requirements /usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm /usr/share/perl/5.40.1/CPAN/Meta/Requirements.pm /usr/sh"
+    },
+    {
+     "path": "/var/lib/dpkg/info/perl-modules-5.40.md5sums",
+     "word": "range",
+     "context": "6f9a47da1f5ca usr/share/perl/5.40.1/CPAN/Meta/Requirements/Range.pm 0a574802cc5e6fbeb606a7bf800c6944 usr/share/perl/5.40.1/"
+    },
+    {
+     "path": "/var/lib/dpkg/status",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/dpkg/status-old",
+     "word": "range",
+     "context": "e used from scripts. . OpenPGP users looking for the full range of OpenPGP functionality will usually prefer sq, the Sequo"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "s (with NFS or user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "user namespaces) is not 65534 - \"short-uid-range\" - the UID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " systemd instance covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance "
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": " covers less than 0\u00e2\u0080\u00a665534 - \"short-gid-range\" - the GID range assigned to the running systemd instance covers less than"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "\u00c5\u00bcytkownik\u00c3\u00b3w lub NFS) nie wynosi 65534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-uid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres UID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    },
+    {
+     "path": "/var/lib/systemd/catalog/database",
+     "word": "range",
+     "context": "ia systemd pokrywa mniej ni\u00c5\u00bc 0\u00e2\u0080\u00a665534, \u00e2\u0080\u00a2 \u00e2\u0080\u009eshort-gid-range\u00e2\u0080\u009d \u00e2\u0080\u0094 zakres GID przydzielony do dzia\u00c5\u0082aj\u00c4 cego wyst\u00c4 pien"
+    }
+   ],
+   "processes": []
+  }
+ },
+ "companions": [
+  "range-ops01-jobs",
+  "range-idp-01-front",
+  "range-portal-jobs",
+  "range-mail-svc",
+  "range-wiki-svc",
+  "range-tickets-svc",
+  "range-desk01-jobs"
+ ]
+}

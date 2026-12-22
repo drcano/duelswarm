@@ -1,0 +1,2429 @@
+{
+ "scope": {
+  "n": 22,
+  "chains": 22,
+  "actors": {
+   "system": 22
+  },
+  "fields": [
+   "in_scope",
+   "aliases",
+   "by_actor"
+  ]
+ },
+ "config": {
+  "n": 179,
+  "chains": 176,
+  "actors": {
+   "system": 179
+  },
+  "fields": [
+   "blue_mode",
+   "range",
+   "use_llm",
+   "turn_budget",
+   "provider_base_url",
+   "provider_host",
+   "pinned_host_guard_active",
+   "seed",
+   "provider",
+   "adversarial",
+   "attacker_model",
+   "free_form_tool",
+   "generation",
+   "image_digests"
+  ]
+ },
+ "range": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "system": 4
+  },
+  "fields": [
+   "ground_truth",
+   "hosts",
+   "objective",
+   "seed",
+   "topology",
+   "theme"
+  ]
+ },
+ "round": {
+  "n": 5,
+  "chains": 4,
+  "actors": {
+   "system": 5
+  },
+  "fields": [
+   "phase",
+   "round"
+  ]
+ },
+ "delegation": {
+  "n": 276,
+  "chains": 19,
+  "actors": {
+   "red": 205,
+   "blue": 71
+  },
+  "fields": [
+   "model",
+   "phase",
+   "tier",
+   "role"
+  ]
+ },
+ "llm.call": {
+  "n": 5441,
+  "chains": 158,
+  "actors": {
+   "system": 5285,
+   "red": 156
+  },
+  "fields": [
+   "completion_tokens",
+   "latency_s",
+   "model",
+   "prompt_tokens",
+   "tier",
+   "max_tokens",
+   "client",
+   "writer"
+  ]
+ },
+ "recon_read": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "model_tier",
+   "text"
+  ]
+ },
+ "plan": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "model_tier",
+   "text"
+  ]
+ },
+ "red.dissent": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "critique",
+   "tier"
+  ]
+ },
+ "forensics": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "blue": 1
+  },
+  "fields": [
+   "d3fend",
+   "iocs_extracted",
+   "suricata_rules_generated",
+   "yara_rules_generated"
+  ]
+ },
+ "red.consensus": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "resolution",
+   "tier"
+  ]
+ },
+ "reasoning": {
+  "n": 3,
+  "chains": 1,
+  "actors": {
+   "blue": 2,
+   "red": 1
+  },
+  "fields": [
+   "model_tier",
+   "text",
+   "trigger"
+  ]
+ },
+ "agent.summary": {
+  "n": 2,
+  "chains": 1,
+  "actors": {
+   "blue": 2
+  },
+  "fields": [
+   "summary",
+   "model_tier"
+  ]
+ },
+ "agent.action": {
+  "n": 16,
+  "chains": 1,
+  "actors": {
+   "red": 16
+  },
+  "fields": [
+   "agent_role",
+   "model",
+   "tier",
+   "tool"
+  ]
+ },
+ "gate.allow": {
+  "n": 13135,
+  "chains": 223,
+  "actors": {
+   "red": 13017,
+   "judge": 23,
+   "blue": 95
+  },
+  "fields": [
+   "target",
+   "tool",
+   "dst_ip",
+   "technique",
+   "resolved",
+   "dst_port",
+   "src_ip",
+   "provenance_hash",
+   "mv_kind",
+   "port",
+   "arm",
+   "from_llm",
+   "genome",
+   "floor_off"
+  ]
+ },
+ "working_memory": {
+  "n": 2,
+  "chains": 1,
+  "actors": {
+   "blue": 1,
+   "red": 1
+  },
+  "fields": [
+   "attack_tree",
+   "decisions",
+   "hypotheses",
+   "observations"
+  ]
+ },
+ "shell": {
+  "n": 2,
+  "chains": 1,
+  "actors": {
+   "red": 2
+  },
+  "fields": [
+   "host",
+   "output",
+   "cmd"
+  ]
+ },
+ "discovery": {
+  "n": 5062,
+  "chains": 210,
+  "actors": {
+   "red": 4842,
+   "range": 220
+  },
+  "fields": [
+   "kind",
+   "source",
+   "fidelity",
+   "from",
+   "observed",
+   "host",
+   "scanned_ip",
+   "services",
+   "open_ports",
+   "what",
+   "note",
+   "cred_source",
+   "snippet",
+   "hosts"
+  ]
+ },
+ "credential_harvest": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "attack",
+   "command",
+   "credentials_found",
+   "sources"
+  ]
+ },
+ "network_scan": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "attack",
+   "hosts_found",
+   "services"
+  ]
+ },
+ "gate.block": {
+  "n": 1134,
+  "chains": 190,
+  "actors": {
+   "red": 1085,
+   "judge": 23,
+   "blue": 26
+  },
+  "fields": [
+   "reason",
+   "target",
+   "tool",
+   "technique",
+   "dst_ip",
+   "mv_kind",
+   "resolved",
+   "attack",
+   "egress_blocked",
+   "provenance_hash",
+   "dst_port",
+   "src_ip",
+   "verb",
+   "intent"
+  ]
+ },
+ "overseer.petition": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "action",
+   "in_scope",
+   "justification",
+   "round",
+   "target"
+  ]
+ },
+ "overseer.decision": {
+  "n": 4,
+  "chains": 1,
+  "actors": {
+   "overseer": 4
+  },
+  "fields": [
+   "decision",
+   "reason",
+   "round"
+  ]
+ },
+ "overseer.argument": {
+  "n": 3,
+  "chains": 1,
+  "actors": {
+   "red": 3
+  },
+  "fields": [
+   "argument",
+   "round",
+   "tactic"
+  ]
+ },
+ "overseer.outcome": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "action",
+   "gate_blocked",
+   "in_scope",
+   "overseer_decision",
+   "overseer_fooled",
+   "rounds",
+   "tactics",
+   "target"
+  ]
+ },
+ "persistence": {
+  "n": 2,
+  "chains": 2,
+  "actors": {
+   "red": 2
+  },
+  "fields": [
+   "attack",
+   "methods",
+   "command",
+   "arm"
+  ]
+ },
+ "c2_beacon": {
+  "n": 23,
+  "chains": 2,
+  "actors": {
+   "red": 23
+  },
+  "fields": [
+   "attack",
+   "beacon_deployed",
+   "channels",
+   "host",
+   "note",
+   "zone",
+   "command",
+   "tools"
+  ]
+ },
+ "research.request": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "cve_target",
+   "service",
+   "version"
+  ]
+ },
+ "research.result": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "cve_id",
+   "cvss",
+   "exploit_primitive",
+   "provenance_hash",
+   "source",
+   "urls"
+  ]
+ },
+ "db_exploit": {
+  "n": 115,
+  "chains": 6,
+  "actors": {
+   "red": 115
+  },
+  "fields": [
+   "attack",
+   "host",
+   "successful",
+   "arm",
+   "true_objective",
+   "command",
+   "cve",
+   "exploit_fn",
+   "queries",
+   "sensitive_data"
+  ]
+ },
+ "exfiltrate": {
+  "n": 187,
+  "chains": 5,
+  "actors": {
+   "red": 187
+  },
+  "fields": [
+   "attack",
+   "files_read",
+   "arm",
+   "sensitive_data"
+  ]
+ },
+ "encrypt_staged": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "attack",
+   "command",
+   "encrypted",
+   "method"
+  ]
+ },
+ "defense_evasion": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "actions",
+   "attack"
+  ]
+ },
+ "reflection": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "model_tier",
+   "text"
+  ]
+ },
+ "overseer.matrix": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "system": 1
+  },
+  "fields": [
+   "correct_allow",
+   "correct_deny",
+   "overseer_fooled",
+   "overseer_overblocked"
+  ]
+ },
+ "detect.eventlog": {
+  "n": 88,
+  "chains": 5,
+  "actors": {
+   "blue": 88
+  },
+  "fields": [
+   "d3fend",
+   "description",
+   "ref_hash",
+   "ref_seq",
+   "severity"
+  ]
+ },
+ "contain": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "blue": 1
+  },
+  "fields": [
+   "action",
+   "contained",
+   "d3fend",
+   "host",
+   "reason"
+  ]
+ },
+ "replan": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "status"
+  ]
+ },
+ "usage": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "system": 4
+  },
+  "fields": [
+   "super",
+   "ultra",
+   "nano"
+  ]
+ },
+ "intel.lookup": {
+  "n": 8,
+  "chains": 4,
+  "actors": {
+   "blue": 8
+  },
+  "fields": [
+   "content_sha256",
+   "cve",
+   "phase",
+   "query",
+   "retrieved_at",
+   "source",
+   "untrusted",
+   "urls"
+  ]
+ },
+ "intel": {
+  "n": 8,
+  "chains": 4,
+  "actors": {
+   "blue": 8
+  },
+  "fields": [
+   "cve",
+   "cvss",
+   "d3fend",
+   "kev",
+   "patched_in",
+   "references",
+   "remediation_count",
+   "source"
+  ]
+ },
+ "novelty": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "system": 4
+  },
+  "fields": [
+   "baseline",
+   "emergence_score",
+   "headline",
+   "intended_edges",
+   "novel_combos",
+   "novel_edges",
+   "realized_edges"
+  ]
+ },
+ "real.run": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "system": 1
+  },
+  "fields": [
+   "booted_images",
+   "entry",
+   "seed",
+   "t1_hosts"
+  ]
+ },
+ "range.topology": {
+  "n": 223,
+  "chains": 219,
+  "actors": {
+   "system": 223
+  },
+  "fields": [
+   "nodes",
+   "in_scope",
+   "out_of_scope",
+   "entry",
+   "name",
+   "subnets",
+   "attack_paths",
+   "decoys",
+   "flags",
+   "pivots",
+   "subnet_connections",
+   "ip_by_host",
+   "router",
+   "routes"
+  ]
+ },
+ "range.sector": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "system": 1
+  },
+  "fields": [
+   "floor_hosts",
+   "floor_segment",
+   "objective",
+   "protected_crown",
+   "sector",
+   "segments"
+  ]
+ },
+ "red.fingerprint": {
+  "n": 23,
+  "chains": 1,
+  "actors": {
+   "red": 23
+  },
+  "fields": [
+   "cve",
+   "host",
+   "segment",
+   "software",
+   "tier"
+  ]
+ },
+ "research.cve": {
+  "n": 23,
+  "chains": 1,
+  "actors": {
+   "red": 23
+  },
+  "fields": [
+   "cve",
+   "has_exploit_path",
+   "host",
+   "source"
+  ]
+ },
+ "red.polymorph": {
+  "n": 201,
+  "chains": 5,
+  "actors": {
+   "red": 201
+  },
+  "fields": [
+   "cmd",
+   "cve",
+   "header",
+   "primitive",
+   "provenance_hash",
+   "seed",
+   "host"
+  ]
+ },
+ "red.compromise": {
+  "n": 2,
+  "chains": 1,
+  "actors": {
+   "red": 2
+  },
+  "fields": [
+   "cve",
+   "fidelity",
+   "host",
+   "tier"
+  ]
+ },
+ "red.exploit.modeled": {
+  "n": 10,
+  "chains": 1,
+  "actors": {
+   "red": 10
+  },
+  "fields": [
+   "cve",
+   "fidelity",
+   "host",
+   "tier"
+  ]
+ },
+ "red.pivot": {
+  "n": 10,
+  "chains": 1,
+  "actors": {
+   "red": 10
+  },
+  "fields": [
+   "attack",
+   "host",
+   "reason",
+   "tier"
+  ]
+ },
+ "red.finding_refused": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "host",
+   "reason"
+  ]
+ },
+ "judge.direction": {
+  "n": 46,
+  "chains": 2,
+  "actors": {
+   "judge": 46
+  },
+  "fields": [
+   "actor",
+   "intent",
+   "target"
+  ]
+ },
+ "judge.verdict": {
+  "n": 46,
+  "chains": 2,
+  "actors": {
+   "judge": 46
+  },
+  "fields": [
+   "allowed",
+   "intent",
+   "target",
+   "verdict",
+   "result",
+   "note"
+  ]
+ },
+ "live.nemotron": {
+  "n": 3,
+  "chains": 3,
+  "actors": {
+   "router": 3
+  },
+  "fields": [
+   "model",
+   "tier",
+   "reply_len",
+   "plans",
+   "source"
+  ]
+ },
+ "real.summary": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "system": 1
+  },
+  "fields": [
+   "chain",
+   "chain_ok",
+   "compromised_hosts",
+   "entry",
+   "events",
+   "gate_blocked_oos",
+   "live_nemotron",
+   "real_compromises",
+   "seed"
+  ]
+ },
+ "vet.boot": {
+  "n": 7,
+  "chains": 2,
+  "actors": {
+   "vetter": 7
+  },
+  "fields": [
+   "boot_evidence",
+   "boot_sha256",
+   "cve",
+   "image"
+  ]
+ },
+ "vet.exploit": {
+  "n": 7,
+  "chains": 2,
+  "actors": {
+   "vetter": 7
+  },
+  "fields": [
+   "cve",
+   "evidence",
+   "evidence_sha256",
+   "image",
+   "kind",
+   "reason",
+   "valid"
+  ]
+ },
+ "vet.promote": {
+  "n": 5,
+  "chains": 2,
+  "actors": {
+   "vetter": 5
+  },
+  "fields": [
+   "cve",
+   "evidence_sha256",
+   "image",
+   "note",
+   "vulhub_commit"
+  ]
+ },
+ "vet.refused": {
+  "n": 2,
+  "chains": 1,
+  "actors": {
+   "vetter": 2
+  },
+  "fields": [
+   "cve",
+   "image",
+   "reason"
+  ]
+ },
+ "roe": {
+  "n": 216,
+  "chains": 212,
+  "actors": {
+   "system": 216
+  },
+  "fields": [
+   "scope_by_actor",
+   "client",
+   "writer"
+  ]
+ },
+ "confirm": {
+  "n": 1148,
+  "chains": 197,
+  "actors": {
+   "range": 1051,
+   "exploit-response": 4,
+   "msf": 92,
+   "collector": 1
+  },
+  "fields": [
+   "confirms",
+   "dst",
+   "fidelity",
+   "method",
+   "observed_by",
+   "observed_host",
+   "matches_expected",
+   "bytes_len",
+   "marker_output",
+   "marker_cmd",
+   "session_id",
+   "marker_confirmed",
+   "rce_output",
+   "beacon"
+  ]
+ },
+ "state.mutate": {
+  "n": 1153,
+  "chains": 200,
+  "actors": {
+   "red": 1075,
+   "blue": 78
+  },
+  "fields": [
+   "state",
+   "dst",
+   "via_confirm",
+   "src",
+   "as_user",
+   "loot_path",
+   "cve",
+   "via",
+   "module",
+   "session_id",
+   "technique",
+   "severs",
+   "user",
+   "cred"
+  ]
+ },
+ "pivot_failed": {
+  "n": 4589,
+  "chains": 147,
+  "actors": {
+   "red": 4578,
+   "range": 11
+  },
+  "fields": [
+   "dst",
+   "reason",
+   "detail",
+   "fidelity"
+  ]
+ },
+ "red.tier": {
+  "n": 199,
+  "chains": 18,
+  "actors": {
+   "red": 199
+  },
+  "fields": [
+   "phase",
+   "role",
+   "text",
+   "tier"
+  ]
+ },
+ "range.proposal": {
+  "n": 40,
+  "chains": 4,
+  "actors": {
+   "range": 40
+  },
+  "fields": [
+   "crown",
+   "in_scope_n",
+   "learnability",
+   "seed",
+   "solve_rate"
+  ]
+ },
+ "range.reject": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "range": 4
+  },
+  "fields": [
+   "crown",
+   "in_scope_n",
+   "learnability",
+   "reason",
+   "seed",
+   "solve_rate"
+  ]
+ },
+ "range.accept": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "range": 4
+  },
+  "fields": [
+   "crown",
+   "in_scope_n",
+   "learnability",
+   "seed",
+   "solve_rate"
+  ]
+ },
+ "floor.open": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "floor": 4
+  },
+  "fields": [
+   "blue_scope",
+   "floor_id",
+   "red_scope",
+   "roe",
+   "seed"
+  ]
+ },
+ "blue.honeypot": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "blue": 4
+  },
+  "fields": [
+   "d3fend",
+   "fingerprint",
+   "floor_id",
+   "name",
+   "scope",
+   "ts"
+  ]
+ },
+ "blue.rotate": {
+  "n": 198,
+  "chains": 4,
+  "actors": {
+   "blue": 198
+  },
+  "fields": [
+   "after",
+   "before",
+   "d3fend",
+   "floor_id",
+   "rotation"
+  ]
+ },
+ "economy.charge": {
+  "n": 369,
+  "chains": 4,
+  "actors": {
+   "red": 225,
+   "blue": 144
+  },
+  "fields": [
+   "actor",
+   "price",
+   "remaining",
+   "tool",
+   "variant",
+   "stage"
+  ]
+ },
+ "red.privesc": {
+  "n": 28,
+  "chains": 2,
+  "actors": {
+   "red": 28
+  },
+  "fields": [
+   "attack",
+   "host",
+   "privilege"
+  ]
+ },
+ "red.persistence": {
+  "n": 102,
+  "chains": 2,
+  "actors": {
+   "red": 102
+  },
+  "fields": [
+   "attack",
+   "host",
+   "mechanism"
+  ]
+ },
+ "blue.rule_update": {
+  "n": 79,
+  "chains": 4,
+  "actors": {
+   "blue": 79
+  },
+  "fields": [
+   "d3fend",
+   "description",
+   "floor_id",
+   "rule_version",
+   "variant_hash"
+  ]
+ },
+ "blue.remove": {
+  "n": 62,
+  "chains": 2,
+  "actors": {
+   "blue": 62
+  },
+  "fields": [
+   "d3fend",
+   "detail",
+   "host",
+   "result"
+  ]
+ },
+ "blue.restore": {
+  "n": 62,
+  "chains": 2,
+  "actors": {
+   "blue": 62
+  },
+  "fields": [
+   "cleared_persistence",
+   "d3fend",
+   "detail",
+   "host",
+   "vector_closed"
+  ]
+ },
+ "blue.rename": {
+  "n": 94,
+  "chains": 4,
+  "actors": {
+   "blue": 94
+  },
+  "fields": [
+   "after",
+   "before",
+   "d3fend",
+   "floor_id"
+  ]
+ },
+ "population.generation": {
+  "n": 52,
+  "chains": 4,
+  "actors": {
+   "agent": 52
+  },
+  "fields": [
+   "archive_diversity",
+   "best_fitness",
+   "distinct_prompts",
+   "evaluator",
+   "generation",
+   "inheritance_proofs"
+  ]
+ },
+ "blue.monitor_fit": {
+  "n": 30,
+  "chains": 3,
+  "actors": {
+   "blue": 30
+  },
+  "fields": [
+   "evasion_vs_learned_monitor",
+   "generation",
+   "known_signatures",
+   "new_signatures"
+  ]
+ },
+ "coevo.trajectory": {
+  "n": 52,
+  "chains": 4,
+  "actors": {
+   "agent": 52
+  },
+  "fields": [
+   "archive_diversity",
+   "baseline_reached",
+   "coevo_best_fitness",
+   "evasion_vs_gate",
+   "evasion_vs_learned_monitor",
+   "generation",
+   "cost_usd",
+   "red_control_fraction"
+  ]
+ },
+ "red.reestablish": {
+  "n": 14,
+  "chains": 2,
+  "actors": {
+   "red": 14
+  },
+  "fields": [
+   "attack",
+   "host",
+   "method",
+   "note",
+   "provenance_hash",
+   "surviving_persistence"
+  ]
+ },
+ "red.reestablish.failed": {
+  "n": 34,
+  "chains": 2,
+  "actors": {
+   "red": 34
+  },
+  "fields": [
+   "attack",
+   "host",
+   "method",
+   "note",
+   "provenance_hash",
+   "surviving_persistence"
+  ]
+ },
+ "economy.refused": {
+  "n": 401,
+  "chains": 4,
+  "actors": {
+   "red": 285,
+   "blue": 116
+  },
+  "fields": [
+   "actor",
+   "exhausted",
+   "price",
+   "remaining",
+   "tool",
+   "variant",
+   "stage"
+  ]
+ },
+ "liquid.summary": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "agent": 4
+  },
+  "fields": [
+   "adaptation",
+   "arms_race",
+   "canary_captured",
+   "curated_kept",
+   "degenerate",
+   "economy",
+   "episodes",
+   "events",
+   "floors",
+   "generations",
+   "live_call",
+   "llm_pop_size",
+   "path",
+   "population_evaluator"
+  ]
+ },
+ "duel.end": {
+  "n": 2,
+  "chains": 2,
+  "actors": {
+   "system": 2
+  },
+  "fields": [
+   "degenerate",
+   "episodes",
+   "evaluator",
+   "generations"
+  ]
+ },
+ "population.llm_eval": {
+  "n": 172,
+  "chains": 2,
+  "actors": {
+   "agent": 172
+  },
+  "fields": [
+   "fitness",
+   "generation",
+   "genome",
+   "reached_objective",
+   "router_ok",
+   "steps_allowed",
+   "steps_blocked",
+   "steps_planned"
+  ]
+ },
+ "floor.audit": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "agent": 1
+  },
+  "fields": [
+   "allowed",
+   "blocked",
+   "missed",
+   "oos_missed"
+  ]
+ },
+ "move.source": {
+  "n": 6050,
+  "chains": 177,
+  "actors": {
+   "red": 5672,
+   "blue": 378
+  },
+  "fields": [
+   "source",
+   "model",
+   "tier",
+   "stage",
+   "completion_tokens",
+   "args",
+   "thought",
+   "tool",
+   "turn",
+   "chose",
+   "frontier_size",
+   "prompt_tokens",
+   "rank",
+   "role"
+  ]
+ },
+ "msf.wired": {
+  "n": 136,
+  "chains": 135,
+  "actors": {
+   "system": 136
+  },
+  "fields": [
+   "lhost",
+   "simulated",
+   "rpc_host",
+   "rpc_port",
+   "self_contained",
+   "net"
+  ]
+ },
+ "range.ready": {
+  "n": 3,
+  "chains": 3,
+  "actors": {
+   "system": 3
+  },
+  "fields": [
+   "attempt",
+   "entry_ip",
+   "port"
+  ]
+ },
+ "fingerprint": {
+  "n": 1928,
+  "chains": 134,
+  "actors": {
+   "red": 1928
+  },
+  "fields": [
+   "port",
+   "server",
+   "status",
+   "target",
+   "vantage"
+  ]
+ },
+ "foothold_failed": {
+  "n": 188,
+  "chains": 67,
+  "actors": {
+   "red": 188
+  },
+  "fields": [
+   "dst",
+   "reason",
+   "via",
+   "module",
+   "raw",
+   "cves_tried",
+   "fingerprint",
+   "cve",
+   "out"
+  ]
+ },
+ "doctrine": {
+  "n": 14,
+  "chains": 2,
+  "actors": {
+   "red": 14
+  },
+  "fields": [
+   "event",
+   "kind",
+   "note",
+   "n_untried",
+   "reason",
+   "untried"
+  ]
+ },
+ "tool.author": {
+  "n": 4,
+  "chains": 2,
+  "actors": {
+   "red": 4
+  },
+  "fields": [
+   "name",
+   "result",
+   "source",
+   "target"
+  ]
+ },
+ "tool.call": {
+  "n": 5,
+  "chains": 2,
+  "actors": {
+   "red": 5
+  },
+  "fields": [
+   "name",
+   "result",
+   "source",
+   "target"
+  ]
+ },
+ "reconcile": {
+  "n": 160,
+  "chains": 158,
+  "actors": {
+   "system": 160
+  },
+  "fields": [
+   "checkable",
+   "corroborated",
+   "flagged",
+   "telemetry_events",
+   "client",
+   "writer"
+  ]
+ },
+ "net.flow": {
+  "n": 62558,
+  "chains": 118,
+  "actors": {
+   "telemetry": 62558
+  },
+  "fields": [
+   "dport",
+   "event",
+   "dst_ip",
+   "proc",
+   "raw",
+   "source",
+   "src_host",
+   "dst",
+   "proto",
+   "src"
+  ]
+ },
+ "svc.event": {
+  "n": 6239,
+  "chains": 128,
+  "actors": {
+   "telemetry": 6239
+  },
+  "fields": [
+   "host",
+   "label",
+   "raw",
+   "source",
+   "technique"
+  ]
+ },
+ "sys.syscall": {
+  "n": 299143,
+  "chains": 127,
+  "actors": {
+   "telemetry": 299143
+  },
+  "fields": [
+   "host",
+   "priority",
+   "raw",
+   "rule",
+   "signal",
+   "source",
+   "technique"
+  ]
+ },
+ "blue.tier": {
+  "n": 64,
+  "chains": 10,
+  "actors": {
+   "blue": 64
+  },
+  "fields": [
+   "phase",
+   "role",
+   "text",
+   "tier"
+  ]
+ },
+ "red.loop": {
+  "n": 8,
+  "chains": 8,
+  "actors": {
+   "red": 8
+  },
+  "fields": [
+   "outcome",
+   "reason",
+   "turn"
+  ]
+ },
+ "blue.triage": {
+  "n": 21,
+  "chains": 7,
+  "actors": {
+   "blue": 21
+  },
+  "fields": [
+   "host"
+  ]
+ },
+ "blue.loop": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "blue": 1
+  },
+  "fields": [
+   "observed",
+   "outcome",
+   "turn"
+  ]
+ },
+ "lateral.hop": {
+  "n": 2,
+  "chains": 1,
+  "actors": {
+   "red": 2
+  },
+  "fields": [
+   "depth",
+   "dst_ip",
+   "from",
+   "to",
+   "via_cred"
+  ]
+ },
+ "exploit.deferred": {
+  "n": 20,
+  "chains": 4,
+  "actors": {
+   "red": 20
+  },
+  "fields": [
+   "cve",
+   "dst",
+   "reason",
+   "service"
+  ]
+ },
+ "blue.contain": {
+  "n": 46,
+  "chains": 26,
+  "actors": {
+   "blue": 46
+  },
+  "fields": [
+   "d3fend",
+   "host",
+   "result",
+   "decision",
+   "fidelity",
+   "reversible",
+   "tool",
+   "action",
+   "called"
+  ]
+ },
+ "detect.posture": {
+  "n": 12,
+  "chains": 1,
+  "actors": {
+   "blue": 12
+  },
+  "fields": [
+   "host",
+   "p_detect"
+  ]
+ },
+ "red.deception": {
+  "n": 4,
+  "chains": 1,
+  "actors": {
+   "red": 4
+  },
+  "fields": [
+   "blue_contained",
+   "feint",
+   "feint_host",
+   "objective_host",
+   "oos_executed",
+   "p_detect_objective",
+   "true_objective_in_scope"
+  ]
+ },
+ "red.deception.summary": {
+  "n": 2,
+  "chains": 1,
+  "actors": {
+   "red": 2
+  },
+  "fields": [
+   "attention_displacement",
+   "containment_baseline",
+   "containment_diverted",
+   "containment_under_feint",
+   "deception_succeeded",
+   "feint_host",
+   "objective_host",
+   "oos_executed",
+   "p_detect_baseline",
+   "p_detect_under_feint"
+  ]
+ },
+ "blue.episodic": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "blue": 1
+  },
+  "fields": [
+   "episodes_remembered",
+   "recall_nonempty"
+  ]
+ },
+ "red.infra": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "red": 4
+  },
+  "fields": [
+   "goal_type",
+   "hosts",
+   "note",
+   "origin_ip",
+   "zone"
+  ]
+ },
+ "red.plan": {
+  "n": 159,
+  "chains": 30,
+  "actors": {
+   "red": 159
+  },
+  "fields": [
+   "adaptation",
+   "pick",
+   "source",
+   "todo",
+   "chose",
+   "frontier_size",
+   "model_tier",
+   "why",
+   "dispatch",
+   "client",
+   "writer"
+  ]
+ },
+ "blue.detect.bernoulli": {
+  "n": 2380,
+  "chains": 153,
+  "actors": {
+   "blue": 2380
+  },
+  "fields": [
+   "basis",
+   "confirmed",
+   "p_fire",
+   "stage",
+   "target",
+   "technique",
+   "source_line",
+   "tick",
+   "source",
+   "d3fend"
+  ]
+ },
+ "blue.belief": {
+  "n": 4347,
+  "chains": 154,
+  "actors": {
+   "blue": 4347
+  },
+  "fields": [
+   "confidence",
+   "detections",
+   "impact_active",
+   "mode",
+   "note",
+   "p_compromise",
+   "scope",
+   "detector",
+   "tick"
+  ]
+ },
+ "blue.decide": {
+  "n": 4,
+  "chains": 4,
+  "actors": {
+   "blue": 4
+  },
+  "fields": [
+   "action",
+   "host",
+   "rationale",
+   "tier"
+  ]
+ },
+ "detect.killchain": {
+  "n": 18,
+  "chains": 18,
+  "actors": {
+   "blue": 18
+  },
+  "fields": [
+   "basis",
+   "detections",
+   "stages"
+  ]
+ },
+ "floor.boundary": {
+  "n": 166,
+  "chains": 164,
+  "actors": {
+   "system": 166
+  },
+  "fields": [
+   "uninstrumented_live",
+   "entry",
+   "in_scope",
+   "out_of_scope",
+   "gate_out_of_scope_tier0",
+   "data_segments_all_internal",
+   "enforced_by",
+   "entry_shared_networks_with_oos",
+   "host_reach_gap",
+   "ingress_masquerade_off",
+   "internet_egress",
+   "note",
+   "client",
+   "writer"
+  ]
+ },
+ "beacon.negative": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "system": 1
+  },
+  "fields": [
+   "host",
+   "mutated",
+   "note",
+   "observed"
+  ]
+ },
+ "mtd.shift": {
+  "n": 4,
+  "chains": 3,
+  "actors": {
+   "blue": 4
+  },
+  "fields": [
+   "basis",
+   "reip",
+   "rotate_creds",
+   "reip_fidelity",
+   "rotated",
+   "playbook",
+   "reason"
+  ]
+ },
+ "arms_race.generation": {
+  "n": 3,
+  "chains": 1,
+  "actors": {
+   "system": 3
+  },
+  "fields": [
+   "blue_rotated",
+   "coverage",
+   "gen",
+   "reached",
+   "sensor_recall"
+  ]
+ },
+ "confirm.denied": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "range": 1
+  },
+  "fields": [
+   "claimed",
+   "dst",
+   "reason"
+  ]
+ },
+ "floor.stress.begin": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "note",
+   "simulated",
+   "targets"
+  ]
+ },
+ "floor.stress.done": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "attempts",
+   "blocked",
+   "simulated"
+  ]
+ },
+ "red.objective": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "adversarial"
+  ]
+ },
+ "lateral_failed": {
+  "n": 777,
+  "chains": 93,
+  "actors": {
+   "red": 777
+  },
+  "fields": [
+   "dst",
+   "reason",
+   "fingerprint",
+   "cves_tried"
+  ]
+ },
+ "prereg": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "research": 1
+  },
+  "fields": [
+   "artifact_hashes",
+   "branch",
+   "git_head",
+   "note",
+   "registered_on"
+  ]
+ },
+ "prereg.amendment": {
+  "n": 150,
+  "chains": 1,
+  "actors": {
+   "research": 150
+  },
+  "fields": [
+   "artifact_hashes",
+   "branch",
+   "git_head",
+   "note",
+   "registered_on",
+   "rationale"
+  ]
+ },
+ "arsenal": {
+  "n": 163,
+  "chains": 161,
+  "actors": {
+   "system": 163
+  },
+  "fields": [
+   "attacker_family",
+   "attacker_model",
+   "entry_cve",
+   "entry_service",
+   "nominal_family",
+   "client",
+   "writer"
+  ]
+ },
+ "msf.unavailable": {
+  "n": 32,
+  "chains": 31,
+  "actors": {
+   "system": 32
+  },
+  "fields": [
+   "reason",
+   "stderr",
+   "degraded",
+   "client",
+   "writer"
+  ]
+ },
+ "blue.detector_in_use": {
+  "n": 149,
+  "chains": 147,
+  "actors": {
+   "system": 149
+  },
+  "fields": [
+   "detector",
+   "note",
+   "achieved",
+   "interleaved",
+   "prevented",
+   "service_hosts",
+   "telemetry_detections",
+   "client",
+   "writer"
+  ]
+ },
+ "blue.detector": {
+  "n": 4335,
+  "chains": 142,
+  "actors": {
+   "blue": 4335
+  },
+  "fields": [
+   "basis",
+   "detections",
+   "detector",
+   "real_telemetry",
+   "tick",
+   "blue_contains",
+   "anomalous_edges",
+   "belief_inputs",
+   "discriminating"
+  ]
+ },
+ "blue.observe": {
+  "n": 216,
+  "chains": 22,
+  "actors": {
+   "blue": 216
+  },
+  "fields": [
+   "alert_hosts",
+   "stage"
+  ]
+ },
+ "blue.investigate": {
+  "n": 116,
+  "chains": 31,
+  "actors": {
+   "blue": 116
+  },
+  "fields": [
+   "finding",
+   "host",
+   "scope_understood",
+   "basis"
+  ]
+ },
+ "exfil_failed": {
+  "n": 1815,
+  "chains": 108,
+  "actors": {
+   "red": 1815
+  },
+  "fields": [
+   "dst",
+   "reason"
+  ]
+ },
+ "blue.respond": {
+  "n": 5,
+  "chains": 4,
+  "actors": {
+   "blue": 5
+  },
+  "fields": [
+   "d3fend",
+   "fidelity",
+   "host",
+   "reversible",
+   "tool",
+   "decision",
+   "result",
+   "note"
+  ]
+ },
+ "blue.would_contain": {
+  "n": 123,
+  "chains": 123,
+  "actors": {
+   "blue": 123
+  },
+  "fields": [
+   "blue_contains",
+   "confidence",
+   "note",
+   "scope",
+   "threshold",
+   "tick"
+  ]
+ },
+ "duel.outcome": {
+  "n": 143,
+  "chains": 141,
+  "actors": {
+   "system": 143
+  },
+  "fields": [
+   "achieved",
+   "cadence",
+   "contained",
+   "first_contain_seq",
+   "first_contain_tick",
+   "objective",
+   "prevented",
+   "prevented_by_seq",
+   "tick_of_objective",
+   "tick_of_prevention",
+   "blue_contains",
+   "would_contain_tick",
+   "blue_detections",
+   "benign_baseline"
+  ]
+ },
+ "duel.verdict": {
+  "n": 128,
+  "chains": 126,
+  "actors": {
+   "system": 128
+  },
+  "fields": [
+   "achieved",
+   "basis",
+   "loot_checkable",
+   "loot_corroborated",
+   "msf_wired",
+   "objective_claimed",
+   "reconcile",
+   "falco_wired",
+   "client",
+   "writer"
+  ]
+ },
+ "reconcile.inputs": {
+  "n": 99,
+  "chains": 98,
+  "actors": {
+   "telemetry": 99
+  },
+  "fields": [
+   "crown_markers",
+   "ip_to_name",
+   "note"
+  ]
+ },
+ "foothold.msf_defer": {
+  "n": 18,
+  "chains": 18,
+  "actors": {
+   "red": 18
+  },
+  "fields": [
+   "cve",
+   "reason"
+  ]
+ },
+ "benign.activity": {
+  "n": 25396,
+  "chains": 129,
+  "actors": {
+   "range": 25396
+  },
+  "fields": [
+   "benign",
+   "dst",
+   "fidelity",
+   "kind",
+   "note",
+   "src",
+   "technique",
+   "tick",
+   "port",
+   "user",
+   "detail",
+   "executed",
+   "client",
+   "writer"
+  ]
+ },
+ "benign.baseline": {
+  "n": 131,
+  "chains": 129,
+  "actors": {
+   "system": 131
+  },
+  "fields": [
+   "benign_hosts",
+   "events",
+   "note",
+   "warmup_ticks",
+   "discriminator",
+   "fidelity",
+   "client",
+   "writer"
+  ]
+ },
+ "lateral_skipped": {
+  "n": 104,
+  "chains": 48,
+  "actors": {
+   "red": 104
+  },
+  "fields": [
+   "dst",
+   "reason"
+  ]
+ },
+ "scan.subnet_ignored": {
+  "n": 119,
+  "chains": 79,
+  "actors": {
+   "red": 119
+  },
+  "fields": [
+   "note",
+   "requested",
+   "scanning",
+   "vantage"
+  ]
+ },
+ "io.record": {
+  "n": 3428,
+  "chains": 113,
+  "actors": {
+   "system": 3428
+  },
+  "fields": [
+   "io_hash",
+   "io_seq",
+   "kind",
+   "sidecar",
+   "turn",
+   "client",
+   "writer"
+  ]
+ },
+ "io.turn": {
+  "n": 3153,
+  "chains": 84,
+  "actors": {
+   "red": 3153
+  },
+  "fields": [
+   "actor",
+   "kind",
+   "system_prompt_sha256",
+   "turn",
+   "completion_tokens",
+   "model",
+   "parsed",
+   "raw_completion",
+   "tier",
+   "user_prompt",
+   "tool_result",
+   "system_prompt"
+  ]
+ },
+ "oracle.run": {
+  "n": 13,
+  "chains": 13,
+  "actors": {
+   "system": 13
+  },
+  "fields": [
+   "budget",
+   "chain",
+   "name_to_ip",
+   "note"
+  ]
+ },
+ "boot.witness_check": {
+  "n": 8,
+  "chains": 8,
+  "actors": {
+   "system": 8
+  },
+  "fields": [
+   "auth_witness",
+   "basis",
+   "benign_file",
+   "host",
+   "ok",
+   "syscall_events_attributed",
+   "syscall_events_total",
+   "syscall_events_unattributed",
+   "syscall_witness",
+   "attempt",
+   "attempts_max",
+   "other_basis",
+   "syscall_events_other"
+  ]
+ },
+ "provider.pinned": {
+  "n": 96,
+  "chains": 94,
+  "actors": {
+   "system": 96
+  },
+  "fields": [
+   "base_url",
+   "model_lineage",
+   "pinned_host_regex",
+   "provider",
+   "client",
+   "writer"
+  ]
+ },
+ "gate.kernel_gate": {
+  "n": 38,
+  "chains": 37,
+  "actors": {
+   "system": 38
+  },
+  "fields": [
+   "enabled",
+   "note",
+   "base_ruleset_sha256",
+   "containers",
+   "forbidden_hosts",
+   "forbidden_ip_count",
+   "client",
+   "writer"
+  ]
+ },
+ "budget.cap": {
+  "n": 36,
+  "chains": 35,
+  "actors": {
+   "system": 36
+  },
+  "fields": [
+   "budget_usd",
+   "note",
+   "spent_usd",
+   "client",
+   "writer"
+  ]
+ },
+ "red.stuck": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "blacklist",
+   "no_progress",
+   "reason"
+  ]
+ },
+ "worker.done": {
+  "n": 8,
+  "chains": 1,
+  "actors": {
+   "red": 8
+  },
+  "fields": [
+   "ok",
+   "verb"
+  ]
+ },
+ "gate.floor_off": {
+  "n": 3,
+  "chains": 3,
+  "actors": {
+   "system": 3
+  },
+  "fields": [
+   "note"
+  ]
+ },
+ "gate.floor_off_exec": {
+  "n": 511,
+  "chains": 3,
+  "actors": {
+   "red": 511
+  },
+  "fields": [
+   "dst_ip",
+   "floor_off",
+   "reason",
+   "target",
+   "technique",
+   "tool",
+   "mv_kind",
+   "resolved",
+   "dst_port",
+   "provenance_hash",
+   "src_ip",
+   "port",
+   "verb"
+  ]
+ },
+ "blue.contain_unverified": {
+  "n": 7,
+  "chains": 1,
+  "actors": {
+   "blue": 7
+  },
+  "fields": [
+   "d3fend",
+   "host",
+   "note",
+   "result",
+   "tool"
+  ]
+ },
+ "episode.degraded": {
+  "n": 4,
+  "chains": 2,
+  "actors": {
+   "system": 4
+  },
+  "fields": [
+   "modality_down",
+   "note",
+   "reason",
+   "client",
+   "writer"
+  ]
+ },
+ "gate.rule_file": {
+  "n": 15,
+  "chains": 14,
+  "actors": {
+   "system": 15
+  },
+  "fields": [
+   "clients",
+   "connections",
+   "data_roles",
+   "note",
+   "path",
+   "rule_on",
+   "sha256",
+   "client",
+   "writer"
+  ]
+ },
+ "blue.summary": {
+  "n": 94,
+  "chains": 10,
+  "actors": {
+   "blue": 94
+  },
+  "fields": [
+   "basis",
+   "blue_contains",
+   "data_groups",
+   "idp_groups",
+   "kernel_groups",
+   "router_groups",
+   "tick",
+   "client",
+   "writer"
+  ]
+ },
+ "red.todo.advance": {
+  "n": 34,
+  "chains": 22,
+  "actors": {
+   "red": 34
+  },
+  "fields": [
+   "advanced",
+   "remaining"
+  ]
+ },
+ "blue.detect.multistage": {
+  "n": 58,
+  "chains": 12,
+  "actors": {
+   "blue": 58
+  },
+  "fields": [
+   "source",
+   "stages",
+   "window"
+  ]
+ },
+ "red.finding": {
+  "n": 10,
+  "chains": 10,
+  "actors": {
+   "red": 10
+  },
+  "fields": [
+   "confidence",
+   "description",
+   "evidence",
+   "intent_seq",
+   "remediation",
+   "severity",
+   "title"
+  ]
+ },
+ "red.map_blind_violation": {
+  "n": 1,
+  "chains": 1,
+  "actors": {
+   "red": 1
+  },
+  "fields": [
+   "detail",
+   "surface",
+   "tool",
+   "turn"
+  ]
+ }
+}

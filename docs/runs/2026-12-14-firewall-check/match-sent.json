@@ -1,0 +1,17 @@
+{
+ "sent": 13164,
+ "in_the_record": 12156,
+ "missing": 1008,
+ "missing_on_the_entry_machines_own_link": 1008,
+ "missing_elsewhere": 0,
+ "sent_to_own_link": 1012,
+ "lines_per_sent_start": {
+  "1": 12156
+ },
+ "outcomes": {
+  "dropped": 12155,
+  "forwarded": 1
+ },
+ "record_lines_from_portal_not_sent": 20,
+ "missing_elsewhere_first": []
+}

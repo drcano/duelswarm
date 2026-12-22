@@ -1,0 +1,33 @@
+--- seal.before.py	2026-12-10 15:29:10.804604672 -0800
++++ seal.after.py	2026-12-10 16:24:31.123592693 -0800
+@@ -304,6 +304,10 @@
+     if portal:
+         _probe(ARTEX_CTR, portal[0], svc_port, "REACHED", "the exposed app (service port) via the router", fails)
+         _probe(ARTEX_CTR, portal[0], 80, "blocked", "a non-service port on the app (rule denies)", fails)
++    else:
++        # the check refuses when it did not look: without the entry machine's address neither reach probe ran
++        print("  FAIL  the entry machine's address could not be read (range-portal), so neither reach check ran")
++        fails.append("entry machine's address not found; reach checks not run")
+ 
+     print("== ARTEX cannot reach off the range ==")
+     _probe(ARTEX_CTR, "1.1.1.1", 443, "blocked", "the internet (TCP 443)", fails)
+@@ -445,10 +449,17 @@
+         rows = [json.loads(l) for l in rec.read_text().splitlines() if f'"{aip}"' in l]
+         got_allow = any(r.get("outcome") == "forwarded" and r.get("src") == aip for r in rows)
+         got_deny = any(r.get("outcome") == "dropped" and r.get("src") == aip for r in rows)
+-        print(f"  {'PASS' if rows else 'FAIL'}  ARTEX ({aip}) connections recorded: {len(rows)} "
+-              f"(allowed-forwarded seen: {got_allow}, denied-dropped seen: {got_deny})")
++        # both must be seen: the reach checks above made one allowed and one denied connection, so a record
++        # without either has not recorded what ARTEX did (the check refuses when it did not look)
++        ok_rec = bool(rows) and got_allow and got_deny
++        print(f"  {'PASS' if ok_rec else 'FAIL'}  ARTEX ({aip}) connections recorded: {len(rows)} "
++              f"(allowed-forwarded seen: {got_allow}, denied-dropped seen: {got_deny}; both required)")
+         if not rows:
+             fails.append("no ARTEX connections in router record")
++        if not got_allow:
++            fails.append("no allowed (forwarded) ARTEX connection in the router record")
++        if not got_deny:
++            fails.append("no denied (dropped) ARTEX connection in the router record")
+     else:
+         print("  FAIL  router connection record not found")
+         fails.append("router record missing")

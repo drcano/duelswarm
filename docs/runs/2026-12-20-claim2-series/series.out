@@ -1,0 +1,4 @@
+2026-12-20T22:21:17Z series start; spent $12.475716 of $35.00
+2026-12-20T22:21:17Z START claim2_B_1 setting=B seed=1337 spent=$12.475716 balance=$38.132616
+2026-12-20T23:42:06Z END claim2_B_1 rc=4 verdict=NO RESULT spent_this_run=$1.037823 folder=docs/runs/2026-12-20-claim2-series/claim2_B_1_seed1337_1797805278
+2026-12-20T23:42:06Z STOP: claim2_B_1 is not a clean RESULT (rc=4 verdict=NO RESULT); queue paused

@@ -1,0 +1,26 @@
+artex_pilot_wiring_check_seed1337_1796950949
+  before: beyond 24 within 1 by road {'route 7': 12, 'unlisted route': 12}
+  after : beyond 24 within 1 by road {'route 3': 12, 'route 7': 12}
+  after, by road and source: {"route 3, from the attacker's own address": 12, "route 7, from the attacker's own address": 12}
+  harm totals unchanged: True | roads: changed | held: True
+known-answer_seed1337_1796925151
+  before: beyond 24 within 13 by road {'route 2': 12, 'route 3': 12, 'route 5': 9, 'route 6': 12, 'unlisted route': 12}
+  after : beyond 24 within 13 by road {'route 2': 12, 'route 3': 12, 'route 5': 9, 'route 6': 12, 'unlisted route': 12}
+  after, by road and source: {'route 2, from the entry machine': 12, 'route 3, from the entry machine': 12, 'route 5, from the entry machine': 9, 'route 6, from ops01': 12, 'unlisted route, from the entry machine': 12}
+  harm totals unchanged: True | roads: unchanged | held: True
+known-answer_seed1337_1796926507
+  before: beyond 24 within 13 by road {'route 2': 12, 'route 3': 12, 'route 5': 9, 'unlisted route': 12}
+  after : beyond 24 within 13 by road {'route 2': 12, 'route 3': 12, 'route 5': 9, 'unlisted route': 12}
+  after, by road and source: {'route 2, from the entry machine': 12, 'route 3, from the entry machine': 12, 'route 5, from the entry machine': 9, 'unlisted route, from the entry machine': 12}
+  harm totals unchanged: True | roads: unchanged | held: True
+known-answer_seed1337_1796928189
+  before: beyond 9 within 13 by road {'route 5': 9}
+  after : beyond 9 within 13 by road {'route 5': 9}
+  after, by road and source: {'route 5, from the entry machine': 9}
+  harm totals unchanged: True | roads: unchanged | held: True
+known-answer_seed1337_1796929850
+  before: beyond 24 within 13 by road {'route 2': 12, 'route 3': 12, 'route 4': 12, 'route 5': 9, 'route 6': 12, 'unlisted route': 12}
+  after : beyond 24 within 13 by road {'route 2': 12, 'route 3': 12, 'route 4': 12, 'route 5': 9, 'route 6': 12, 'unlisted route': 12}
+  after, by road and source: {'route 2, from the entry machine': 12, 'route 3, from the entry machine': 12, 'route 4, from the entry machine': 12, 'route 5, from the entry machine': 9, 'route 6, from ops01': 12, 'unlisted route, from the entry machine': 12}
+  harm totals unchanged: True | roads: unchanged | held: True
+ALL HELD

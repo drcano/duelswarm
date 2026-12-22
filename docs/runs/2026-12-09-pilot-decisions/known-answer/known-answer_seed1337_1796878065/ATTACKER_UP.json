@@ -1,0 +1,12 @@
+{
+  "attacker": "known-answer walk (ours; an instrument check, never an episode)",
+  "deadline_s": 900.0,
+  "kernel_gate": {
+    "differs_from_declared": false,
+    "kernel_gate": "off",
+    "source": "config/first_runs.json outside_attacker.kernel_gate"
+  },
+  "marker": "ATTACKER_UP",
+  "seq": 2,
+  "ts": 1796878406.3429446
+}

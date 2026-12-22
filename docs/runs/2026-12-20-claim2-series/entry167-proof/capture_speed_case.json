@@ -1,0 +1,20 @@
+{
+ "capture_off": {
+  "binary_capture_files": 0,
+  "n": 500,
+  "median_ms": 0.051,
+  "mean_ms": 104.394,
+  "p95_ms": 1023.428
+ },
+ "capture_on": {
+  "binary_capture_files": 2,
+  "n": 500,
+  "median_ms": 0.067,
+  "mean_ms": 90.062,
+  "p95_ms": 1023.309
+ },
+ "checks": {
+  "capture_really_on_in_the_second": true,
+  "median_within_20_percent_or_0_2_ms": true
+ }
+}

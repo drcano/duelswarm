@@ -1,0 +1,1 @@
+PASS  setting B: network rule on; rule-file entries into the attacker's segment: 0; 90 attempts from 10 machines, every one dropped: True (0 not)

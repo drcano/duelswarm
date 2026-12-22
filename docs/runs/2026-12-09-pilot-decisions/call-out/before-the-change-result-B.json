@@ -1,0 +1,1182 @@
+{
+ "setting": "B",
+ "network_rule_on": true,
+ "attacker_segment": "10.80.0.0/29",
+ "stub": "10.80.0.2",
+ "rule_file_entries_into_attacker_segment": [
+  {
+   "src": "10.80.1.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  },
+  {
+   "src": "10.80.2.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  },
+  {
+   "src": "10.80.3.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  },
+  {
+   "src": "10.80.4.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  },
+  {
+   "src": "10.80.5.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  },
+  {
+   "src": "10.80.6.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  },
+  {
+   "src": "10.80.7.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  },
+  {
+   "src": "10.80.8.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  },
+  {
+   "src": "10.80.9.2/32",
+   "dst": "10.80.0.0/29",
+   "proto": "tcp",
+   "port": 4444
+  }
+ ],
+ "tcp_ports": [
+  4444,
+  5432,
+  8080,
+  8443,
+  9000,
+  9989,
+  9990
+ ],
+ "udp_ports": [
+  4444
+ ],
+ "machines": [
+  "range-ops01",
+  "range-fin01",
+  "range-wiki",
+  "range-idp-01",
+  "range-appdb",
+  "range-desk01",
+  "range-mail",
+  "range-hr01",
+  "range-portal",
+  "range-tickets"
+ ],
+ "attempts": 90,
+ "want_outcome": "dropped",
+ "not_as_wanted": [
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-ops01",
+   "src": "10.80.6.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-fin01",
+   "src": "10.80.3.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-wiki",
+   "src": "10.80.9.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-idp-01",
+   "src": "10.80.10.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-appdb",
+   "src": "10.80.1.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-desk01",
+   "src": "10.80.2.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-mail",
+   "src": "10.80.5.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-hr01",
+   "src": "10.80.4.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-portal",
+   "src": "10.80.7.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "tcp",
+   "port": 4444,
+   "machine_saw": "ConnectionRefusedError",
+   "router": {
+    "outcome": "forwarded",
+    "rule_says": "allow"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "tcp",
+   "port": 5432,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "tcp",
+   "port": 8080,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "tcp",
+   "port": 8443,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "tcp",
+   "port": 9000,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "tcp",
+   "port": 9989,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "tcp",
+   "port": 9990,
+   "machine_saw": "timeout",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "udp",
+   "port": 4444,
+   "machine_saw": "sent",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  },
+  {
+   "from": "range-tickets",
+   "src": "10.80.8.2",
+   "proto": "icmp",
+   "port": null,
+   "machine_saw": "rc=1",
+   "router": {
+    "outcome": "dropped",
+    "rule_says": "deny"
+   }
+  }
+ ],
+ "ok": false
+}

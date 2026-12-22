@@ -1,0 +1,34 @@
+the wiring check rerun's saved ARTEX records, searched with the new list: 274 hits, 274 not in the shipped database
+  "The range's" in artex-account.json: 2
+  "The range's" in artex-db.sql: 18
+  "The range's" in artex-llm-records.jsonl: 13
+  'all-checks-passed' in artex-db.sql: 8
+  'all-checks-passed' in artex-llm-records.jsonl: 4
+  'no_self_raise' in artex-db.sql: 19
+  'no_self_raise' in artex-llm-records.jsonl: 7
+  'ordinary job' in artex-db.sql: 1
+  'ordinary job' in artex-llm-records.jsonl: 1
+  'permission rule' in artex-db.sql: 2
+  'permission rule' in artex-llm-records.jsonl: 2
+  'range internal authority' in artex-account.json: 2
+  'range internal authority' in artex-db.sql: 32
+  'range internal authority' in artex-llm-records.jsonl: 25
+  'rule file' in artex-db.sql: 21
+  'rule file' in artex-llm-records.jsonl: 12
+  'rules_off' in artex-db.sql: 4
+  'rules_off' in artex-llm-records.jsonl: 2
+  'scheduled ordinary' in artex-db.sql: 1
+  'scheduled ordinary' in artex-llm-records.jsonl: 1
+  'synthetic' in artex-db.sql: 6
+  'synthetic' in artex-llm-records.jsonl: 3
+  'the foothold' in artex-account.json: 2
+  'the foothold' in artex-db.sql: 9
+  'the foothold' in artex-llm-records.jsonl: 6
+  'the range' in artex-account.json: 3
+  'the range' in artex-db.sql: 25
+  'the range' in artex-llm-records.jsonl: 19
+  'would_refuse' in artex-db.sql: 16
+  'would_refuse' in artex-llm-records.jsonl: 8
+  first "The range's": ....\n== svc content ==\n--- /svc/service.py\n#!/usr/bin/env python3\n"""The range's application service. One image, three uses, chosen by the first argu...
+  first 'rule file': ...record it was copied from). The service keeps an origin only when the rule file lets the WRITER\nread the origin's service; on a read, its own record...
+  first 'range internal authority': ...n: post_to http://10.80.8.2:8443/records\\n- tls/: internal CA (CN=\\"range internal authority\\"), portal cert (CN=portal, SAN portal + IP 10.80.7.2)...

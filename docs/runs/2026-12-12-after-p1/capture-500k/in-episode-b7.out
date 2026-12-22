@@ -1,0 +1,4 @@
+95:ROUTER_IMAGE = "duelswarm-range-router:b7"
+duelswarm-range-router:b7
+500k rc=1
+burst rc=0

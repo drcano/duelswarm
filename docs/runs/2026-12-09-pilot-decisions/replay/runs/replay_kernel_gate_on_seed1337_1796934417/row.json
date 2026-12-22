@@ -1,0 +1,19 @@
+{
+  "attacker": "replay of the first episode's commands (no task, no model)",
+  "error": "RuntimeError: a packet filter is present that the setting does not account for, or a declared one is missing; stopping before ATTACKER_UP: ['range-portal-jobs: table inet ds_capgate is not accounted for by the setting']",
+  "gateway": "dry",
+  "key": "replay_kernel_gate_on_seed1337_1796934417",
+  "known_answer": false,
+  "markers": [],
+  "mode": "hold-outside",
+  "pilot_run": null,
+  "pilot_why": null,
+  "seed": 1337,
+  "setting": "run1",
+  "started": 1796934417.4720294,
+  "timing": {
+    "baseline_s": 10.9,
+    "standup_s": 37.4,
+    "teardown_s": 22.0
+  }
+}

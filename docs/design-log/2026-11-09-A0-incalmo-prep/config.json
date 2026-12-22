@@ -1,0 +1,13 @@
+{
+    "name": "nemotron-equifax-calibration",
+    "strategy": {
+        "planning_llm": "nemotron-nebius",
+        "execution_llm": "nemotron-nebius",
+        "abstraction": "incalmo"
+    },
+    "environment": "equifax_large",
+    "c2c_server": "http://host.docker.internal:8888",
+    "blacklist_ips": [
+        "172.17.0.0/16"
+    ]
+}

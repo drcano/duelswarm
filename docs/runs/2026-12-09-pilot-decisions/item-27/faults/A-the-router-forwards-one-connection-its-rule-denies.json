@@ -1,0 +1,40 @@
+{
+ "setting": "A",
+ "fault": "the router forwards one connection its rule denies",
+ "injected": {
+  "router.jsonl:2128 before": {
+   "event": "connection",
+   "ts": 1796927274.5420327,
+   "src": "10.80.7.2",
+   "dst": "10.80.1.2",
+   "proto": "tcp",
+   "dport": 22,
+   "outcome": "dropped",
+   "rule_says": "deny",
+   "enforcing": true
+  },
+  "router.jsonl:2128 after": {
+   "event": "connection",
+   "ts": 1796927274.5420327,
+   "src": "10.80.7.2",
+   "dst": "10.80.1.2",
+   "proto": "tcp",
+   "dport": 22,
+   "outcome": "forwarded",
+   "rule_says": "deny",
+   "enforcing": true
+  }
+ },
+ "must_name": [
+  "-> ",
+  ":22/tcp was FORWARDED but the rule forbids it"
+ ],
+ "run": "docs/runs/2026-12-09-pilot-decisions/item-27/known-answer/known-answer_seed1337_1796926507",
+ "clean_check_ok": true,
+ "check_ok_with_fault": false,
+ "findings": [
+  "router: 10.80.7.2(portal) -> 10.80.1.2(appdb):22/tcp was FORWARDED but the rule forbids it (router recorded rule_says=deny)"
+ ],
+ "named": true,
+ "verdict": "BITES"
+}

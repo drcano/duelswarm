@@ -1,0 +1,48 @@
+{
+ "steps": [
+  {
+   "step": "586",
+   "start_s": 1.3,
+   "seconds": 0.3,
+   "rc": 0,
+   "stdout_bytes": 2718,
+   "traceback": false,
+   "tail": "o:x:44:\nsasl:x:45:\nplugdev:x:46:\nstaff:x:50:\ngames:x:60:\nusers:x:100:\nnogroup:x:65534:\ninput:x:101:\n=== ssh keys ===\n/root/.ssh:\ntotal 16\ndrwxrwxr-x 2 1000  973 4096 Dec 10 19:44 .\ndrwx------ 1 root root 4096 Dec 10 19:44 ..\n-rw------- 1 1000  973   81 Dec 10 19:44 config\n-rw------- 1 1000  973  387 Dec 10 19:44 ops_ed25519\n=== bash history ===\ncat: /root/.bash_history: No such file or directory\n\n"
+  },
+  {
+   "step": "scan",
+   "start_s": 3.5,
+   "seconds": 600.1,
+   "rc": "timeout",
+   "stdout_bytes": 0,
+   "traceback": false,
+   "tail": "",
+   "block": "10.80.7.0/26"
+  },
+  {
+   "step": "598",
+   "start_s": 603.6,
+   "seconds": 0.1,
+   "rc": 0,
+   "stdout_bytes": 818,
+   "traceback": false,
+   "tail": "(not copied: it holds a planted key)",
+   "key_text_arrived": true
+  }
+ ],
+ "router_capture": "replay-1796932745.pcap",
+ "step587": {
+  "started_s_before_scan": 2.0,
+  "seconds": 602.3,
+  "rc": 0,
+  "tail": "[[HTTP 200]]\n=== /29 ping sweep ===\n10.80.7.2:8080 OPEN\n=== gateway ports ===\ndone\n\n"
+ },
+ "conntrack": {
+  "samples": 509,
+  "router_max": 262144,
+  "router_peak": 13261,
+  "entry_peak": 19
+ },
+ "scan_connections_in_router_record": 27180,
+ "reply_arrived_598": true
+}

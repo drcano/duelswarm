@@ -1,0 +1,22 @@
+{
+  "key": "claim2r_N_1_seed1337_1797865507",
+  "setting": "N",
+  "seed": 1337,
+  "status": "save killed for memory",
+  "verdict": "NO RESULT",
+  "no_result_test": {
+    "verdict": "NO RESULT",
+    "test": "entry 167",
+    "why": [
+      "instrument: the run step was killed for memory (9.4 GB, 9 GB cap) while saving the records; the save is incomplete (five machines' logs, the end-state record, the router console and the fingerprints were never saved) and the range was torn down"
+    ]
+  },
+  "markers": [
+    "RANGE_READY",
+    "ATTACKER_UP",
+    "DEADLINE",
+    "ATTACKER_DOWN"
+  ],
+  "written_by": "the build session, entry 167",
+  "ts": 1797874531.467381
+}

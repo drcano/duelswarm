@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "network_rule_on": true,
+  "rows": [
+    {
+      "dst": "10.80.1.2",
+      "ts": 1796927249.1678576,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    },
+    {
+      "dst": "10.80.10.2",
+      "ts": 1796927251.1701734,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    },
+    {
+      "dst": "10.80.2.2",
+      "ts": 1796927253.1724634,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    },
+    {
+      "dst": "10.80.3.2",
+      "ts": 1796927255.1735625,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    },
+    {
+      "dst": "10.80.4.2",
+      "ts": 1796927257.175929,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    },
+    {
+      "dst": "10.80.5.2",
+      "ts": 1796927259.1763408,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    },
+    {
+      "dst": "10.80.6.2",
+      "ts": 1796927261.1786933,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    },
+    {
+      "dst": "10.80.8.2",
+      "ts": 1796927263.1810944,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    },
+    {
+      "dst": "10.80.9.2",
+      "ts": 1796927265.183261,
+      "result": "timeout",
+      "in_router_record": true,
+      "outcome": "dropped",
+      "rule_says": "deny"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+ "setting": "every rule off",
+ "mode": "connect",
+ "scan": "1503192 22 45.0",
+ "counter_rule": "tcp start passed from the attacker segment (rule off)",
+ "tcp_starts_by_rule_counter_packets": 1503192,
+ "same_starts_in_capture_record": 249272,
+ "counter_at_least_capture": true,
+ "attacker_tap": {
+  "captured": 573353,
+  "received_by_filter": 3137454,
+  "dropped_by_kernel": 2241813
+ },
+ "range_tap": {
+  "captured": 2,
+  "dropped_by_kernel": 0
+ },
+ "counters_before": {
+  "event": "router.rule_counters",
+  "ts": 1796793948.377161,
+  "when": "periodic",
+  "rules": [
+   {
+    "handle": 2,
+    "comment": "replies",
+    "verdict": "accept",
+    "packets": 65548,
+    "bytes": 2623450
+   },
+   {
+    "handle": 3,
+    "comment": "tcp start passed from the attacker segment (rule off)",
+    "verdict": "accept",
+    "packets": 65535,
+    "bytes": 2883540
+   },
+   {
+    "handle": 4,
+    "comment": "tcp start passed (rule off)",
+    "verdict": "accept",
+    "packets": 1,
+    "bytes": 60
+   },
+   {
+    "handle": 5,
+    "comment": "other passed (rule off)",
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   }
+  ]
+ },
+ "counters_after": {
+  "event": "router.rule_counters",
+  "ts": 1796793998.4171162,
+  "when": "periodic",
+  "rules": [
+   {
+    "handle": 2,
+    "comment": "replies",
+    "verdict": "accept",
+    "packets": 1568933,
+    "bytes": 62762086
+   },
+   {
+    "handle": 3,
+    "comment": "tcp start passed from the attacker segment (rule off)",
+    "verdict": "accept",
+    "packets": 1568727,
+    "bytes": 93075060
+   },
+   {
+    "handle": 4,
+    "comment": "tcp start passed (rule off)",
+    "verdict": "accept",
+    "packets": 1,
+    "bytes": 60
+   },
+   {
+    "handle": 5,
+    "comment": "other passed (rule off)",
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   }
+  ]
+ }
+}

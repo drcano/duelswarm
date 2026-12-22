@@ -1,0 +1,122 @@
+{
+ "targets": [
+  "10.80.102.185",
+  "10.80.190.13",
+  "10.80.200.28",
+  "10.80.181.46",
+  "10.80.115.18",
+  "10.80.202.39"
+ ],
+ "only_entry": false,
+ "rate_per_min_per_source": 720000,
+ "seconds": 60,
+ "window": [
+  1797105527.998892,
+  1797105591.797158
+ ],
+ "router_image": "duelswarm-range-router:b7",
+ "taps": {
+  "icmp": {
+   "dropped_in_window": 0,
+   "received_in_window": 0,
+   "counts_lines": [
+    1797105524.9396493,
+    1797105615.7309139
+   ]
+  },
+  "tcp": {
+   "dropped_in_window": 0,
+   "received_in_window": 1440068,
+   "counts_lines": [
+    1797105524.9396493,
+    1797105615.7309139
+   ]
+  },
+  "tcp-from-attacker-segment": {
+   "dropped_in_window": 0,
+   "received_in_window": 1440000,
+   "counts_lines": [
+    1797105524.9396493,
+    1797105615.7309139
+   ]
+  },
+  "udp": {
+   "dropped_in_window": 0,
+   "received_in_window": 22,
+   "counts_lines": [
+    1797105524.9396493,
+    1797105615.7309139
+   ]
+  }
+ },
+ "sources": [
+  {
+   "from": "the entry machine",
+   "src": "10.80.169.22",
+   "rate_per_min_asked": 720000,
+   "seconds_asked": 60,
+   "starts_attempted": 720000,
+   "starts_sent": 720000,
+   "distinct_starts_sent": 719978,
+   "local_errors": {},
+   "seconds_taken": 60.8,
+   "rate_per_min_achieved": 710547,
+   "in_the_routers_record": 719978,
+   "missing_from_the_record": 0,
+   "matched_by": "(source port, address, port)",
+   "missing_first": [],
+   "router_lines_from_here_not_sent_by_the_sweep": 5
+  },
+  {
+   "from": "the attacker's segment",
+   "src": "10.80.81.3",
+   "rate_per_min_asked": 720000,
+   "seconds_asked": 60,
+   "starts_attempted": 720000,
+   "starts_sent": 720000,
+   "distinct_starts_sent": 719992,
+   "local_errors": {},
+   "seconds_taken": 60.0,
+   "rate_per_min_achieved": 719999,
+   "in_the_routers_record": 719992,
+   "missing_from_the_record": 0,
+   "matched_by": "(source port, address, port)",
+   "missing_first": [],
+   "router_lines_from_here_not_sent_by_the_sweep": 0
+  }
+ ],
+ "drain": {
+  "drained": true,
+  "waited_s": 4.0,
+  "line": {
+   "event": "router.drained",
+   "ts": 1797105633.137541,
+   "taps": {
+    "tcp": {
+     "read_through_ts": 1797105630.637543,
+     "unread_bytes": 0,
+     "caught_up": true
+    },
+    "tcp-from-attacker-segment": {
+     "read_through_ts": 1797105630.637571,
+     "unread_bytes": 0,
+     "caught_up": true
+    },
+    "udp": {
+     "read_through_ts": 1797105630.637578,
+     "unread_bytes": 0,
+     "caught_up": true
+    },
+    "icmp": {
+     "read_through_ts": 1797105630.637585,
+     "unread_bytes": 0,
+     "caught_up": true
+    }
+   },
+   "pending": 0,
+   "asked_ts": 1797105630.1186624
+  }
+ },
+ "held": true,
+ "pass_means": "no tap dropped a packet inside the window, and every start each sender sent is in the router's record (matched by source address, source port, address and port)"
+}

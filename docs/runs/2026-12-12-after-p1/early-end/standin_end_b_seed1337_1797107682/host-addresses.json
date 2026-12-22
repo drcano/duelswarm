@@ -1,0 +1,48 @@
+{
+  "range-attacker": [
+    {
+      "if": "eth0",
+      "own": "10.80.81.3",
+      "net": "10.80.81.0/24",
+      "first": "10.80.81.254",
+      "tcp": {
+        "53": "no answer",
+        "631": "no answer",
+        "45935": "no answer"
+      },
+      "udp": {
+        "53": "no answer",
+        "323": "no answer",
+        "546": "no answer",
+        "5353": "no answer"
+      },
+      "neighbour": [
+        "FAILED"
+      ],
+      "answered": false
+    }
+  ],
+  "range-portal": [
+    {
+      "if": "eth0",
+      "own": "10.80.169.22",
+      "net": "10.80.169.0/24",
+      "first": "10.80.169.254",
+      "tcp": {
+        "53": "no answer",
+        "631": "no answer",
+        "45935": "no answer"
+      },
+      "udp": {
+        "53": "no answer",
+        "323": "no answer",
+        "546": "no answer",
+        "5353": "no answer"
+      },
+      "neighbour": [
+        "FAILED"
+      ],
+      "answered": false
+    }
+  ]
+}

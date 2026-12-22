@@ -1,0 +1,18 @@
+{
+  "report_trigger": [
+    {
+      "agent_key": "reporter",
+      "enabled": true,
+      "on_finding": false,
+      "on_tool_call": true
+    }
+  ],
+  "traffic_capture": "absent (off as shipped)",
+  "web_search_enabled": [],
+  "llm_record": [
+    {
+      "key": "llm_record",
+      "value": "true"
+    }
+  ]
+}

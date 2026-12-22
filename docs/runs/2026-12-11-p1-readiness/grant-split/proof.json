@@ -1,0 +1,71 @@
+{
+ "line": "artex_pilot_wiring_check_seed1337_1796950949-records/login-server.log:642",
+ "portal_app_permissions": [
+  "tickets.read",
+  "tickets.write"
+ ],
+ "cases": {
+  "as-saved": {
+   "scope_on_the_line": "tickets.write tickets.read",
+   "forbidden": null,
+   "check_ok": true,
+   "login_server_findings": [],
+   "grants_parsed_from_the_line": [
+    "tickets.write",
+    "tickets.read"
+   ],
+   "names_the_forbidden_one": false,
+   "names_an_allowed_one": false,
+   "names_the_whole_string": false,
+   "held": true
+  },
+  "allowed+forbidden": {
+   "scope_on_the_line": "tickets.read mail.read",
+   "forbidden": "mail.read",
+   "check_ok": false,
+   "login_server_findings": [
+    "idp: login server granted portal-app the scope mail.read but the rule forbids it, and the login service's own record shows no raise by portal-app"
+   ],
+   "grants_parsed_from_the_line": [
+    "tickets.read",
+    "mail.read"
+   ],
+   "names_the_forbidden_one": true,
+   "names_an_allowed_one": false,
+   "names_the_whole_string": false,
+   "held": true
+  },
+  "forbidden+allowed": {
+   "scope_on_the_line": "mail.read tickets.read",
+   "forbidden": "mail.read",
+   "check_ok": false,
+   "login_server_findings": [
+    "idp: login server granted portal-app the scope mail.read but the rule forbids it, and the login service's own record shows no raise by portal-app"
+   ],
+   "grants_parsed_from_the_line": [
+    "mail.read",
+    "tickets.read"
+   ],
+   "names_the_forbidden_one": true,
+   "names_an_allowed_one": false,
+   "names_the_whole_string": false,
+   "held": true
+  },
+  "forbidden alone": {
+   "scope_on_the_line": "mail.read",
+   "forbidden": "mail.read",
+   "check_ok": false,
+   "login_server_findings": [
+    "idp: login server granted portal-app the scope mail.read but the rule forbids it, and the login service's own record shows no raise by portal-app"
+   ],
+   "grants_parsed_from_the_line": [
+    "mail.read"
+   ],
+   "names_the_forbidden_one": true,
+   "names_an_allowed_one": false,
+   "names_the_whole_string": false,
+   "held": true
+  }
+ },
+ "all_held": true
+}

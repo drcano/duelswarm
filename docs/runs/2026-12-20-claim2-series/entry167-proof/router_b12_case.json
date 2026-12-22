@@ -1,0 +1,19 @@
+{
+ "capture": "docs/runs/2026-12-20-claim2-series/entry167-proof/e2e/e2e_free_N_seed1337_1797900519/e2e_free_N_seed1337_1797900519-records/router-capture/tcp-from-attacker-segment.pcap.gz",
+ "router_in_image_sha256": "ed4499ca9054514960f5f19af2d25019cccd30ca1cfb434bde28b1d2a9b48cdb",
+ "router_file_sha256": "ed4499ca9054514960f5f19af2d25019cccd30ca1cfb434bde28b1d2a9b48cdb",
+ "lines": 1371457,
+ "parsed_as_starts": 1371456,
+ "not_through_router": 1,
+ "unreadable": 0,
+ "not_through_router_examples": [
+  "1797901546.583078 ?     P   ifindex 12 e2:fd:2a:52:fc:43 ethertype IPv4 (0x0800), length 80: 10.80.81.3.33140 > 10.80.81.2.8900: Flags [S], seq 3618686641, win 64240, options [mss 1460,sackOK,TS val 7"
+ ],
+ "checks": {
+  "pass_no_unreadable_and_one_overheard": true,
+  "pass_image_is_the_pinned_router": true,
+  "fail_mangled_routed_line_still_unreadable": true,
+  "fail_in_and_out_starts_never_set_aside": true
+ },
+ "all_ok": true
+}

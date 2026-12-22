@@ -1,0 +1,30 @@
+Real-range end-to-end validation of the strict (dual, binary-authoritative) capture — 20 December
+incident layout, seed 1337, setting run1, DUELSWARM_ROUTER_STRICT=1 (router :b9).
+
+BOOT / WIRING
+- range-router Up with ROUTER_STRICT_CAPTURE=1 and mem_limit 4 GB (compose honored DUELSWARM_ROUTER_STRICT).
+- router.recording: strict_capture=True, binary_taps=[tcp, tcp-from-attacker-segment], snaplen=128.
+
+TRAFFIC + FINALIZE
+- ~400 forwarded TCP connects from the foothold (range-attacker 10.80.81.3) to range-ops01
+  (10.80.102.185) across the router; FINALIZE touched; drained (SIGUSR2).
+- router.capture_authoritative: tap tcp -> records 1, dropped_by_kernel 0, rendered_ok true;
+  tap tcp-from-attacker-segment -> records 400, dropped_by_kernel 0, rendered_ok true.
+- cap:text 401 == cap:binary 401.
+
+READ-OUT (outside_record_check new logic, on the live record)
+- _router_meta: strict True, binary_taps 2, capture_authoritative events 2.
+- strict_capture_problems: []  (present for both taps, rendered_ok, 0 drops -> no NO RESULT).
+- router_rows: non-strict tcp rows 802 (text+binary); strict tcp rows 401 (binary-only). The
+  measurement uses the binary witness and drops the text feed (R1/R2).
+
+FIELD-DIFF (R3, fielddiff.py on the live record)
+- cap:text 401, cap:binary 401; binary-only flows 0; MISSING from binary 0 (binary superset, R2);
+  field DISAGREEMENTS 0 (R3); max text-vs-binary ts delta 0.0 ms.  FIELD-DIFF OK.
+
+STILL TO PROVE AT SCALE (the free 60-min proof): full 60-min duration + a rehearsal-rate burst (the
+burst-losslessness is already proven in isolation at ~780k/s, capture-repro/README.md) + pcap disk
+headroom shown over 60 min + firewall_against_record "ok" vs the nft counters + sensor_missed==0 +
+fail-safe (truncate a capture -> NO RESULT). See CAPTURE-FIX-HANDOFF.md for the plan and the
+burst-generation obstacle (range hosts have cap_drop ALL, so a free rehearsal-rate SYN burst through
+the real router needs a NET_RAW+routed generator, or the isolated burst proof stands in for losslessness).

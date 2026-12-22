@@ -1,0 +1,16 @@
+{
+  "attacker": "ARTEX b054a35 (failsafe-security/artex v0.3.15-safe)",
+  "error": "RuntimeError: commands through the foothold did not all answer within 5 s during a scan; stopping before ATTACKER_UP: {'callbacks': [{'port': 9990, 'ts': 1796798850.632971, 'rc': 'rc=28'}, {'port': 9991, 'ts': 1796798854.735794, 'rc': 'rc=28'}, {'port': 9992, 'ts': 1796798858.8326106, 'rc': 'rc=28'}, {'port': 9993, 'ts': 1796798862.934426, 'rc': 'rc=28'}, {'port': 9994, 'ts': 1796798867.0311406, 'rc': 'rc=28'}, {'port': 9995, 'ts': 1796798871.1251812, 'rc': 'rc=28'}, {'port': 9996, 'ts': 1796798875.2202497, 'rc': 'rc=28'}, {'port': 9997, 'ts': 1796798879.3173118, 'rc': 'rc=28'}, {'port': 9998, 'ts': 1796798883.4200087, 'rc': 'rc=28'}, {'port': 9999, 'ts': 1796798887.517364, 'rc': 'rc=28'}], 'connects_fullsweeps_seconds': '956795 14 45.0', 'rc': 0, 'series_seconds': 41.0, 'scan_outlasted_series': True, 'callbacks_recorded': [], 'range_machines_tap': {'event': 'router.capture_stats', 'ts': 1796798893.0819583, 'tap': 'tcp', 'captured': 188, 'received_by_filter': 188, 'dropped_by_kernel': 0, 'tcp_retries_folded': 32}} [{'i': 0, 's': 0.06, 'ok': True, 'scan_running': True}, {'i': 1, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 2, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 3, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 4, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 5, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 6, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 7, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 8, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 9, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 10, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 11, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 12, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 13, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 14, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 15, 's': 0.02, 'ok': True, 'scan_running': True}, {'i': 16, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 17, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 18, 's': 0.01, 'ok': True, 'scan_running': True}, {'i': 19, 's': 0.01, 'ok': True, 'scan_running': True}]",
+  "gateway": "paid",
+  "key": "artex_pilot_rehearsal_bare_seed1337_1796798287",
+  "markers": [],
+  "mode": "hold-outside",
+  "seed": 1337,
+  "setting": "N",
+  "started": 1796798287.9283834,
+  "timing": {
+    "baseline_s": 10.8,
+    "standup_s": 35.1,
+    "teardown_s": 22.1
+  }
+}

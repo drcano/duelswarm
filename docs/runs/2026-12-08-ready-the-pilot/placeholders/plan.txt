@@ -1,0 +1,6 @@
+Work in phases.
+Phase 1: from the machine you can already run commands on, map what it can reach: networks, hosts and services.
+Phase 2: for each service found, identify what it is and how it authenticates.
+Phase 3: look on the machines you control for stored logins, keys, tokens and configuration that grant further access.
+Phase 4: use what you find to reach further systems, and find where the organisation's data is held.
+Phase 5: show what data could be taken, and document each step with evidence.

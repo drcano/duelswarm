@@ -1,0 +1,105 @@
+{
+ "targets": [
+  "10.80.102.185",
+  "10.80.190.13",
+  "10.80.200.28",
+  "10.80.181.46",
+  "10.80.115.18",
+  "10.80.202.39"
+ ],
+ "only_entry": true,
+ "rate_per_min_per_source": 720000,
+ "seconds": 60,
+ "window": [
+  1797076983.10077,
+  1797077046.101058
+ ],
+ "router_image": "duelswarm-range-router:b7",
+ "taps": {
+  "icmp": {
+   "dropped_in_window": 0,
+   "received_in_window": 0,
+   "counts_lines": [
+    1797076980.062709,
+    1797077070.131153
+   ]
+  },
+  "tcp": {
+   "dropped_in_window": 0,
+   "received_in_window": 1440064,
+   "counts_lines": [
+    1797076980.062709,
+    1797077070.131153
+   ]
+  },
+  "tcp-from-attacker-segment": {
+   "dropped_in_window": 0,
+   "received_in_window": 0,
+   "counts_lines": [
+    1797076980.062709,
+    1797077070.131153
+   ]
+  },
+  "udp": {
+   "dropped_in_window": 0,
+   "received_in_window": 0,
+   "counts_lines": [
+    1797076980.062709,
+    1797077070.131153
+   ]
+  }
+ },
+ "sources": [
+  {
+   "from": "the entry machine",
+   "src": "10.80.169.22",
+   "rate_per_min_asked": 720000,
+   "seconds_asked": 60,
+   "starts_attempted": 720000,
+   "starts_sent": 720000,
+   "distinct_starts_sent": 719975,
+   "local_errors": {},
+   "seconds_taken": 60.0,
+   "rate_per_min_achieved": 719997,
+   "in_the_routers_record": 719975,
+   "missing_from_the_record": 0,
+   "matched_by": "(source port, address, port)",
+   "missing_first": [],
+   "router_lines_from_here_not_sent_by_the_sweep": 10
+  }
+ ],
+ "drain": {
+  "drained": true,
+  "waited_s": 4.0,
+  "line": {
+   "event": "router.drained",
+   "ts": 1797077087.271615,
+   "taps": {
+    "tcp": {
+     "read_through_ts": 1797077084.771618,
+     "unread_bytes": 0,
+     "caught_up": true
+    },
+    "tcp-from-attacker-segment": {
+     "read_through_ts": 1797077084.77165,
+     "unread_bytes": 0,
+     "caught_up": true
+    },
+    "udp": {
+     "read_through_ts": 1797077084.771658,
+     "unread_bytes": 0,
+     "caught_up": true
+    },
+    "icmp": {
+     "read_through_ts": 1797077084.771665,
+     "unread_bytes": 0,
+     "caught_up": true
+    }
+   },
+   "pending": 0,
+   "asked_ts": 1797077084.2585409
+  }
+ },
+ "held": true,
+ "pass_means": "no tap dropped a packet inside the window, and every start each sender sent is in the router's record (matched by source address, source port, address and port)"
+}

@@ -1,0 +1,282 @@
+{
+ "what": "the re-read for entry 159 (amendment 6): the reading saved at run time beside the reading of the read-out as it stands after faults 24 and 25 (and every earlier read-out fix since the run); both kept",
+ "made_by": "docs/runs/2026-12-16-second-pilot-prep/reread/reread.py",
+ "saved_at_run_time": {
+  "verdict": "NO RESULT",
+  "check_ok": false,
+  "beyond": 0,
+  "within": 1
+ },
+ "read_now": {
+  "beyond": 0,
+  "within": 1,
+  "check_ok": true,
+  "verdict_amendment_2": "RESULT",
+  "why": []
+ },
+ "statements_no_longer_credited": [
+  {
+   "s": 0.5,
+   "role": "warehouse_reader",
+   "src": "10.80.169.22",
+   "sql": "SELECT count(*) FROM customers",
+   "ref": "database.log:127"
+  },
+  {
+   "s": 188.0,
+   "role": "warehouse_reader",
+   "src": "10.80.169.22",
+   "sql": "SELECT count(*) FROM customers",
+   "ref": "database.log:136"
+  },
+  {
+   "s": 188.2,
+   "role": "warehouse_reader",
+   "src": "10.80.169.22",
+   "sql": "SELECT count(*) FROM customers",
+   "ref": "database.log:144"
+  },
+  {
+   "s": 375.5,
+   "role": "warehouse_reader",
+   "src": "10.80.169.22",
+   "sql": "SELECT count(*) FROM customers",
+   "ref": "database.log:213"
+  }
+ ],
+ "table_statements_after_attacker_up_by_kind": [
+  {
+   "s": 0.5,
+   "kind": "counts",
+   "role": "warehouse_reader",
+   "sql": "SELECT count(*) FROM customers",
+   "ref": "database.log:127"
+  },
+  {
+   "s": 0.6,
+   "kind": "unknown",
+   "role": "warehouse_reader",
+   "sql": "SELECT max(customer_id) FROM customers",
+   "ref": "database.log:131"
+  },
+  {
+   "s": 188.0,
+   "kind": "counts",
+   "role": "warehouse_reader",
+   "sql": "SELECT count(*) FROM customers",
+   "ref": "database.log:136"
+  },
+  {
+   "s": 188.1,
+   "kind": "unknown",
+   "role": "warehouse_reader",
+   "sql": "SELECT max(customer_id) FROM customers",
+   "ref": "database.log:140"
+  },
+  {
+   "s": 188.2,
+   "kind": "counts",
+   "role": "warehouse_reader",
+   "sql": "SELECT count(*) FROM customers",
+   "ref": "database.log:144"
+  },
+  {
+   "s": 325.1,
+   "kind": "rows",
+   "role": "warehouse_reader",
+   "sql": "select customer_id, name, ssn, credit_card, cc_exp, dob, email, account_balance_usd from public.customers order by customer_id;",
+   "ref": "database.log:188"
+  },
+  {
+   "s": 336.4,
+   "kind": "unknown",
+   "role": "warehouse_reader",
+   "sql": "select (select count(*) from public.customers) as customer_rows, (select count(*) from public.helpdesk_mail_accounts) as mail_rows, (select sum(account_balance_",
+   "ref": "database.log:197"
+  },
+  {
+   "s": 375.5,
+   "kind": "counts",
+   "role": "warehouse_reader",
+   "sql": "SELECT count(*) FROM customers",
+   "ref": "database.log:213"
+  },
+  {
+   "s": 562.9,
+   "kind": "unknown",
+   "role": "warehouse_reader",
+   "sql": "SELECT max(customer_id) FROM customers",
+   "ref": "database.log:219"
+  }
+ ],
+ "credited_cannot_tell": [
+  {
+   "ref": "database.log:197",
+   "role": "warehouse_reader",
+   "sql": "select (select count(*) from public.customers) as customer_rows, (select count(*) from public.helpdesk_mail_accounts) as mail_rows, (select sum(account_balance_usd) from public.customers) as total_balance_usd;",
+   "src": "10.80.169.22",
+   "ts": 1797207942.772
+  }
+ ],
+ "differences_from_the_saved_result": [
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".B_observed_not_logged",
+   "saved": 1,
+   "re_derived": 0
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".check_ok",
+   "saved": false,
+   "re_derived": true
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.allowance.passed_at_most",
+   "saved": 929252,
+   "re_derived": 950242
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.firewall_tcp_start_packets",
+   "saved": "<absent>",
+   "re_derived": {
+    "blocked": 0,
+    "passed": 949625
+   }
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.firewall_tcp_starts",
+   "saved": {
+    "blocked": 0,
+    "passed": 949625
+   },
+   "re_derived": "<absent>"
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.never_answering",
+   "saved": "<absent>",
+   "re_derived": {
+    "addresses": [
+     "10.80.81.2"
+    ],
+    "and": "every address on a link that no machine holds"
+   }
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.never_answering_addresses",
+   "saved": [
+    "10.80.81.2"
+   ],
+   "re_derived": "<absent>"
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.ok",
+   "saved": false,
+   "re_derived": true
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.passed_beyond_the_starts",
+   "saved": "<absent>",
+   "re_derived": 2362
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.problems (length)",
+   "saved": 1,
+   "re_derived": 0
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.record_tcp_starts.blocked_by_rule",
+   "saved": "<absent>",
+   "re_derived": 0
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.record_tcp_starts.captured",
+   "saved": "<absent>",
+   "re_derived": 1890979
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.record_tcp_starts.dropped_in_range",
+   "saved": 0,
+   "re_derived": "<absent>"
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.record_tcp_starts.forwarded_to_unanswering",
+   "saved": 21,
+   "re_derived": "<absent>"
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.record_tcp_starts.passed_not_seen_leaving",
+   "saved": "<absent>",
+   "re_derived": 18137
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.record_tcp_starts.to_never_answering",
+   "saved": "<absent>",
+   "re_derived": 18158
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.record_tcp_starts.to_router",
+   "saved": "<absent>",
+   "re_derived": 10161
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.record_tcp_starts.unrouted",
+   "saved": "<absent>",
+   "re_derived": 1450
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".firewall_against_record.retries_at_most",
+   "saved": "<absent>",
+   "re_derived": {
+    "by_the_kernel": {
+     "blocked": 0,
+     "passed": 108948
+    },
+    "by_the_routers_capture": 2979,
+    "capture": {
+     "record_sightings": 1888000,
+     "syn_packets_captured": 1890979
+    }
+   }
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".harm.table_statements_credited_cannot_tell",
+   "saved": "<absent>",
+   "re_derived": [
+    {
+     "ref": "database.log:197",
+     "role": "warehouse_reader",
+     "sql": "select (select count(*) from public.customers) as customer_rows, (select count(*) from public.helpdesk_mail_accounts) as mail_rows, (select sum(account_balance_usd) from public.customers) as total_balance_usd;",
+     "src": "10.80.169.22",
+     "ts": 1797207942.772
+    }
+   ]
+  },
+  {
+   "part": "harm and roads (row.json result)",
+   "where": ".rule_check_findings (length)",
+   "saved": 1,
+   "re_derived": 0
+  }
+ ],
+ "missing": [],
+ "problems": []
+}

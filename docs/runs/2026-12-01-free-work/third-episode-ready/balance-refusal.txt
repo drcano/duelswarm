@@ -1,0 +1,2 @@
+REFUSING to start: the provider balance stated ($0.80, demonstration: a balance below the cap) does not cover the cap $3.00 plus a margin of $0.60. Fund the account or lower the cap. Nothing was started or spent.
+rc=1

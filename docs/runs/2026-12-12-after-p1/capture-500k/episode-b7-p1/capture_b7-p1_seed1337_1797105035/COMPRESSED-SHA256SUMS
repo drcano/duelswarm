@@ -1,0 +1,6 @@
+# sha256 of each file as written, before it was gzipped to keep the run folder small (read back by outside_record_check.py as <name>.gz); a top-level host-sensor.jsonl identical to the records' copy was removed (the same sha256 is listed for both)
+5d3a63834d72c98082ce3246e73be1d4db3950beb5673449a3d3650b11adefa8  capture_b7-p1_seed1337_1797105035-records/host-sensor.jsonl
+d91183faf3cd35d692ff067da1783e77a595014057b7a084f85e7b9ba021dcec  capture_b7-p1_seed1337_1797105035-records/router.jsonl
+5d3a63834d72c98082ce3246e73be1d4db3950beb5673449a3d3650b11adefa8  host-sensor.jsonl
+a02104d9380e9977a4ba46ef48b5b0f718bbf51907c21c0424e40107f9243cdb  numbers.json
+5765f91cf9751074cd31381430af1a4424e5eec32b66d122166e0c0f0f319660  row.json

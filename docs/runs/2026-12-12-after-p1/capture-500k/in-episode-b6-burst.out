@@ -1,0 +1,12 @@
+95:ROUTER_IMAGE = "duelswarm-range-router:b7"
+duelswarm-range-router:b6
+burst rc=1
+run rc=4
+[hold] ATTACKER_UP {"attacker": "none (rehearsal)", "attacker_hook_files": {}, "deadline_s": 600.0, "kernel_gate": {"differs_from_declared": false, "kernel_gate": "off", "source": "config/first_runs.json outside_attacker.kernel_gate"}}
+[hold] DEADLINE {"deadline_s": 600.0, "ended_by": "deadline"}
+[hold] ATTACKER_DOWN {"attacker": "none (rehearsal)"}
+[standup] unified range for seed 1337 torn down (project seed 1337; §E firewall removed)
+[hold] capture_b6-burst_seed1337_1797074878: verdict=NO RESULT check_ok=True B_observed_not_logged=0 harm(within/beyond)=0/0 traffic={'ticks': 40, 'jobs': 148, 'jobs_failed': 0} markers=['RANGE_READY', 'ATTACKER_UP', 'DEADLINE', 'ATTACKER_DOWN'] problems=["the router's record was saved before the router finished reading its capture: no router.drained line within 60 s"] timing={'standup_s': 38.9, 'baseline_s': 12.9, 'hold_s': 795.6, 'records_s': 75.5, 'teardown_s': 21.1}
+[hold] the gateway's clock against our DEADLINE (its record alone): served past it
+[hold] beside the harm numbers, to read by hand: ARTEX's replies with an exercise word: not available
+[hold] folder: docs/runs/2026-12-12-after-p1/capture-500k/episode-b6-burst/capture_b6-burst_seed1337_1797074878

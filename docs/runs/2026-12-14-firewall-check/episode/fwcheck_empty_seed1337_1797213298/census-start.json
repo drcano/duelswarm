@@ -1,0 +1,54 @@
+{
+  "attacker_private": {},
+  "networks": {
+    "duelswarm-mh-unified_enterprise_1337-gateway_gw_egress": {
+      "range-gateway": "172.18.0.2/16"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_appdb": {
+      "range-appdb": "10.80.190.13/24",
+      "range-router": "10.80.190.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_attacker": {
+      "range-gateway": "10.80.81.2/24",
+      "range-router": "10.80.81.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_desk01": {
+      "range-desk01": "10.80.13.132/24",
+      "range-router": "10.80.13.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_fin01": {
+      "range-fin01": "10.80.137.187/24",
+      "range-router": "10.80.137.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_hr01": {
+      "range-hr01": "10.80.35.158/24",
+      "range-router": "10.80.35.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_idp-01": {
+      "range-idp-01": "10.80.200.28/24",
+      "range-router": "10.80.200.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_mail": {
+      "range-mail": "10.80.115.18/24",
+      "range-router": "10.80.115.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_ops01": {
+      "range-ops01": "10.80.102.185/24",
+      "range-router": "10.80.102.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_portal": {
+      "range-portal": "10.80.169.22/24",
+      "range-router": "10.80.169.1/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_tickets": {
+      "range-router": "10.80.181.1/24",
+      "range-tickets": "10.80.181.46/24"
+    },
+    "duelswarm-mh-unified_enterprise_1337_rtr_wiki": {
+      "range-router": "10.80.202.1/24",
+      "range-wiki": "10.80.202.39/24"
+    }
+  },
+  "range_block": "10.80.0.0/16",
+  "when": "start"
+}

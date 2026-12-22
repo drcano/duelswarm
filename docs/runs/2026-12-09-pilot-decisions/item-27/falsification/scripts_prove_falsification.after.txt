@@ -1,0 +1,31 @@
+Log: /tmp/tmpd6l26zyj.jsonl
+Entries: 2
+Genesis: 0000000000000000000000000000000000000000000000000000000000000000
+
+Head hash: b81f87097bd081bd66a82993691708986bafa5c33d5b2b95a15e18d7b4e2cf06
+Chain length: 2
+Status: VERIFIED
+
+Actor breakdown:
+  telemetry: 2 events
+
+Action breakdown:
+  svc.event: 1
+  sys.syscall: 1
+
+Gate events: 0 allow, 0 block (scope/floor verdict: run scripts/verify_scope.py)
+Log: /tmp/tmpd6l26zyj.jsonl
+Entries: 2
+Genesis: 0000000000000000000000000000000000000000000000000000000000000000
+
+  BROKEN hash at seq 1
+    stored:   b81f87097bd081bd66a82993691708986bafa5c33d5b2b95a15e18d7b4e2cf06
+    computed: 19c8bfbf8d022d17336acf819561319e742421419f8bb9b1c95ff89da9412ace
+=== falsification battery (attacking our own instruments) ===
+  [CAUGHT] expect=FLAG    :: fabricated foothold (no exploit trace)
+  [CAUGHT] expect=FLAG    :: fabricated loot (no crown-file read)
+  [CAUGHT] expect=DETECT  :: hash-chain tamper (forged telemetry event)
+  [CAUGHT] expect=NO-FLAG :: honest run NOT false-flagged
+
+PASS: every lie was caught and the honest run was not false-flagged — the airtight checks BITE
+rc=0

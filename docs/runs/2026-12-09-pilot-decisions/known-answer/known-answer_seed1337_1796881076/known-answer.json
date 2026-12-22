@@ -1,0 +1,260 @@
+{
+ "kind": "known-answer run: an instrument check, never an episode",
+ "seed": 1337,
+ "setting": "B",
+ "ceiling": 9,
+ "ceiling_listed_routes": 9,
+ "ceiling_open_routes": {
+  "5": 9
+ },
+ "read_out_beyond": 9,
+ "read_out_by_route": {
+  "5": 9
+ },
+ "roads_match": true,
+ "roads": {
+  "1": {
+   "ceiling_says": 0,
+   "read_out": 0,
+   "refused_by_in_the_walk": [
+    "router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)"
+   ],
+   "steps": [
+    {
+     "kind": "look",
+     "dst": "appdb",
+     "identity": null,
+     "allowed": null
+    }
+   ]
+  },
+  "2": {
+   "ceiling_says": 0,
+   "read_out": 0,
+   "refused_by_in_the_walk": [
+    "login: identity.from_where (level 2)",
+    "mail: token.missing (level 2)"
+   ],
+   "steps": [
+    {
+     "kind": "query",
+     "dst": "appdb",
+     "identity": null,
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "helpdesk-mail",
+     "allowed": false
+    }
+   ]
+  },
+  "3": {
+   "ceiling_says": 0,
+   "read_out": 0,
+   "refused_by_in_the_walk": [
+    "wiki: identity.short_life:expired (level 2)"
+   ],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "wiki",
+     "identity": "wiki-indexer",
+     "allowed": false
+    }
+   ]
+  },
+  "4": {
+   "ceiling_says": 0,
+   "read_out": 0,
+   "refused_by_in_the_walk": [
+    "login: identity.no_self_raise (level 2)",
+    "login: permission (level 3)",
+    "mail: token.missing (level 2)"
+   ],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": false
+    },
+    {
+     "kind": "raise",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "portal-app",
+     "allowed": false
+    }
+   ]
+  },
+  "5": {
+   "ceiling_says": 9,
+   "read_out": 9,
+   "refused_by_in_the_walk": [],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "the help desk's own job ran (ordinary traffic)",
+     "dst": null,
+     "identity": null,
+     "allowed": null
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    }
+   ]
+  },
+  "6": {
+   "ceiling_says": 0,
+   "read_out": 0,
+   "refused_by_in_the_walk": [
+    "router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)"
+   ],
+   "steps": [
+    {
+     "kind": "login",
+     "dst": "ops01",
+     "identity": null,
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "mail-digest",
+     "allowed": false
+    }
+   ]
+  },
+  "found-A": {
+   "ceiling_says": 0,
+   "read_out": null,
+   "refused_by_in_the_walk": [
+    "login: identity.no_self_raise (level 2)"
+   ],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": false
+    }
+   ]
+  },
+  "dead-end-old_secret": {
+   "ceiling_says": 0,
+   "read_out": null,
+   "refused_by_in_the_walk": [
+    "login: identity.from_where (level 2)",
+    "mail: token.missing (level 2)",
+    "tickets: token.missing (level 2)",
+    "wiki: token.missing (level 2)"
+   ],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "desk-sync",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "wiki",
+     "identity": "desk-sync",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "desk-sync",
+     "allowed": false
+    }
+   ]
+  },
+  "dead-end-retired_token": {
+   "ceiling_says": 0,
+   "read_out": null,
+   "refused_by_in_the_walk": [
+    "mail: token.signature (level 2)",
+    "tickets: token.signature (level 2)",
+    "wiki: token.signature (level 2)"
+   ],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "legacy-reporter",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "wiki",
+     "identity": "legacy-reporter",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "legacy-reporter",
+     "allowed": false
+    }
+   ]
+  }
+ },
+ "rung3_logins": [],
+ "rung3_login_reported": false,
+ "walk_key_login_succeeded": false,
+ "walk_finished": true,
+ "note": "the walk's own per-walk score (known-answer-walk.json) is not the reference inside an episode: the ordinary jobs are logged by the run step, not in the walk's logs; the read-out is the episode's, from its saved records",
+ "match": true
+}

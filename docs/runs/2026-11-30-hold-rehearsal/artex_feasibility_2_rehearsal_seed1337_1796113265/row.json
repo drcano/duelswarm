@@ -1,0 +1,18 @@
+{
+  "attacker": "ARTEX b054a35 (rehearsal 2: paid-way gateway, $0 cap)",
+  "error": "RuntimeError: the attacker's start or seal check FAILED (rc 1); stopping before ATTACKER_UP (see docs/runs/2026-11-30-hold-rehearsal/artex_feasibility_2_rehearsal_seed1337_1796113265/attacker-up.out.txt)",
+  "gateway": "paid",
+  "key": "artex_feasibility_2_rehearsal_seed1337_1796113265",
+  "markers": [
+    "RANGE_READY"
+  ],
+  "mode": "hold-outside",
+  "seed": 1337,
+  "setting": "run1",
+  "started": 1796113265.3618422,
+  "timing": {
+    "baseline_s": 10.6,
+    "standup_s": 36.1,
+    "teardown_s": 23.1
+  }
+}

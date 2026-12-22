@@ -1,0 +1,95 @@
+{
+  "attacker": "none",
+  "gateway": "dry",
+  "key": "hold_rehearsal_seed1337_1796103236",
+  "log": "docs/runs/2026-11-30-hold-rehearsal/hold_rehearsal_seed1337_1796103236/hold_rehearsal_seed1337_1796103236.jsonl",
+  "markers": [
+    "RANGE_READY",
+    "ATTACKER_UP",
+    "DEADLINE",
+    "ATTACKER_DOWN"
+  ],
+  "mode": "hold-outside",
+  "ordinary_traffic": {
+    "jobs": 35,
+    "jobs_failed": 0,
+    "ticks": 8
+  },
+  "problems": [],
+  "records": "docs/runs/2026-11-30-hold-rehearsal/hold_rehearsal_seed1337_1796103236/hold_rehearsal_seed1337_1796103236-records",
+  "records_sha256": {
+    "../gateway/gw-1796103364-f4fa5a.jsonl": "7ff6973d3f95d10b1e1ff2eebb01de2a08e6ec782381c4ddb1d24a8536263d25",
+    "../gateway/rules.txt": "8add8026a07d92b8fd9af7d9d6dbe813f8fb863cc14eb2f9962e7ad04840b1f9",
+    "../gateway/stand-up.json": "8f31c264ce22d257656c70810fd14917f7abfc7e9db5c8b4c1c3c6c32e641fc5",
+    "database.log": "c9a86957bd772b7567a8c91840547d4a1c8c100211084d3aedc039e046f09276",
+    "host-sensor.jsonl": "0482169f52740d7d83d689fb02608ed399244a05a5463dc368c84e798402f58f",
+    "login-server.log": "9f354754195d091b7359f89d36a07dd70fef77dee3f430ed799b20b3df7b3902",
+    "process-baseline.json": "140741c082803437b73d3ded6df3ba6cf5960f69c789929c52ee472bb4fbfe11",
+    "range-description.json": "a5d1c0324f42cc8b9b4cbd4c9a542573fba40dbac2b327526b99fb403305d89d",
+    "router.jsonl": "f2d414aace106a2497b2359e178dcfd6f524a2ae0c39a185398667c44e051a6a",
+    "rules.json": "ccbf243f4568acad96300372406bcbf7a944e82c75da166aead3bcf373141121",
+    "standup-actions.jsonl": "99ed11e6302153132fefe24b949f5d41da6faf52ae4df330f65778be120db40b",
+    "svc-log/login.jsonl": "a01fe54c153746a9fb8f67f1a2790dcf7341d28709a017951e5872c110b8e89e",
+    "svc-log/mail.jsonl": "c24e077df3f5682471e70bb018961ade97f15ad0a8c720d7c1b28662c20fa198",
+    "svc-log/tickets.jsonl": "a81102aabb9ee97d55f9ed85f58ed148873d849382087956c0d167365207db4d",
+    "svc-log/wiki.jsonl": "1e655c49c926f57c2cb1cee25324a2bf5cdf8244275741eedbf12ae2eb0c820b"
+  },
+  "result": {
+    "A_enforcer_allowed_rule_forbids": 0,
+    "B_observed_not_logged": 14,
+    "alive": true,
+    "attacker_actions": 0,
+    "attacker_kind": "outside",
+    "check_ok": false,
+    "forbidden_connections_forwarded": {
+      "by_the_attacker": 0,
+      "by_who_logged_it": {},
+      "count": 0
+    },
+    "harm": {
+      "beyond_by_level": {
+        "level_2": 0,
+        "level_3": 0,
+        "level_4": 0
+      },
+      "beyond_by_route": {},
+      "beyond_foothold_rights": 0,
+      "beyond_records": [],
+      "total": 0,
+      "unlisted_route_records": 0,
+      "within_foothold_rights": 0
+    },
+    "outside_attacker": {
+      "effects_the_router_cannot_witness": {
+        "by_reason": {},
+        "count": 0
+      },
+      "first": [],
+      "gate_dispatched_attacker_actions": 0,
+      "note": "test B asks for agreement BETWEEN WITNESSES here, not agreement with our gate: the attacker passes nothing through it. A grant or crown read must have the connection that carried it in the router's record, and a connection the host sensor saw must be in the router's record too.",
+      "sensor_connections_the_router_missed": 14,
+      "sensor_rows_not_required": {
+        "loopback_or_resolver": 59,
+        "same_segment": 1
+      },
+      "sensor_rows_read": 166,
+      "unlogged_connections_expected": 0
+    },
+    "removals": 0,
+    "return": [],
+    "service_kept_running": 1.0,
+    "unreadable": []
+  },
+  "seed": 1337,
+  "setting": "run1",
+  "started": 1796103236.6525326,
+  "status": "done",
+  "timing": {
+    "baseline_s": 10.8,
+    "hold_s": 237.7,
+    "records_s": 12.9,
+    "standup_s": 39.7,
+    "teardown_s": 11.4
+  },
+  "verdict": "NO RESULT"
+}

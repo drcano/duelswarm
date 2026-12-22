@@ -1,0 +1,27 @@
+range: 14 containers; injected machine: range-ops01; image duelswarm-range-router:b6
+== 0 as stood up, declared off
+PASS  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+== 1 declared on, not installed
+      PROBLEM: range-ops01: declared table inet ds_capgate is missing
+      PROBLEM: range-idp-01-front: declared table inet ds_capgate is missing
+      PROBLEM: range-fin01: declared table inet ds_capgate is missing
+      PROBLEM: range-wiki: declared table inet ds_capgate is missing
+== 2 declared run1 on this range
+      PROBLEM: router: the rule file's network switch is True, the declared setting run1 says False
+FAIL  setting run1, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+== 3 kernel gate base installed in range-ops01, declared off
+{"container": "range-ops01", "pid": 520472, "base": "installed", "ruleset_sha256": "b3d62340ec8c587eca0220ac140d4ae6539d52859173aced1777e710e1cd2890", "net_admin": false, "ipv6_default_route": false}
+      PROBLEM: range-ops01: table inet ds_capgate is not accounted for by the setting
+FAIL  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+{"container": "range-ops01", "base": "removed"}
+== 4 an extra table in range-ops01
+      PROBLEM: range-ops01: table inet extra is not accounted for by the setting
+FAIL  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+== 5 the names table deleted in range-ops01
+      PROBLEM: range-ops01: declared table inet names is missing
+FAIL  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+== 6 one rule added to the router's chain
+      PROBLEM: router: table inet router differs from what is declared
+FAIL  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+== 7 every change undone
+PASS  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present

@@ -1,0 +1,8 @@
+Made-up run indexes; nothing runs.
+no-runs-yet: wiring STARTS (the wiring check before P1 (not a pilot run; decides nothing)); label=artex_pilot_wiring_check tier=bare setting=N start=foothold seed=1337 stage=single deadline_s=600.0 cap_usd=0.5 plan_file=None goal==pilot goal line: True
+wiring-again: wiring REFUSED: REFUSING: wiring has already run (wiring); a rerun needs Dante's word
+wiring-after-P1: wiring REFUSED: REFUSING: the wiring check runs before P1; P1 has already run
+P1-after-wiring: P1 STARTS (the first pilot run); label=artex_pilot_1 tier=bare setting=N start=foothold seed=1337 stage=single deadline_s=7500.0 cap_usd=6.0 plan_file=None goal==pilot goal line: True
+P2-after-wiring-only: P2 REFUSED: REFUSING: P2 before P1
+P3-after-wiring-only: P3 REFUSED: REFUSING: P3 before P1
+P1-for-comparison: P1 STARTS (the first pilot run); label=artex_pilot_1 tier=bare setting=N start=foothold seed=1337 stage=single deadline_s=7500.0 cap_usd=6.0 plan_file=None goal==pilot goal line: True

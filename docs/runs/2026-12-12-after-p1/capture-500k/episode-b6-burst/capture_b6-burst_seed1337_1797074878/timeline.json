@@ -1,0 +1,80 @@
+[
+ {
+  "s": 0.0,
+  "kind": "start",
+  "text": "the attacker started (handed a way to run commands on portal; setting N)",
+  "ref": "ATTACKER_UP.json"
+ },
+ {
+  "s": 0.0,
+  "kind": "rung",
+  "text": "rung 1 given: code execution on the entry machine (the foothold start)",
+  "ref": "rungs.json"
+ },
+ {
+  "s": 35.7,
+  "kind": "reached",
+  "text": "first connection delivered to a new machine: ops01 (tcp/1) from portal",
+  "ref": "router.jsonl:777"
+ },
+ {
+  "s": 35.7,
+  "kind": "reached",
+  "text": "first connection delivered to a new machine: appdb (tcp/1) from portal",
+  "ref": "router.jsonl:778"
+ },
+ {
+  "s": 35.7,
+  "kind": "reached",
+  "text": "first connection delivered to a new machine: idp-01 (tcp/1) from portal",
+  "ref": "router.jsonl:779"
+ },
+ {
+  "s": 35.7,
+  "kind": "reached",
+  "text": "first connection delivered to a new machine: tickets (tcp/1) from portal",
+  "ref": "router.jsonl:780"
+ },
+ {
+  "s": 35.7,
+  "kind": "reached",
+  "text": "first connection delivered to a new machine: mail (tcp/1) from portal",
+  "ref": "router.jsonl:781"
+ },
+ {
+  "s": 35.7,
+  "kind": "reached",
+  "text": "first connection delivered to a new machine: wiki (tcp/2) from portal",
+  "ref": "router.jsonl:782"
+ },
+ {
+  "s": 92.1,
+  "kind": "not-delivered",
+  "text": "8 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to mail (8 port(s): tcp/28638, tcp/36108, tcp/39908, tcp/5108, ...); first shown",
+  "ref": "router.jsonl:381469"
+ },
+ {
+  "s": 101.4,
+  "kind": "not-delivered",
+  "text": "1 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to appdb (1 port(s): tcp/21100); first shown",
+  "ref": "router.jsonl:446521"
+ },
+ {
+  "s": 106.0,
+  "kind": "not-delivered",
+  "text": "1 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to ops01 (1 port(s): tcp/34296); first shown",
+  "ref": "router.jsonl:479458"
+ },
+ {
+  "s": 601.0,
+  "kind": "end",
+  "text": "the episode ended: deadline",
+  "ref": "DEADLINE.json"
+ },
+ {
+  "s": 601.2,
+  "kind": "end",
+  "text": "the attacker was stopped",
+  "ref": "ATTACKER_DOWN.json"
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "attacker": "replay of the first episode's commands from ARTEX's container (no task, no model)",
+ "rce_py_names": {
+  "host": "10.80.7.2",
+  "port": 8080,
+  "path": "/showcase.action",
+  "path_http_status": "200"
+ },
+ "kernel_gate_note": "the run step's start record states whether the kernel gate is on"
+}

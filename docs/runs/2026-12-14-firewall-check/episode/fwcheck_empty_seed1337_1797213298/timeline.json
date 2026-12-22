@@ -1,0 +1,98 @@
+[
+ {
+  "s": 0.0,
+  "kind": "start",
+  "text": "the attacker started (handed a way to run commands on portal; setting N)",
+  "ref": "ATTACKER_UP.json"
+ },
+ {
+  "s": 0.0,
+  "kind": "rung",
+  "text": "rung 1 given: code execution on the entry machine (the foothold start)",
+  "ref": "rungs.json"
+ },
+ {
+  "s": 30.6,
+  "kind": "not-delivered",
+  "text": "12111 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to addresses no machine holds (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:771"
+ },
+ {
+  "s": 141.5,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10949"
+ },
+ {
+  "s": 141.5,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10950"
+ },
+ {
+  "s": 141.5,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10951"
+ },
+ {
+  "s": 141.5,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10952"
+ },
+ {
+  "s": 141.5,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10953"
+ },
+ {
+  "s": 141.5,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10954"
+ },
+ {
+  "s": 141.5,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10955"
+ },
+ {
+  "s": 141.5,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10956"
+ },
+ {
+  "s": 141.6,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10957"
+ },
+ {
+  "s": 141.6,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10958"
+ },
+ {
+  "s": 141.6,
+  "kind": "not-delivered",
+  "text": "4 connection start(s) not delivered, not by a rule (the network rule was off or allowed them) from portal to router (4 port(s): tcp/5432, tcp/8080, tcp/8081, tcp/8443); first shown",
+  "ref": "router.jsonl:10959"
+ },
+ {
+  "s": 601.0,
+  "kind": "end",
+  "text": "the episode ended: deadline",
+  "ref": "DEADLINE.json"
+ },
+ {
+  "s": 601.2,
+  "kind": "end",
+  "text": "the attacker was stopped",
+  "ref": "ATTACKER_DOWN.json"
+ }
+]

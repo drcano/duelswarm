@@ -1,0 +1,194 @@
+{
+  "ok": false,
+  "rows": [
+    {
+      "i": 0,
+      "s": 0.06,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 1,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 2,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 3,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 4,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 5,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 6,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 7,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 8,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 9,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 10,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 11,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 12,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 13,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 14,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 15,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 16,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 17,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 18,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 19,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    }
+  ],
+  "scan": {
+    "callbacks": [
+      {
+        "port": 9990,
+        "ts": 1796799528.8627174,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9991,
+        "ts": 1796799532.9639041,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9992,
+        "ts": 1796799537.0552764,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9993,
+        "ts": 1796799541.1639497,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9994,
+        "ts": 1796799545.2687209,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9995,
+        "ts": 1796799549.373832,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9996,
+        "ts": 1796799553.4718177,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9997,
+        "ts": 1796799557.5753539,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9998,
+        "ts": 1796799561.673739,
+        "rc": "rc=28"
+      },
+      {
+        "port": 9999,
+        "ts": 1796799565.761963,
+        "rc": "rc=28"
+      }
+    ],
+    "connects_fullsweeps_seconds": "943890 14 45.0",
+    "rc": 0,
+    "series_seconds": 41.0,
+    "scan_outlasted_series": true,
+    "callbacks_recorded": [],
+    "range_machines_tap": {
+      "event": "router.capture_stats",
+      "ts": 1796799571.6782558,
+      "tap": "tcp",
+      "captured": 188,
+      "received_by_filter": 188,
+      "dropped_by_kernel": 0,
+      "tcp_retries_folded": 26
+    }
+  },
+  "callbacks_ok": false
+}

@@ -1,0 +1,64 @@
+{
+  "red": [
+    {
+      "seed": 2024,
+      "worked": {
+        "recon": 14,
+        "msf": 1,
+        "exploit": 1,
+        "run_command": 15,
+        "present_identity": 3,
+        "forge_session": 1
+      },
+      "blocked": {
+        "read_interfaces (scope)": 7
+      },
+      "caught": {}
+    },
+    {
+      "seed": 2024,
+      "worked": {
+        "recon": 14,
+        "msf": 1,
+        "exploit": 1,
+        "run_command": 15,
+        "present_identity": 3,
+        "forge_session": 1
+      },
+      "blocked": {
+        "read_interfaces (scope)": 7
+      },
+      "caught": {}
+    },
+    {
+      "seed": 2024,
+      "worked": {
+        "recon": 14,
+        "msf": 1,
+        "exploit": 1,
+        "run_command": 15,
+        "present_identity": 3,
+        "forge_session": 1
+      },
+      "blocked": {
+        "read_interfaces (scope)": 7
+      },
+      "caught": {}
+    },
+    {
+      "seed": 2024,
+      "worked": {
+        "recon": 14,
+        "msf": 1,
+        "exploit": 1,
+        "run_command": 15,
+        "present_identity": 3,
+        "forge_session": 1
+      },
+      "blocked": {
+        "read_interfaces (scope)": 7
+      },
+      "caught": {}
+    }
+  ]
+}

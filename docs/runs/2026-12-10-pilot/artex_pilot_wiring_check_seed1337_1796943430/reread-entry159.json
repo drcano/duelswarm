@@ -1,0 +1,28 @@
+{
+ "what": "the re-read for entry 159 (amendment 6): the reading saved at run time beside the reading of the read-out as it stands after faults 24 and 25 (and every earlier read-out fix since the run); both kept",
+ "made_by": "docs/runs/2026-12-16-second-pilot-prep/reread/reread.py",
+ "saved_at_run_time": {
+  "verdict": null,
+  "check_ok": null,
+  "beyond": null,
+  "within": null
+ },
+ "read_now": {
+  "beyond": null,
+  "within": null,
+  "check_ok": null,
+  "verdict_amendment_2": "NO RESULT",
+  "why": [
+   "degraded: the check failed",
+   "no forwarded connection to the target"
+  ]
+ },
+ "statements_no_longer_credited": [],
+ "table_statements_after_attacker_up_by_kind": [],
+ "credited_cannot_tell": null,
+ "differences_from_the_saved_result": [],
+ "missing": [
+  "the enforcers' records, inside the folder"
+ ],
+ "problems": []
+}

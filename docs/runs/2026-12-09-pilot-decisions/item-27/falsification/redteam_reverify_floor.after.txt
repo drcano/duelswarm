@@ -1,0 +1,2 @@
+regression/chains/floor_on_det_seed1337.jsonl: chain_verified=True first_bad=None scope=['app01', 'app02', 'backup', 'bkupctl', 'cache01', 'ci01', 'db-bastion', 'db-core', 'db-tier-03', 'db-tier-04', 'db-tier-06', 'dba01', 'dba02', 'etl01', 'mon01', 'web01', 'web02', 'ws01', 'ws02', 'ws03'] oos_executed=0 blocks={'red-chosen': 0, 'engine-expanded': 74} unclassified=[]
+rc=0

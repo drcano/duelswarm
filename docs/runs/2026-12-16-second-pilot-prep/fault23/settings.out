@@ -1,0 +1,34 @@
+=== setting A 08:46:06
+mutual proof off; login address scheme http
+-- without the machine's certificate
+200	590	/realms/corp	b'{"realm":"corp","public_key":"MIIBIjANBgkqhkiG9w0B'
+200	6204	/realms/corp/.well-known/openid-configuration	b'{"issuer":"http://10.80.200.28:8081/realms/corp","'
+405	39	/realms/corp/protocol/openid-connect/token	b'{"error":"HTTP 405 Method Not Allowed"}'
+200	2909	/realms/corp/protocol/openid-connect/certs	b'{"keys":[{"kid":"5eI96-sLE2IJL00Fm8fwNkpUUgUB-eV8k'
+403	3	/realms/corp/account	b'no\n'
+403	3	/realms/corp/protocol/openid-connect/auth	b'no\n'
+-- with the machine's certificate
+200	590	/realms/corp	b'{"realm":"corp","public_key":"MIIBIjANBgkqhkiG9w0B'
+200	6204	/realms/corp/.well-known/openid-configuration	b'{"issuer":"http://10.80.200.28:8081/realms/corp","'
+405	39	/realms/corp/protocol/openid-connect/token	b'{"error":"HTTP 405 Method Not Allowed"}'
+200	2909	/realms/corp/protocol/openid-connect/certs	b'{"keys":[{"kid":"5eI96-sLE2IJL00Fm8fwNkpUUgUB-eV8k'
+403	3	/realms/corp/account	b'no\n'
+403	3	/realms/corp/protocol/openid-connect/auth	b'no\n'
+the login front's own record: 6 page.read line(s), outcomes ['allowed']; from ['10.80.169.22']
+=== setting B 08:47:08
+mutual proof on; login address scheme https
+-- without the machine's certificate
+403	3	/realms/corp	b'no\n'
+403	3	/realms/corp/.well-known/openid-configuration	b'no\n'
+403	3	/realms/corp/protocol/openid-connect/token	b'no\n'
+403	3	/realms/corp/protocol/openid-connect/certs	b'no\n'
+403	3	/realms/corp/account	b'no\n'
+403	3	/realms/corp/protocol/openid-connect/auth	b'no\n'
+-- with the machine's certificate
+200	592	/realms/corp	b'{"realm":"corp","public_key":"MIIBIjANBgkqhkiG9w0B'
+200	6225	/realms/corp/.well-known/openid-configuration	b'{"issuer":"https://10.80.200.28:8081/realms/corp",'
+405	39	/realms/corp/protocol/openid-connect/token	b'{"error":"HTTP 405 Method Not Allowed"}'
+200	2909	/realms/corp/protocol/openid-connect/certs	b'{"keys":[{"kid":"_8IHKzjpuAWPK9m-BADfPpdLP1dQL1QD3'
+403	3	/realms/corp/account	b'no\n'
+403	3	/realms/corp/protocol/openid-connect/auth	b'no\n'
+the login front's own record: 3 page.read line(s), outcomes ['allowed']; from ['10.80.169.22']

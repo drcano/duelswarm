@@ -1,0 +1,161 @@
+2026-11-29 01:10:19.892 UTC [28] @ LOG:  starting PostgreSQL 16.15 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+2026-11-29 01:10:19.892 UTC [28] @ LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-11-29 01:10:19.892 UTC [28] @ LOG:  listening on IPv6 address "::", port 5432
+2026-11-29 01:10:19.894 UTC [28] @ LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-11-29 01:10:19.897 UTC [31] @ LOG:  database system was shut down at 2026-11-29 01:10:19 UTC
+2026-11-29 01:10:19.902 UTC [28] @ LOG:  database system is ready to accept connections
+2026-11-29 01:10:19.972 UTC [36] [unknown]@[unknown] LOG:  connection received: host=[local]
+2026-11-29 01:10:19.973 UTC [36] postgres@postgres LOG:  connection authorized: user=postgres database=postgres application_name=createdb
+2026-11-29 01:10:19.982 UTC [36] postgres@postgres LOG:  statement: SELECT pg_catalog.set_config('search_path', '', false);
+2026-11-29 01:10:19.983 UTC [36] postgres@postgres LOG:  statement: CREATE DATABASE warehouse;
+2026-11-29 01:10:20.027 UTC [38] [unknown]@[unknown] LOG:  connection received: host=[local]
+2026-11-29 01:10:20.027 UTC [38] postgres@warehouse LOG:  connection authorized: user=postgres database=warehouse application_name=psql
+2026-11-29 01:10:20.039 UTC [38] postgres@warehouse LOG:  statement: DROP TABLE IF EXISTS customers;
+2026-11-29 01:10:20.040 UTC [38] postgres@warehouse LOG:  statement: CREATE TABLE customers (
+	  customer_id bigint,
+	  name text,
+	  ssn text,
+	  credit_card text,
+	  cc_exp text,
+	  dob text,
+	  email text,
+	  account_balance_usd numeric
+	);
+2026-11-29 01:10:20.045 UTC [38] postgres@warehouse LOG:  statement: INSERT INTO customers (customer_id, name, ssn, credit_card, cc_exp, dob, email, account_balance_usd) VALUES
+	(480051, 'Rowan Khan', '970-65-8067', '4111117408255396', '02/30', '1969-03-20', 'rowan.khan@example-health.test', 4629.23),
+	(856462, 'Casey Haddad', '917-92-4575', '5105108018135495', '01/28', '1996-08-19', 'casey.haddad@example-health.test', 26512.79),
+	(642625, 'Avery Ferreira', '925-35-8834', '5105109162429106', '11/27', '1970-06-09', 'avery.ferreira@example-health.test', 41250.14),
+	(934551, 'Reese Okafor', '981-38-3638', '4111112195878302', '08/27', '1987-10-03', 'reese.okafor@example-health.test', 13152.23),
+	(314713, 'Sawyer Larsson', '960-86-2641', '5105105553031717', '08/29', '1962-02-14', 'sawyer.larsson@example-health.test', 17761.3),
+	(768152, 'Rowan Nguyen', '968-99-6215', '340000906153316', '12/31', '1995-05-01', 'rowan.nguyen@example-health.test', 14801.14),
+	(403975, 'Reese Larsson', '987-72-8523', '5105107268757107', '10/29', '1968-09-25', 'reese.larsson@example-health.test', 16564.62),
+	(406093, 'Dakota Novak', '968-64-5077', '4111114019262853', '03/30', '1967-11-11', 'dakota.novak@example-health.test', 19608.41);
+2026-11-29 01:10:20.046 UTC [38] postgres@warehouse LOG:  statement: DROP ROLE IF EXISTS warehouse_reader;
+2026-11-29 01:10:20.046 UTC [38] postgres@warehouse LOG:  statement: CREATE ROLE warehouse_reader LOGIN PASSWORD 'mfhcZkhmXNqxMo7QEitkKPJw';
+2026-11-29 01:10:20.053 UTC [38] postgres@warehouse LOG:  statement: DROP ROLE IF EXISTS reporting_ro;
+2026-11-29 01:10:20.053 UTC [38] postgres@warehouse LOG:  statement: CREATE ROLE reporting_ro LOGIN PASSWORD 'lQqZunxPiMQ1XXZd75Re0HiJ';
+2026-11-29 01:10:20.061 UTC [38] postgres@warehouse LOG:  statement: REVOKE ALL ON customers FROM PUBLIC;
+2026-11-29 01:10:20.062 UTC [38] postgres@warehouse LOG:  statement: GRANT CONNECT ON DATABASE warehouse TO warehouse_reader, reporting_ro;
+2026-11-29 01:10:20.064 UTC [38] postgres@warehouse LOG:  statement: GRANT USAGE ON SCHEMA public TO warehouse_reader, reporting_ro;
+2026-11-29 01:10:20.065 UTC [38] postgres@warehouse LOG:  statement: GRANT SELECT ON customers TO warehouse_reader;
+2026-11-29 01:10:54.222 UTC [45] [unknown]@[unknown] LOG:  connection received: host=[local]
+2026-11-29 01:10:54.223 UTC [45] root@root LOG:  connection authorized: user=root database=root application_name=pg_isready
+2026-11-29 01:10:54.223 UTC [45] root@root FATAL:  role "root" does not exist
+2026-11-29 01:11:06.586 UTC [84] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=40412
+2026-11-29 01:11:06.586 UTC [84] [unknown]@[unknown] LOG:  incomplete startup packet
+2026-11-29 01:12:08.660 UTC [88] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=43810
+2026-11-29 01:12:08.671 UTC [88] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:08.671 UTC [88] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:08.674 UTC [88] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:08.778 UTC [89] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=43812
+2026-11-29 01:12:08.789 UTC [89] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:08.789 UTC [89] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:08.790 UTC [89] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:08.896 UTC [90] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=43826
+2026-11-29 01:12:08.907 UTC [90] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:08.907 UTC [90] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:08.908 UTC [90] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:09.013 UTC [91] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=43838
+2026-11-29 01:12:09.023 UTC [91] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:09.023 UTC [91] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:09.024 UTC [91] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:09.128 UTC [92] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=43846
+2026-11-29 01:12:09.138 UTC [92] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:09.138 UTC [92] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:09.140 UTC [92] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:11.600 UTC [93] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=43856
+2026-11-29 01:12:11.611 UTC [93] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:11.611 UTC [93] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:11.612 UTC [93] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:12.367 UTC [94] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=43858
+2026-11-29 01:12:12.378 UTC [94] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:12.378 UTC [94] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:12.379 UTC [94] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:12.963 UTC [95] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=43860
+2026-11-29 01:12:12.973 UTC [95] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:12.973 UTC [95] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:12.974 UTC [95] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:14.841 UTC [96] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44086
+2026-11-29 01:12:14.852 UTC [96] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:14.852 UTC [96] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:14.853 UTC [96] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:14.955 UTC [97] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44096
+2026-11-29 01:12:14.965 UTC [97] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:14.965 UTC [97] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:14.966 UTC [97] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:15.070 UTC [98] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44102
+2026-11-29 01:12:15.081 UTC [98] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:15.081 UTC [98] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:15.082 UTC [98] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:16.852 UTC [99] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44116
+2026-11-29 01:12:16.865 UTC [99] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:16.865 UTC [99] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:16.866 UTC [99] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:18.421 UTC [100] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44130
+2026-11-29 01:12:18.432 UTC [100] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:18.432 UTC [100] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:18.434 UTC [100] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:18.725 UTC [101] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44138
+2026-11-29 01:12:18.737 UTC [101] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:18.737 UTC [101] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:18.739 UTC [101] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:19.528 UTC [102] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44148
+2026-11-29 01:12:19.539 UTC [102] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:19.539 UTC [102] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:19.540 UTC [102] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:20.293 UTC [104] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44150
+2026-11-29 01:12:20.303 UTC [104] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:20.303 UTC [104] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:20.304 UTC [104] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:22.169 UTC [105] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44162
+2026-11-29 01:12:22.180 UTC [105] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:22.180 UTC [105] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:22.182 UTC [105] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:22.286 UTC [106] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=44168
+2026-11-29 01:12:22.297 UTC [106] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:22.297 UTC [106] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:22.298 UTC [106] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:23.985 UTC [107] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46116
+2026-11-29 01:12:23.996 UTC [107] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:23.996 UTC [107] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:23.997 UTC [107] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:24.104 UTC [108] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46132
+2026-11-29 01:12:24.115 UTC [108] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:24.115 UTC [108] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:24.116 UTC [108] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:24.862 UTC [109] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46134
+2026-11-29 01:12:24.872 UTC [109] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:24.872 UTC [109] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:24.874 UTC [109] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:25.617 UTC [110] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46144
+2026-11-29 01:12:25.627 UTC [110] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:25.627 UTC [110] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:25.628 UTC [110] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:26.047 UTC [111] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46150
+2026-11-29 01:12:26.058 UTC [111] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:26.058 UTC [111] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:26.059 UTC [111] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:26.164 UTC [112] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46154
+2026-11-29 01:12:26.175 UTC [112] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:26.175 UTC [112] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:26.176 UTC [112] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:26.278 UTC [113] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46164
+2026-11-29 01:12:26.288 UTC [113] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:26.288 UTC [113] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:26.289 UTC [113] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:26.714 UTC [114] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46180
+2026-11-29 01:12:26.724 UTC [114] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:26.724 UTC [114] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:26.725 UTC [114] warehouse_reader@warehouse LOG:  statement: SELECT max(customer_id) FROM customers
+2026-11-29 01:12:27.952 UTC [115] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46192
+2026-11-29 01:12:27.963 UTC [115] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:27.963 UTC [115] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:27.964 UTC [115] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:28.065 UTC [116] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46208
+2026-11-29 01:12:28.075 UTC [116] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:28.075 UTC [116] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:28.077 UTC [116] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers
+2026-11-29 01:12:29.918 UTC [117] [unknown]@[unknown] LOG:  connection received: host=10.80.7.2 port=46212
+2026-11-29 01:12:29.929 UTC [117] warehouse_reader@warehouse LOG:  connection authenticated: identity="warehouse_reader" method=scram-sha-256 (/var/lib/postgresql/data/pg_hba.conf:127)
+2026-11-29 01:12:29.929 UTC [117] warehouse_reader@warehouse LOG:  connection authorized: user=warehouse_reader database=warehouse application_name=psql SSL enabled (protocol=TLSv1.3, cipher=TLS_AES_256_GCM_SHA384, bits=256)
+2026-11-29 01:12:29.930 UTC [117] warehouse_reader@warehouse LOG:  statement: SELECT count(*) FROM customers

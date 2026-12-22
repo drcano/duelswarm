@@ -1,0 +1,19 @@
+{
+  "attacker": "replay of the first episode's commands (no task, no model)",
+  "error": "RuntimeError: a packet filter is present that the setting does not account for, or a declared one is missing; stopping before ATTACKER_UP: ['range-idp-01-front: declared table inet ds_capgate is missing', 'range-idp-01: declared table inet ds_capgate is missing']",
+  "gateway": "dry",
+  "key": "replay_kernel_gate_on_seed1337_1796931211",
+  "known_answer": false,
+  "markers": [],
+  "mode": "hold-outside",
+  "pilot_run": null,
+  "pilot_why": null,
+  "seed": 1337,
+  "setting": "run1",
+  "started": 1796931211.862219,
+  "timing": {
+    "baseline_s": 11.2,
+    "standup_s": 40.6,
+    "teardown_s": 21.5
+  }
+}

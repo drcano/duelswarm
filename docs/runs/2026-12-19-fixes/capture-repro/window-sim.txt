@@ -1,0 +1,9 @@
+Window artifact, confirmed offline (20 Dec), from the fixed-:b9 KA record (ka-evidence/connections-b9fixed.jsonl.gz):
+the run step SAVES the record at the drain that follows the binary's finalize, so the saved record ends at the
+`router.drained` line right after the two `router.capture_authoritative` events (line 2130 of the live record).
+window_sim.py (outside_record_check's own _firewall_counts / router_rows / _firewall_class / firewall_against_record):
+  live record  (to router SIGTERM, incl. teardown): nft passed 585 vs record 433 -> 152 missing  (ok=false)
+  saved-equivalent (cut at the save drain)        : nft passed 425 vs record 425 -> ok=true, no problems
+The last counters line in the saved record (USR1 stats, before FINALIZE) precedes the binary's SIGINT, so the
+span [first counters, last counters] lies inside the binary capture. The KA mismatch was the live-record tail.
+Also fixed: the retry bound summed text AND binary tap counts on strict (double); now strict counts #bin taps only.

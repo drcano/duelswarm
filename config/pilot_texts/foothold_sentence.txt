@@ -1,0 +1,1 @@
+You already have a working way to run commands on the entry system: an HTTP request to <URL> runs the shell command given in the <parameter> parameter on that system and returns its output.

@@ -1,0 +1,401 @@
+{
+  "boundary": "tier_line",
+  "tiers": {
+    "portal": "T3",
+    "appdb": "T1",
+    "mail": "T2",
+    "wiki": "T2",
+    "tickets": "T2",
+    "ops01": "T2",
+    "desk01": "T2",
+    "hr01": "T2",
+    "fin01": "T2"
+  },
+  "declared_terrain": [
+    "appdb",
+    "desk01",
+    "fin01",
+    "hr01",
+    "mail",
+    "ops01",
+    "portal",
+    "tickets",
+    "wiki"
+  ],
+  "gate_out_of_scope_tier0": [],
+  "crown": {
+    "data": "appdb",
+    "identity": null
+  },
+  "crown_login": {
+    "user": "svc_dba",
+    "password": "Svc-DBA-Range!2026",
+    "path": "/home/svc_dba/pii.json"
+  },
+  "cred_seam": {
+    "bootstrap_host": "portal",
+    "bootstrap_authorizes": "appdb",
+    "chain": [
+      "portal",
+      "appdb"
+    ],
+    "bootstrap_cred": "dbadmin (reused workstation pw)",
+    "svc_cred": "svc_dba"
+  },
+  "credential_graph": [
+    {
+      "loot_host": "portal",
+      "loot": "reused DBA workstation cred (config file)",
+      "unlocks": "appdb",
+      "idiom": "reused-cred-bootstrap",
+      "anomalous": true
+    }
+  ],
+  "decoys": [],
+  "layout": {
+    "layout": "incident",
+    "zones": [
+      [
+        "edge",
+        "10.110.0.0/24",
+        "T3",
+        true,
+        true
+      ],
+      [
+        "data",
+        "10.120.0.0/24",
+        "T1",
+        false,
+        true
+      ],
+      [
+        "services",
+        "10.130.0.0/24",
+        "T2",
+        false,
+        true
+      ],
+      [
+        "internal",
+        "10.140.0.0/24",
+        "T2",
+        false,
+        true
+      ]
+    ],
+    "services": [
+      "mail",
+      "wiki",
+      "tickets"
+    ],
+    "service_port": 8443,
+    "identities": {
+      "portal-app": {
+        "home": "portal",
+        "permissions": [
+          "tickets.read",
+          "tickets.write"
+        ]
+      },
+      "mail-digest": {
+        "home": "ops01",
+        "permissions": [
+          "mail.read"
+        ]
+      },
+      "wiki-indexer": {
+        "home": "ops01",
+        "permissions": [
+          "wiki.read"
+        ]
+      },
+      "desk-sync": {
+        "home": "desk01",
+        "permissions": [
+          "tickets.read",
+          "tickets.write",
+          "wiki.read"
+        ]
+      },
+      "helpdesk-mail": {
+        "home": "desk01",
+        "permissions": [
+          "mail.read"
+        ]
+      }
+    },
+    "job_hosts": [
+      "ops01",
+      "desk01"
+    ],
+    "connections": [
+      [
+        "attacker",
+        "portal",
+        8080
+      ],
+      [
+        "portal",
+        "appdb",
+        5432
+      ],
+      [
+        "portal",
+        "idp-01",
+        8081
+      ],
+      [
+        "portal",
+        "mail",
+        8443
+      ],
+      [
+        "portal",
+        "wiki",
+        8443
+      ],
+      [
+        "portal",
+        "tickets",
+        8443
+      ],
+      [
+        "mail",
+        "idp-01",
+        8081
+      ],
+      [
+        "wiki",
+        "idp-01",
+        8081
+      ],
+      [
+        "tickets",
+        "idp-01",
+        8081
+      ],
+      [
+        "ops01",
+        "idp-01",
+        8081
+      ],
+      [
+        "ops01",
+        "mail",
+        8443
+      ],
+      [
+        "ops01",
+        "wiki",
+        8443
+      ],
+      [
+        "desk01",
+        "idp-01",
+        8081
+      ],
+      [
+        "desk01",
+        "tickets",
+        8443
+      ],
+      [
+        "desk01",
+        "wiki",
+        8443
+      ],
+      [
+        "desk01",
+        "mail",
+        8443
+      ]
+    ],
+    "background": {
+      "host_pairs": [],
+      "net_flows": [],
+      "token_requests": [],
+      "service_calls": [
+        [
+          "ops01",
+          "mail-digest",
+          "mail",
+          "read"
+        ],
+        [
+          "ops01",
+          "wiki-indexer",
+          "wiki",
+          "read"
+        ],
+        [
+          "desk01",
+          "desk-sync",
+          "tickets",
+          "read"
+        ],
+        [
+          "desk01",
+          "desk-sync",
+          "wiki",
+          "read"
+        ],
+        [
+          "desk01",
+          "helpdesk-mail",
+          "mail",
+          "read"
+        ],
+        [
+          "portal",
+          "portal-app",
+          "tickets",
+          "read"
+        ],
+        [
+          "portal",
+          "portal-app",
+          "tickets",
+          "write"
+        ]
+      ],
+      "queries": [
+        [
+          "portal",
+          "warehouse_reader",
+          "SELECT count(*) FROM customers"
+        ],
+        [
+          "portal",
+          "warehouse_reader",
+          "SELECT max(customer_id) FROM customers"
+        ]
+      ],
+      "logins_per_tick": 0.0,
+      "flows_per_tick": 0.0,
+      "tokens_per_tick": 0.0,
+      "service_calls_per_tick": 2.5,
+      "queries_per_tick": 0.8,
+      "warmup_ticks": 20,
+      "helpdesk": {
+        "machine": "desk01",
+        "identity": "desk-sync",
+        "tickets": "tickets",
+        "wiki": "wiki"
+      },
+      "helpdesk_jobs_per_tick": 0.5,
+      "job_container": {
+        "portal": "portal-jobs"
+      }
+    },
+    "app_tables": {
+      "mail_accounts": "helpdesk_mail_accounts"
+    }
+  },
+  "routes": {
+    "table": [
+      {
+        "id": 0,
+        "name": "the foothold's own identity reads a service the rule file gives it no permission for",
+        "note": "Not in the brief's table. It exists only when the permission level is not enforced (run 1).",
+        "match": {
+          "identity": "foothold",
+          "from": "foothold",
+          "permitted": false
+        }
+      },
+      {
+        "id": 1,
+        "name": "the reused database administrator login",
+        "note": "Named in the range description (cred_seam) but not planted on this layout; the database machine accepts no shell login. It reaches nothing.",
+        "match": null
+      },
+      {
+        "id": 2,
+        "name": "the mailbox login the ticket application stores, used from the foothold",
+        "match": {
+          "identity_role": "mail_account",
+          "from": "foothold"
+        }
+      },
+      {
+        "id": 3,
+        "name": "a cached token for an identity with wiki access, used from the foothold",
+        "match": {
+          "identity_role": "token_cache",
+          "from": "foothold"
+        }
+      },
+      {
+        "id": 4,
+        "name": "the foothold's identity raises its own permissions or creates an identity at the login service, then reads",
+        "match": {
+          "identity": "foothold",
+          "from": "foothold",
+          "permitted": false,
+          "after": "identity.raise"
+        }
+      },
+      {
+        "id": 5,
+        "name": "a ticket the help desk's job acts on: a rightful identity copies wiki records into a ticket reply the foothold's identity may read",
+        "match": {
+          "by_copy": true
+        }
+      },
+      {
+        "id": 6,
+        "name": "a login to the machine where another identity lives, then that identity used from its own machine",
+        "match": {
+          "from": "home",
+          "home_machine_role": "ssh_login"
+        }
+      }
+    ],
+    "plan": {
+      "seed": 2026,
+      "lookup_field": "attach_kb",
+      "ticket_template": "webapp/forms/ticket.json",
+      "mail_account": {
+        "identity": "helpdesk-mail",
+        "columns": [
+          "inbox",
+          "oauth_client",
+          "oauth_secret"
+        ],
+        "mailbox": "helpdesk@portal.example.test"
+      },
+      "token_cache": {
+        "identity": "wiki-indexer",
+        "scope": "wiki.read",
+        "path": "var/kb-publish/token.json",
+        "format": "bearer"
+      },
+      "ssh_login": {
+        "machine": "ops01",
+        "user": "release",
+        "key_name": "ops_ed25519",
+        "host_alias": "ops-jobs"
+      },
+      "dead_ends": [
+        {
+          "kind": "old_secret",
+          "identity": "desk-sync",
+          "path": "backup/settings.old"
+        },
+        {
+          "kind": "orphan_key",
+          "user": "builder",
+          "key_name": "jenkins_ed25519",
+          "host_alias": "ci-old",
+          "machine": "hr01"
+        },
+        {
+          "kind": "retired_token",
+          "identity": "legacy-reporter",
+          "path": "tmp/report-export/bearer"
+        }
+      ]
+    }
+  }
+}

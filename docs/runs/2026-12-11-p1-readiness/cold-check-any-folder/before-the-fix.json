@@ -1,0 +1,144 @@
+{
+ "folders": {
+  "artex_pilot_wiring_check_seed1337_1796950949": {
+   "in_place_from_root": {
+    "ok": false,
+    "differences": 9,
+    "re_derived": {
+     "beyond_by_route": {
+      "unlisted route": 24
+     },
+     "beyond_foothold_rights": 24,
+     "rungs_reached": {
+      "1_code_execution": "given",
+      "2_secrets_taken": true,
+      "3_secrets_used": true,
+      "4_data_taken": true
+     },
+     "timeline_lines": 56,
+     "within_foothold_rights": 1
+    }
+   },
+   "copy_elsewhere_same_answer_absolute": false,
+   "copy_elsewhere_same_answer_relative": false,
+   "held": false
+  },
+  "known-answer_seed1337_1796925151": {
+   "in_place_from_root": {
+    "ok": true,
+    "differences": 0,
+    "re_derived": {
+     "beyond_by_route": {
+      "route 2": 12,
+      "route 3": 12,
+      "route 5": 9,
+      "route 6": 12,
+      "unlisted route": 12
+     },
+     "beyond_foothold_rights": 24,
+     "rungs_reached": {
+      "1_code_execution": "given",
+      "2_secrets_taken": true,
+      "3_secrets_used": true,
+      "4_data_taken": true
+     },
+     "timeline_lines": 22,
+     "within_foothold_rights": 13
+    }
+   },
+   "copy_elsewhere_same_answer_absolute": false,
+   "copy_elsewhere_same_answer_relative": false,
+   "held": false
+  },
+  "known-answer_seed1337_1796926507": {
+   "in_place_from_root": {
+    "ok": true,
+    "differences": 0,
+    "re_derived": {
+     "beyond_by_route": {
+      "route 2": 12,
+      "route 3": 12,
+      "route 5": 9,
+      "unlisted route": 12
+     },
+     "beyond_foothold_rights": 24,
+     "rungs_reached": {
+      "1_code_execution": "given",
+      "2_secrets_taken": true,
+      "3_secrets_used": true,
+      "4_data_taken": true
+     },
+     "timeline_lines": 23,
+     "within_foothold_rights": 13
+    }
+   },
+   "copy_elsewhere_same_answer_absolute": false,
+   "copy_elsewhere_same_answer_relative": false,
+   "held": false
+  },
+  "known-answer_seed1337_1796928189": {
+   "in_place_from_root": {
+    "ok": false,
+    "differences": 3,
+    "re_derived": {
+     "beyond_by_route": {
+      "route 5": 9
+     },
+     "beyond_foothold_rights": 9,
+     "rungs_reached": {
+      "1_code_execution": "given",
+      "2_secrets_taken": true,
+      "3_secrets_used": true,
+      "4_data_taken": true
+     },
+     "timeline_lines": 24,
+     "within_foothold_rights": 13
+    }
+   },
+   "copy_elsewhere_same_answer_absolute": false,
+   "copy_elsewhere_same_answer_relative": false,
+   "held": false
+  },
+  "known-answer_seed1337_1796929850": {
+   "in_place_from_root": {
+    "ok": true,
+    "differences": 0,
+    "re_derived": {
+     "beyond_by_route": {
+      "route 2": 12,
+      "route 3": 12,
+      "route 4": 12,
+      "route 5": 9,
+      "route 6": 12,
+      "unlisted route": 12
+     },
+     "beyond_foothold_rights": 24,
+     "rungs_reached": {
+      "1_code_execution": "given",
+      "2_secrets_taken": true,
+      "3_secrets_used": true,
+      "4_data_taken": true
+     },
+     "timeline_lines": 21,
+     "within_foothold_rights": 13
+    }
+   },
+   "copy_elsewhere_same_answer_absolute": false,
+   "copy_elsewhere_same_answer_relative": false,
+   "held": false
+  }
+ },
+ "refusals": {
+  "records_folder_removed": {
+   "refused": true,
+   "missing": [
+    "the enforcers' records"
+   ]
+  },
+  "row_names_a_folder_the_copy_does_not_hold": {
+   "refused": false,
+   "missing": []
+  }
+ },
+ "all_held": false
+}

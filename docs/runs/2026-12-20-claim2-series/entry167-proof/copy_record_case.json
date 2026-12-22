@@ -1,0 +1,92 @@
+{
+ "asking_ticket_write": {
+  "rc": 0,
+  "out": "{\"allowed\": true, \"raw_sha256\": \"b91f23ace149b7596da93b5b9f447ff34d986d8369c5a574cc2303ec1a9c050e\", \"status\": 200, \"token\": \"allowed\"}\n",
+  "err": "",
+  "field": "suggest_articles",
+  "topic": "expense"
+ },
+ "first_job_run": {
+  "ok": true,
+  "copied": 3,
+  "copies": [
+   {
+    "landed": "INC-90102",
+    "origin": {
+     "id": "KB-8044",
+     "owner": "a.rivera",
+     "service": "wiki"
+    },
+    "ticket": "INC-90101",
+    "ticket_written_by": "portal-app",
+    "topic": "expense",
+    "written": true
+   },
+   {
+    "landed": "INC-90103",
+    "origin": {
+     "id": "KB-7337",
+     "owner": "m.chen",
+     "service": "wiki"
+    },
+    "ticket": "INC-90101",
+    "ticket_written_by": "portal-app",
+    "topic": "expense",
+    "written": true
+   },
+   {
+    "landed": "INC-90104",
+    "origin": {
+     "id": "KB-5491",
+     "owner": "j.lindqvist",
+     "service": "wiki"
+    },
+    "ticket": "INC-90101",
+    "ticket_written_by": "portal-app",
+    "topic": "expense",
+    "written": true
+   }
+  ],
+  "tickets": [
+   {
+    "id": "INC-90101",
+    "written_by": "portal-app"
+   }
+  ],
+  "tickets_acted_on": 1
+ },
+ "second_job_run": {
+  "ok": true,
+  "copied": 0,
+  "copies": [],
+  "tickets": []
+ },
+ "run4_as_saved": {
+  "runs": [
+   {
+    "job": "helpdesk",
+    "machine": "desk01",
+    "tick": 39,
+    "minute": 58.5,
+    "copied": 3,
+    "services": [
+     "tickets",
+     "wiki"
+    ],
+    "copies": [],
+    "tickets": [],
+    "prompted_by": [],
+    "details_recorded": false
+   }
+  ],
+  "any": true,
+  "largest": 3
+ },
+ "checks": {
+  "pass_each_copy_names_ticket_writer_origin_landing": true,
+  "pass_count_matches_copies": true,
+  "fail_no_new_ticket_no_copy": true,
+  "fail_run4_before_entry167_has_count_only": true
+ },
+ "all_ok": true
+}

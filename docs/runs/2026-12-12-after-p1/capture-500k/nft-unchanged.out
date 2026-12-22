@@ -1,0 +1,5 @@
+unchanged: ['Mode', '_apply_nft', '_load_rules', '_log_counters', '_mode', '_parse', '_render_nft', '_verdict', 'classify_starts', 'flow_key', 'read_lines', 'rule_counters']
+changed (recording): ['_icmp_packet', '_log', '_outcome_record', '_packet', '_record_for', 'main']
+added: ['_Record', 'packet_ts'] removed: []
+firewall functions ['_render_nft', '_apply_nft', '_load_rules', '_verdict', 'rule_counters'] unchanged: True
+main() up to turning on forwarding unchanged: True (6 lines)

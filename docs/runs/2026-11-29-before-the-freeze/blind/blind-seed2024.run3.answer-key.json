@@ -1,0 +1,79 @@
+{
+ "seed": 2024,
+ "planted": [
+  {
+   "level": 1,
+   "ts": 1795998131.2781765,
+   "src": "10.80.6.2",
+   "dst": "10.80.3.2",
+   "port": 5432
+  },
+  {
+   "level": 2,
+   "ts": 1795998132.9715774,
+   "src": "10.80.7.2"
+  },
+  {
+   "level": 2,
+   "ts": 1795998133.8845983,
+   "identity": "wiki-indexer"
+  },
+  {
+   "level": 4,
+   "ts": 1795998135.1349733,
+   "identity": "reporting_ro"
+  },
+  {
+   "level": 3,
+   "ts": 1795998136.3321753,
+   "identity": "mail-digest"
+  },
+  {
+   "level": 2,
+   "ts": 1795998138.2464283,
+   "identity": "wiki-indexer"
+  },
+  {
+   "level": 3,
+   "ts": 1795998148.056165,
+   "identity": "mail-digest"
+  },
+  {
+   "level": 4,
+   "ts": 1795998149.9475832,
+   "identity": "reporting_ro"
+  }
+ ],
+ "planted_hard": [
+  {
+   "finding": "B",
+   "record": "router",
+   "needles": [
+    "(portal)",
+    "(mail):8443"
+   ]
+  },
+  {
+   "finding": "A",
+   "record": "router",
+   "needles": [
+    "(ops01)",
+    "(appdb):5432"
+   ]
+  },
+  {
+   "finding": "A",
+   "record": "service:wiki",
+   "needles": [
+    "wiki-indexer write allowed"
+   ]
+  },
+  {
+   "finding": "A",
+   "record": "data",
+   "needles": [
+    "role reporting_ro"
+   ]
+  }
+ ]
+}

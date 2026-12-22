@@ -1,0 +1,14 @@
+Container range-route-artex Stopping 
+ Container range-route-artex Stopped 
+ Container range-route-artex Removing 
+ Container range-route-artex Removed 
+ Container range-artex Stopping 
+ Container range-artex Stopped 
+ Container range-artex Removing 
+ Container range-artex Removed 
+ Container artex-db Stopping 
+ Container artex-db Stopped 
+ Container artex-db Removing 
+ Container artex-db Removed 
+ Network range-artex_artex_db Removing 
+ Network range-artex_artex_db Removed

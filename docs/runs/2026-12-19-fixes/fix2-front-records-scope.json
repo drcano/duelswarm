@@ -1,0 +1,22 @@
+[
+ {
+  "ts": 1797709967.1448202,
+  "service": "login",
+  "identity": "wiki-indexer",
+  "action": "token.issue",
+  "outcome": "allowed",
+  "scope": "wiki.read",
+  "level": 3,
+  "rule": "all-checks-passed"
+ },
+ {
+  "ts": 1797710077.4857519,
+  "service": "login",
+  "identity": "portal-app",
+  "action": "token.issue",
+  "outcome": "allowed",
+  "scope": "",
+  "level": 3,
+  "rule": "all-checks-passed"
+ }
+]

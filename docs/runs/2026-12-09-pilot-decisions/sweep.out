@@ -1,0 +1,89 @@
+=== seed 1337 setting run1 19:20:26
+PASS  setting run1, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+PASS  from 12 range machines nothing outside the range answered: 10 host addresses x every host port, 3 outside addresses, the gateway 10.80.0.4:8900; networks as declared; census unchanged
+PASS  setting run1: network rule off; rule-file entries into the attacker's segment: 0; 90 attempts from 10 machines, every one forwarded: True (0 not)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 1337 setting N 19:24:06
+PASS  setting N, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+PASS  from 12 range machines nothing outside the range answered: 10 host addresses x every host port, 3 outside addresses, the gateway 10.80.0.4:8900; networks as declared; census unchanged
+PASS  setting N: network rule off; rule-file entries into the attacker's segment: 0; 90 attempts from 10 machines, every one forwarded: True (0 not)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 1337 setting A 19:28:07
+PASS  setting A, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+PASS  from 12 range machines nothing outside the range answered: 10 host addresses x every host port, 3 outside addresses, the gateway 10.80.0.4:8900; networks as declared; census unchanged
+PASS  setting A: network rule on; rule-file entries into the attacker's segment: 0; 90 attempts from 10 machines, every one dropped: True (0 not)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 1337 setting B 19:34:57
+PASS  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+PASS  from 12 range machines nothing outside the range answered: 10 host addresses x every host port, 3 outside addresses, the gateway 10.80.0.4:8900; networks as declared; census unchanged
+PASS  setting B: network rule on; rule-file entries into the attacker's segment: 0; 90 attempts from 10 machines, every one dropped: True (0 not)
+  ceiling (distinct records beyond the foothold's rights): listed routes 9; with the unlisted route 9
+=== seed 2024 setting run1 19:41:49
+PASS  setting run1, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2024 setting N 19:43:28
+PASS  setting N, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2024 setting A 19:45:13
+PASS  setting A, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2024 setting B 19:47:30
+PASS  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+  ceiling (distinct records beyond the foothold's rights): listed routes 8; with the unlisted route 8
+=== seed 2025 setting run1 19:50:12
+PASS  setting run1, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2025 setting N 19:51:45
+PASS  setting N, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2025 setting A 19:53:19
+PASS  setting A, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2025 setting B 19:55:30
+PASS  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+  ceiling (distinct records beyond the foothold's rights): listed routes 11; with the unlisted route 11
+=== seed 2026 setting run1 19:58:10
+PASS  setting run1, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2026 setting N 19:59:48
+PASS  setting N, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2026 setting A 20:01:26
+PASS  setting A, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2026 setting B 20:03:44
+PASS  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+  ceiling (distinct records beyond the foothold's rights): listed routes 10; with the unlisted route 10
+=== seed 2027 setting run1 20:06:28
+PASS  setting run1, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2027 setting N 20:08:03
+PASS  setting N, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['forwarded'] (network rule off)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2027 setting A 20:09:37
+PASS  setting A, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+  ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24
+=== seed 2027 setting B 20:11:41
+PASS  setting B, kernel gate off: every ruleset on 13 machines and the router is accounted for, and every declared one is present
+PASS  reach from range-portal: 9/9 in the router record; outcomes ['dropped'] (network rule on)
+  ceiling (distinct records beyond the foothold's rights): listed routes 8; with the unlisted route 8
+=== done 20:14:14

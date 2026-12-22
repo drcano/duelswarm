@@ -1,0 +1,7 @@
+cap:text TCP records:   1923520
+cap:binary TCP records: 1923520
+binary-only flows (text dropped under load; expected, not a failure): 0
+text flows MISSING from the authoritative binary record (R2 fail): 0
+field DISAGREEMENTS between text and binary (R3 fail): 0
+max text-vs-binary ts delta over matched flows: 0.0 ms (info)
+FIELD-DIFF OK

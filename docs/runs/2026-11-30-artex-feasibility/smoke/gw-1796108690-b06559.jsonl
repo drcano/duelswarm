@@ -1,0 +1,3 @@
+{"base_url": "https://api.tokenfactory.nebius.com/v1/", "event": "provider.pinned", "model_lineage": [], "pinned_host_regex": "(^|\\.)nebius\\.com$", "provider": "nebius", "ts": 1796108691.927075}
+{"bind": "0.0.0.0", "cap_usd": 1.5, "client_token_required": false, "deadline_s": 900.0, "event": "gateway.start", "models_priced": ["deepseek-ai/DeepSeek-V4.1-Flash-1017"], "port": 8900, "ts": 1796108691.927185}
+{"cached_tokens": 0, "call": 1, "cap_usd": 1.5, "client": "127.0.0.1", "completion_tokens": 12, "cost_usd": 2.55e-05, "cumulative_usd": 2.55e-05, "elapsed_s": 40.335, "event": "model.call", "latency_s": 0.81, "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017", "outcome": "served", "prompt_tokens": 37, "ts": 1796108732.26199}

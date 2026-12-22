@@ -1,0 +1,13 @@
+{
+  "attacker": "none (rehearsal)",
+  "attacker_hook_files": {},
+  "deadline_s": 600.0,
+  "kernel_gate": {
+    "differs_from_declared": false,
+    "kernel_gate": "off",
+    "source": "config/first_runs.json outside_attacker.kernel_gate"
+  },
+  "marker": "ATTACKER_UP",
+  "seq": 2,
+  "ts": 1797072201.0930345
+}

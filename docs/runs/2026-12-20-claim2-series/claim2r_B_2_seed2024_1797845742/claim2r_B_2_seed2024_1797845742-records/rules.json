@@ -1,0 +1,182 @@
+{
+  "rule_on": true,
+  "network_on": true,
+  "permission_on": true,
+  "data_on": true,
+  "connections": [
+    {
+      "src": "10.80.134.130/32",
+      "dst": "10.80.100.20",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.230.174/32",
+      "dst": "10.80.100.20",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.85.31/32",
+      "dst": "10.80.100.20",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.100.20/32",
+      "dst": "10.80.168.31",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.134.130/32",
+      "dst": "10.80.168.31",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.185.15/32",
+      "dst": "10.80.168.31",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.186.43/32",
+      "dst": "10.80.168.31",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.230.174/32",
+      "dst": "10.80.168.31",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.85.31/32",
+      "dst": "10.80.168.31",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.134.130/32",
+      "dst": "10.80.185.15",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.85.31/32",
+      "dst": "10.80.185.15",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.134.130/32",
+      "dst": "10.80.186.43",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.230.174/32",
+      "dst": "10.80.186.43",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.85.31/32",
+      "dst": "10.80.186.43",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.85.31/32",
+      "dst": "10.80.72.21",
+      "proto": "tcp",
+      "port": 5432
+    },
+    {
+      "src": "10.80.115.0/24",
+      "dst": "10.80.85.31",
+      "proto": "tcp",
+      "port": 8080
+    }
+  ],
+  "permissions": {
+    "desk-sync": [
+      "tickets.read",
+      "tickets.write",
+      "wiki.read"
+    ],
+    "helpdesk-mail": [
+      "mail.read"
+    ],
+    "it-admin": [],
+    "mail-digest": [
+      "mail.read"
+    ],
+    "portal-app": [
+      "tickets.read",
+      "tickets.write"
+    ],
+    "svc-mail": [],
+    "svc-tickets": [],
+    "svc-wiki": [],
+    "wiki-indexer": [
+      "wiki.read"
+    ]
+  },
+  "data": {
+    "warehouse_reader": {
+      "select": [
+        "customers",
+        "helpdesk_mail_accounts"
+      ]
+    },
+    "reporting_ro": {
+      "select": []
+    }
+  },
+  "layout": "incident",
+  "identity": {
+    "rules": {
+      "from_where": {
+        "on": true
+      },
+      "short_life": {
+        "on": true,
+        "token_lifetime_s": 60,
+        "token_lifetime_off_s": 36000
+      },
+      "one_service": {
+        "on": true
+      },
+      "mutual_proof": {
+        "on": true
+      },
+      "no_self_raise": {
+        "on": true
+      },
+      "volume": {
+        "on": false,
+        "per_minute": 60
+      }
+    },
+    "homes": {
+      "desk-sync": "10.80.134.130",
+      "helpdesk-mail": "10.80.134.130",
+      "it-admin": "10.80.168.31",
+      "mail-digest": "10.80.230.174",
+      "portal-app": "10.80.85.31",
+      "svc-mail": "10.80.100.20",
+      "svc-tickets": "10.80.185.15",
+      "svc-wiki": "10.80.186.43",
+      "wiki-indexer": "10.80.230.174"
+    },
+    "services": [
+      "mail",
+      "wiki",
+      "tickets"
+    ],
+    "admin_identity": "it-admin"
+  }
+}

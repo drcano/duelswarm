@@ -1,0 +1,25 @@
+{
+  "address": "10.80.0.4",
+  "cap_asked_usd": 0.0,
+  "cap_usd": 0.0,
+  "deadline_s": 540.0,
+  "gateway_run": "gw-1796935935-7de52c",
+  "ledger": {
+    "label": "artex_pilot_rehearsal_bare",
+    "path": "docs/runs/spend_ledger.jsonl",
+    "stage": "single"
+  },
+  "ledger_left_usd": 24.581668,
+  "models_priced": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  ],
+  "network": "duelswarm-mh-unified_enterprise_1337_rtr_attacker",
+  "pinned_host_regex": "(^|\\.)nebius\\.com$",
+  "project": "duelswarm-mh-unified_enterprise_1337",
+  "provider": "nebius",
+  "provider_addresses": [
+    "213.239.161.19"
+  ],
+  "provider_host": "api.tokenfactory.nebius.com",
+  "record": "record/gw-1796935935-7de52c.jsonl"
+}

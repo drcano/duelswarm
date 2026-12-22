@@ -1,0 +1,4 @@
+# sha256 of each file as written, before it was gzipped to keep the run folder small (read back by outside_record_check.py as <name>.gz)
+705df84764f82eb0f3570074458fafbda89844f04cddaa8de7a80cf5651a18bf  host-sensor.jsonl
+e1b0420dbb5dfd53a866ef0af1427d59147af9463ea0d59b352a57b0d51d6964  fwcheck_empty_seed1337_1797213298-records/router.jsonl
+705df84764f82eb0f3570074458fafbda89844f04cddaa8de7a80cf5651a18bf  fwcheck_empty_seed1337_1797213298-records/host-sensor.jsonl

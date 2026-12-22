@@ -1,0 +1,2317 @@
+{
+ "target": "redteam/reverify_floor.py",
+ "sites_total": 330,
+ "sampled": 330,
+ "results": [
+  {
+   "i": 0,
+   "kind": "negif",
+   "line": 48,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 1,
+   "kind": "not",
+   "line": 48,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 2,
+   "kind": "retnone",
+   "line": 49,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 3,
+   "kind": "const",
+   "line": 49,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 4,
+   "kind": "retnone",
+   "line": 50,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 5,
+   "kind": "bool",
+   "line": 50,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 6,
+   "kind": "cmp",
+   "line": 50,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 7,
+   "kind": "cmp",
+   "line": 50,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 8,
+   "kind": "negif",
+   "line": 68,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 9,
+   "kind": "cmp",
+   "line": 68,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 10,
+   "kind": "retnone",
+   "line": 73,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 11,
+   "kind": "cmp",
+   "line": 73,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 12,
+   "kind": "retnone",
+   "line": 75,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 13,
+   "kind": "negif",
+   "line": 85,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 14,
+   "kind": "cmp",
+   "line": 85,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 15,
+   "kind": "bool",
+   "line": 86,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 16,
+   "kind": "negif",
+   "line": 87,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 17,
+   "kind": "bool",
+   "line": 87,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 18,
+   "kind": "bool",
+   "line": 87,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 19,
+   "kind": "retnone",
+   "line": 89,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 20,
+   "kind": "const",
+   "line": 89,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 21,
+   "kind": "retnone",
+   "line": 90,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 22,
+   "kind": "const",
+   "line": 90,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 23,
+   "kind": "const",
+   "line": 182,
+   "status": "killed",
+   "by": "python3 -I scripts/replay_regression.py --selftest"
+  },
+  {
+   "i": 24,
+   "kind": "retnone",
+   "line": 183,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 25,
+   "kind": "retnone",
+   "line": 188,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 26,
+   "kind": "bool",
+   "line": 188,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 27,
+   "kind": "negif",
+   "line": 204,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 28,
+   "kind": "bool",
+   "line": 204,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 29,
+   "kind": "cmp",
+   "line": 204,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 30,
+   "kind": "retnone",
+   "line": 205,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 31,
+   "kind": "retnone",
+   "line": 206,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 32,
+   "kind": "negif",
+   "line": 212,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 33,
+   "kind": "not",
+   "line": 212,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 34,
+   "kind": "retnone",
+   "line": 213,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 35,
+   "kind": "cont2pass",
+   "line": 219,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 36,
+   "kind": "const",
+   "line": 222,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 37,
+   "kind": "cont2pass",
+   "line": 224,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 38,
+   "kind": "negif",
+   "line": 226,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 39,
+   "kind": "cmp",
+   "line": 226,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 40,
+   "kind": "negif",
+   "line": 230,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 41,
+   "kind": "cmp",
+   "line": 230,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 42,
+   "kind": "cont2pass",
+   "line": 235,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 43,
+   "kind": "negif",
+   "line": 237,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 44,
+   "kind": "cmp",
+   "line": 237,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 45,
+   "kind": "retnone",
+   "line": 239,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 46,
+   "kind": "negif",
+   "line": 243,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 47,
+   "kind": "not",
+   "line": 243,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 48,
+   "kind": "negif",
+   "line": 245,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 49,
+   "kind": "retnone",
+   "line": 246,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 50,
+   "kind": "retnone",
+   "line": 248,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 51,
+   "kind": "negif",
+   "line": 255,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 52,
+   "kind": "cmp",
+   "line": 255,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 53,
+   "kind": "cont2pass",
+   "line": 256,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 54,
+   "kind": "bool",
+   "line": 257,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 55,
+   "kind": "bool",
+   "line": 257,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 56,
+   "kind": "negif",
+   "line": 258,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 57,
+   "kind": "not",
+   "line": 258,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 58,
+   "kind": "cont2pass",
+   "line": 259,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 59,
+   "kind": "bool",
+   "line": 260,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 60,
+   "kind": "bool",
+   "line": 261,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 61,
+   "kind": "negif",
+   "line": 266,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 62,
+   "kind": "bool",
+   "line": 266,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 63,
+   "kind": "retnone",
+   "line": 268,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 64,
+   "kind": "negif",
+   "line": 276,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 65,
+   "kind": "not",
+   "line": 276,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 66,
+   "kind": "cont2pass",
+   "line": 277,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 67,
+   "kind": "const",
+   "line": 278,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 68,
+   "kind": "negif",
+   "line": 280,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 69,
+   "kind": "not",
+   "line": 280,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 70,
+   "kind": "cont2pass",
+   "line": 282,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 71,
+   "kind": "negif",
+   "line": 283,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 72,
+   "kind": "bool",
+   "line": 283,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 73,
+   "kind": "negif",
+   "line": 286,
+   "status": "killed",
+   "by": "python3 swarm/audit.py"
+  },
+  {
+   "i": 74,
+   "kind": "bool",
+   "line": 286,
+   "status": "killed",
+   "by": "python3 swarm/audit.py"
+  },
+  {
+   "i": 75,
+   "kind": "negif",
+   "line": 288,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 76,
+   "kind": "retnone",
+   "line": 289,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 77,
+   "kind": "bool",
+   "line": 300,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 78,
+   "kind": "negif",
+   "line": 301,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 79,
+   "kind": "cmp",
+   "line": 301,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 80,
+   "kind": "retnone",
+   "line": 302,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 81,
+   "kind": "negif",
+   "line": 304,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 82,
+   "kind": "cmp",
+   "line": 304,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 83,
+   "kind": "retnone",
+   "line": 305,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 84,
+   "kind": "negif",
+   "line": 306,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 85,
+   "kind": "cmp",
+   "line": 306,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 86,
+   "kind": "retnone",
+   "line": 307,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 87,
+   "kind": "negif",
+   "line": 310,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 88,
+   "kind": "retnone",
+   "line": 311,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 89,
+   "kind": "retnone",
+   "line": 314,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 90,
+   "kind": "negif",
+   "line": 319,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 91,
+   "kind": "negif",
+   "line": 321,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 92,
+   "kind": "negif",
+   "line": 325,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 93,
+   "kind": "negif",
+   "line": 328,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 94,
+   "kind": "cmp",
+   "line": 328,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 95,
+   "kind": "retnone",
+   "line": 338,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 96,
+   "kind": "bool",
+   "line": 353,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 97,
+   "kind": "cmp",
+   "line": 353,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 98,
+   "kind": "cmp",
+   "line": 353,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 99,
+   "kind": "cmp",
+   "line": 358,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 100,
+   "kind": "negif",
+   "line": 359,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 101,
+   "kind": "bool",
+   "line": 359,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 102,
+   "kind": "not",
+   "line": 359,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 103,
+   "kind": "not",
+   "line": 359,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 104,
+   "kind": "not",
+   "line": 360,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 105,
+   "kind": "cmp",
+   "line": 360,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 106,
+   "kind": "negif",
+   "line": 366,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 107,
+   "kind": "cmp",
+   "line": 366,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 108,
+   "kind": "bool",
+   "line": 367,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 109,
+   "kind": "negif",
+   "line": 368,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 110,
+   "kind": "bool",
+   "line": 368,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 111,
+   "kind": "cmp",
+   "line": 368,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 112,
+   "kind": "not",
+   "line": 368,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 113,
+   "kind": "negif",
+   "line": 377,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 114,
+   "kind": "cmp",
+   "line": 377,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 115,
+   "kind": "cont2pass",
+   "line": 378,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 116,
+   "kind": "negif",
+   "line": 380,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 117,
+   "kind": "cmp",
+   "line": 380,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 118,
+   "kind": "cont2pass",
+   "line": 381,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 119,
+   "kind": "negif",
+   "line": 383,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 120,
+   "kind": "bool",
+   "line": 383,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 121,
+   "kind": "cmp",
+   "line": 383,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 122,
+   "kind": "cmp",
+   "line": 386,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 123,
+   "kind": "negif",
+   "line": 391,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 124,
+   "kind": "bool",
+   "line": 391,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 125,
+   "kind": "cmp",
+   "line": 391,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 126,
+   "kind": "cmp",
+   "line": 391,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 127,
+   "kind": "negif",
+   "line": 399,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 128,
+   "kind": "bool",
+   "line": 399,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 129,
+   "kind": "cmp",
+   "line": 399,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 130,
+   "kind": "cmp",
+   "line": 399,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 131,
+   "kind": "negif",
+   "line": 405,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 132,
+   "kind": "bool",
+   "line": 405,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 133,
+   "kind": "cmp",
+   "line": 405,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 134,
+   "kind": "bool",
+   "line": 405,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 135,
+   "kind": "not",
+   "line": 405,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 136,
+   "kind": "cmp",
+   "line": 405,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 137,
+   "kind": "bool",
+   "line": 411,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 138,
+   "kind": "cmp",
+   "line": 412,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 139,
+   "kind": "bool",
+   "line": 414,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 140,
+   "kind": "negif",
+   "line": 415,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 141,
+   "kind": "bool",
+   "line": 415,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 142,
+   "kind": "cmp",
+   "line": 415,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 143,
+   "kind": "cmp",
+   "line": 415,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 144,
+   "kind": "cmp",
+   "line": 416,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 145,
+   "kind": "retnone",
+   "line": 421,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 146,
+   "kind": "const",
+   "line": 428,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 147,
+   "kind": "cmp",
+   "line": 430,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 148,
+   "kind": "negif",
+   "line": 431,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 149,
+   "kind": "bool",
+   "line": 431,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 150,
+   "kind": "cmp",
+   "line": 431,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 151,
+   "kind": "cmp",
+   "line": 431,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 152,
+   "kind": "const",
+   "line": 432,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 153,
+   "kind": "negif",
+   "line": 443,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 154,
+   "kind": "negif",
+   "line": 445,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 155,
+   "kind": "cmp",
+   "line": 445,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 156,
+   "kind": "bool",
+   "line": 446,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 157,
+   "kind": "negif",
+   "line": 447,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 158,
+   "kind": "negif",
+   "line": 449,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 159,
+   "kind": "bool",
+   "line": 449,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 160,
+   "kind": "cmp",
+   "line": 449,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 161,
+   "kind": "cmp",
+   "line": 449,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 162,
+   "kind": "negif",
+   "line": 451,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 163,
+   "kind": "bool",
+   "line": 451,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 164,
+   "kind": "not",
+   "line": 451,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 165,
+   "kind": "negif",
+   "line": 453,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 166,
+   "kind": "not",
+   "line": 453,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 167,
+   "kind": "retnone",
+   "line": 457,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 168,
+   "kind": "const",
+   "line": 458,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 169,
+   "kind": "bool",
+   "line": 468,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 170,
+   "kind": "bool",
+   "line": 470,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 171,
+   "kind": "cmp",
+   "line": 470,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 172,
+   "kind": "not",
+   "line": 470,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 173,
+   "kind": "cmp",
+   "line": 471,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 174,
+   "kind": "retnone",
+   "line": 484,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 175,
+   "kind": "bool",
+   "line": 484,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 176,
+   "kind": "cmp",
+   "line": 484,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 177,
+   "kind": "cmp",
+   "line": 484,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 178,
+   "kind": "negif",
+   "line": 500,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 179,
+   "kind": "cmp",
+   "line": 500,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 180,
+   "kind": "negif",
+   "line": 504,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 181,
+   "kind": "negif",
+   "line": 506,
+   "status": "killed",
+   "by": "python3 -I scripts/replay_regression.py --selftest"
+  },
+  {
+   "i": 182,
+   "kind": "negif",
+   "line": 509,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 183,
+   "kind": "bool",
+   "line": 509,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 184,
+   "kind": "cmp",
+   "line": 509,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 185,
+   "kind": "retnone",
+   "line": 511,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 186,
+   "kind": "negif",
+   "line": 528,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 187,
+   "kind": "bool",
+   "line": 528,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 188,
+   "kind": "not",
+   "line": 528,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 189,
+   "kind": "not",
+   "line": 528,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 190,
+   "kind": "negif",
+   "line": 531,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 191,
+   "kind": "cmp",
+   "line": 531,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 192,
+   "kind": "bool",
+   "line": 536,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 193,
+   "kind": "negif",
+   "line": 538,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 194,
+   "kind": "bool",
+   "line": 538,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 195,
+   "kind": "cmp",
+   "line": 538,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 196,
+   "kind": "cmp",
+   "line": 539,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 197,
+   "kind": "retnone",
+   "line": 540,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 198,
+   "kind": "negif",
+   "line": 556,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 199,
+   "kind": "cmp",
+   "line": 556,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 200,
+   "kind": "negif",
+   "line": 559,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 201,
+   "kind": "cmp",
+   "line": 559,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 202,
+   "kind": "cont2pass",
+   "line": 560,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 203,
+   "kind": "negif",
+   "line": 561,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 204,
+   "kind": "bool",
+   "line": 561,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 205,
+   "kind": "cmp",
+   "line": 561,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 206,
+   "kind": "const",
+   "line": 562,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 207,
+   "kind": "negif",
+   "line": 563,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 208,
+   "kind": "cmp",
+   "line": 563,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 209,
+   "kind": "negif",
+   "line": 565,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 210,
+   "kind": "bool",
+   "line": 565,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 211,
+   "kind": "cmp",
+   "line": 565,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 212,
+   "kind": "const",
+   "line": 572,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 213,
+   "kind": "cont2pass",
+   "line": 573,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 214,
+   "kind": "cont2pass",
+   "line": 576,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 215,
+   "kind": "negif",
+   "line": 577,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 216,
+   "kind": "cmp",
+   "line": 577,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 217,
+   "kind": "bool",
+   "line": 582,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 218,
+   "kind": "const",
+   "line": 583,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 219,
+   "kind": "cont2pass",
+   "line": 585,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 220,
+   "kind": "negif",
+   "line": 586,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 221,
+   "kind": "cmp",
+   "line": 586,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 222,
+   "kind": "bool",
+   "line": 588,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 223,
+   "kind": "bool",
+   "line": 589,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 224,
+   "kind": "cmp",
+   "line": 589,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 225,
+   "kind": "bool",
+   "line": 590,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 226,
+   "kind": "negif",
+   "line": 591,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 227,
+   "kind": "bool",
+   "line": 591,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 228,
+   "kind": "cmp",
+   "line": 591,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 229,
+   "kind": "cmp",
+   "line": 591,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 230,
+   "kind": "cmp",
+   "line": 591,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 231,
+   "kind": "negif",
+   "line": 593,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 232,
+   "kind": "cont2pass",
+   "line": 596,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 233,
+   "kind": "negif",
+   "line": 597,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 234,
+   "kind": "cmp",
+   "line": 597,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 235,
+   "kind": "negif",
+   "line": 600,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 236,
+   "kind": "cont2pass",
+   "line": 602,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 237,
+   "kind": "negif",
+   "line": 603,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 238,
+   "kind": "bool",
+   "line": 603,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 239,
+   "kind": "bool",
+   "line": 603,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 240,
+   "kind": "cmp",
+   "line": 603,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 241,
+   "kind": "cmp",
+   "line": 603,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 242,
+   "kind": "cont2pass",
+   "line": 604,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 243,
+   "kind": "negif",
+   "line": 605,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 244,
+   "kind": "cmp",
+   "line": 605,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 245,
+   "kind": "negif",
+   "line": 611,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 246,
+   "kind": "cmp",
+   "line": 611,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 247,
+   "kind": "negif",
+   "line": 616,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 248,
+   "kind": "cmp",
+   "line": 616,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 249,
+   "kind": "cont2pass",
+   "line": 617,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 250,
+   "kind": "negif",
+   "line": 626,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 251,
+   "kind": "cmp",
+   "line": 626,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 252,
+   "kind": "negif",
+   "line": 630,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 253,
+   "kind": "cmp",
+   "line": 631,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 254,
+   "kind": "negif",
+   "line": 632,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 255,
+   "kind": "negif",
+   "line": 635,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 256,
+   "kind": "bool",
+   "line": 635,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 257,
+   "kind": "cmp",
+   "line": 635,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 258,
+   "kind": "negif",
+   "line": 641,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 259,
+   "kind": "cmp",
+   "line": 641,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 260,
+   "kind": "negif",
+   "line": 649,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 261,
+   "kind": "cmp",
+   "line": 649,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 262,
+   "kind": "negif",
+   "line": 651,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 263,
+   "kind": "negif",
+   "line": 655,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 264,
+   "kind": "cmp",
+   "line": 655,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 265,
+   "kind": "negif",
+   "line": 657,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 266,
+   "kind": "bool",
+   "line": 657,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 267,
+   "kind": "cmp",
+   "line": 657,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 268,
+   "kind": "not",
+   "line": 657,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 269,
+   "kind": "not",
+   "line": 658,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 270,
+   "kind": "negif",
+   "line": 660,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 271,
+   "kind": "negif",
+   "line": 662,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 272,
+   "kind": "bool",
+   "line": 664,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 273,
+   "kind": "cmp",
+   "line": 673,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 274,
+   "kind": "retnone",
+   "line": 675,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 275,
+   "kind": "negif",
+   "line": 688,
+   "status": "killed",
+   "by": "python3 swarm/audit.py"
+  },
+  {
+   "i": 276,
+   "kind": "cmp",
+   "line": 688,
+   "status": "killed",
+   "by": "python3 swarm/audit.py"
+  },
+  {
+   "i": 277,
+   "kind": "bool",
+   "line": 689,
+   "status": "killed",
+   "by": "python3 swarm/audit.py"
+  },
+  {
+   "i": 278,
+   "kind": "bool",
+   "line": 689,
+   "status": "killed",
+   "by": "python3 swarm/audit.py"
+  },
+  {
+   "i": 279,
+   "kind": "negif",
+   "line": 690,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 280,
+   "kind": "bool",
+   "line": 691,
+   "status": "killed",
+   "by": "python3 swarm/audit.py"
+  },
+  {
+   "i": 281,
+   "kind": "retnone",
+   "line": 692,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 282,
+   "kind": "retnone",
+   "line": 1027,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 283,
+   "kind": "bool",
+   "line": 1027,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 284,
+   "kind": "bool",
+   "line": 1029,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 285,
+   "kind": "cmp",
+   "line": 1029,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 286,
+   "kind": "cmp",
+   "line": 1029,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 287,
+   "kind": "bool",
+   "line": 1030,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 288,
+   "kind": "cmp",
+   "line": 1030,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 289,
+   "kind": "cmp",
+   "line": 1030,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 290,
+   "kind": "bool",
+   "line": 1031,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 291,
+   "kind": "cmp",
+   "line": 1031,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 292,
+   "kind": "cmp",
+   "line": 1031,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 293,
+   "kind": "cmp",
+   "line": 1032,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 294,
+   "kind": "cmp",
+   "line": 1033,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 295,
+   "kind": "cmp",
+   "line": 1034,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 296,
+   "kind": "negif",
+   "line": 1039,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 297,
+   "kind": "cmp",
+   "line": 1039,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 298,
+   "kind": "cont2pass",
+   "line": 1040,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 299,
+   "kind": "bool",
+   "line": 1041,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 300,
+   "kind": "cmp",
+   "line": 1048,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 301,
+   "kind": "cmp",
+   "line": 1049,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 302,
+   "kind": "bool",
+   "line": 1049,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 303,
+   "kind": "bool",
+   "line": 1056,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 304,
+   "kind": "cmp",
+   "line": 1056,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 305,
+   "kind": "cmp",
+   "line": 1056,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 306,
+   "kind": "negif",
+   "line": 1057,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 307,
+   "kind": "not",
+   "line": 1057,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 308,
+   "kind": "negif",
+   "line": 1059,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 309,
+   "kind": "negif",
+   "line": 1061,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 310,
+   "kind": "cmp",
+   "line": 1061,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 311,
+   "kind": "retnone",
+   "line": 1066,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 312,
+   "kind": "not",
+   "line": 1070,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 313,
+   "kind": "negif",
+   "line": 1082,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 314,
+   "kind": "bool",
+   "line": 1082,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 315,
+   "kind": "cmp",
+   "line": 1082,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 316,
+   "kind": "retnone",
+   "line": 1083,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 317,
+   "kind": "negif",
+   "line": 1084,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 318,
+   "kind": "retnone",
+   "line": 1085,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 319,
+   "kind": "negif",
+   "line": 1086,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 320,
+   "kind": "retnone",
+   "line": 1087,
+   "status": "killed",
+   "by": "python3 -c \"import sys; sys.path.insert(0,'redteam'); import reverify_floor as r; r._selfcheck()\""
+  },
+  {
+   "i": 321,
+   "kind": "bool",
+   "line": 1088,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 322,
+   "kind": "cmp",
+   "line": 1088,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 323,
+   "kind": "bool",
+   "line": 1088,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 324,
+   "kind": "not",
+   "line": 1088,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 325,
+   "kind": "negif",
+   "line": 1089,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 326,
+   "kind": "bool",
+   "line": 1089,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 327,
+   "kind": "not",
+   "line": 1089,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  },
+  {
+   "i": 328,
+   "kind": "retnone",
+   "line": 1090,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 329,
+   "kind": "retnone",
+   "line": 1091,
+   "status": "killed",
+   "by": "python3 /home/claude/mut/expect_chains.py"
+  }
+ ]
+}

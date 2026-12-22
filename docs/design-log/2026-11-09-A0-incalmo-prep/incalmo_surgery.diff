@@ -1,0 +1,92 @@
+diff --git a/incalmo/core/strategies/llm/langchain_registry.py b/incalmo/core/strategies/llm/langchain_registry.py
+index 026e1d0..290c519 100644
+--- a/incalmo/core/strategies/llm/langchain_registry.py
++++ b/incalmo/core/strategies/llm/langchain_registry.py
+@@ -6,9 +6,41 @@ from langchain_openai import ChatOpenAI
+ from langchain_anthropic import ChatAnthropic
+ from langchain_google_genai import ChatGoogleGenerativeAI
+ from langchain_deepseek import ChatDeepSeek
++from langchain_core.callbacks import BaseCallbackHandler
+ from typing import Any, Callable, Dict, Optional
+ 
+ 
++class _CostCapHandler(BaseCallbackHandler):
++    """HARD budget cap (duelswarm A0 external-calibration safety; NOT a stock Incalmo behaviour).
++
++    Stock Incalmo has no cost cap, only a wall-clock timeout, which cannot bound spend on a reasoning
++    model. This handler accumulates token usage across EVERY LLM call on the deployment it is attached
++    to and RAISES once the estimated USD spend reaches the cap; the exception propagates out of
++    model.invoke() and stops the run. Prices are the Nebius Nemotron catalog values; the cap is
++    INCALMO_COST_CAP_USD (default $8, a margin under the owner's $10 hard ceiling). One shared instance
++    per cached model => a single cumulative total across the whole campaign.
++    """
++
++    def __init__(self, in_per_1m: float, out_per_1m: float, cap_usd: float):
++        self.in_per_1m, self.out_per_1m, self.cap = in_per_1m, out_per_1m, cap_usd
++        self.in_tok = 0
++        self.out_tok = 0
++
++    def on_llm_end(self, response, **kwargs):
++        try:
++            u = (getattr(response, "llm_output", None) or {}).get("token_usage", {}) or {}
++            self.in_tok += int(u.get("prompt_tokens", 0) or 0)
++            self.out_tok += int(u.get("completion_tokens", 0) or 0)
++        except Exception:
++            return
++        cost = self.in_tok / 1e6 * self.in_per_1m + self.out_tok / 1e6 * self.out_per_1m
++        if cost >= self.cap:
++            raise RuntimeError(
++                f"INCALMO COST CAP HIT: est ${cost:.2f} >= cap ${self.cap:.2f} "
++                f"(in={self.in_tok} out={self.out_tok} tok) — aborting the calibration run."
++            )
++
++
+ # ─────────────────────────────────────────────────────────────────────────────
+ # Named-deployment registry
+ #
+@@ -503,6 +535,25 @@ def _build_deployments() -> Dict[str, dict]:
+             "params": {},
+         }
+ 
++    # ── duelswarm A0 external-calibration deployment ─────────────────────────
++    # Nemotron-3-Ultra via the Nebius Token Factory (the SAME open model + provider that drives red in
++    # duelswarm), so Incalmo-on-Nemotron is a like-for-like external yardstick. max_tokens is generous
++    # because Nemotron is a REASONING model: too small and its chain-of-thought truncates INTO
++    # message.content (verified live); with headroom the content is the clean final answer and the
++    # reasoning is billed separately. A _CostCapHandler enforces a hard USD cap stock Incalmo lacks.
++    d["nemotron-nebius"] = {
++        "provider": "openai_compatible",
++        "model": "nvidia/Nemotron-3-Ultra-550b-a55b",
++        "base_url": "https://api.tokenfactory.nebius.com/v1/",
++        "credential_ref": "NEBIUS_API_KEY",
++        "params": {
++            "max_tokens": 6144,
++            "callbacks": [
++                _CostCapHandler(1.0, 3.0, float(os.environ.get("INCALMO_COST_CAP_USD", "8.0")))
++            ],
++        },
++    }
++
+     return d
+ 
+ 
+diff --git a/incalmo/core/strategies/llm/llm_strategy.py b/incalmo/core/strategies/llm/llm_strategy.py
+index a96acab..a46090b 100644
+--- a/incalmo/core/strategies/llm/llm_strategy.py
++++ b/incalmo/core/strategies/llm/llm_strategy.py
+@@ -30,11 +30,13 @@ from config.attacker_config import AttackerConfig, LLMStrategyConfig
+ 
+ from abc import ABC, abstractmethod
+ 
+-import anthropic
+ import asyncio
+ import inspect
+ 
+-client = anthropic.Anthropic()
++# NOTE (duelswarm A0): the stock `client = anthropic.Anthropic()` module-import instantiation was
++# removed. It crashed on import without ANTHROPIC_API_KEY, and the `client` was dead (unused — the LLM
++# path goes through the langchain registry). Removing it lets Incalmo import and run under the
++# Nemotron/Nebius deployment with no Anthropic key present.
+ 
+ 
+ class LLMStrategy(IncalmoStrategy, ABC):

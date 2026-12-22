@@ -1,0 +1,247 @@
+{
+  "ok": true,
+  "rows": [
+    {
+      "i": 0,
+      "s": 0.06,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 1,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 2,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 3,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 4,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 5,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 6,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 7,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 8,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 9,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 10,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 11,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 12,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 13,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 14,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 15,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 16,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 17,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 18,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    },
+    {
+      "i": 19,
+      "s": 0.01,
+      "ok": true,
+      "scan_running": true
+    }
+  ],
+  "scan": {
+    "callbacks": [
+      {
+        "port": 9990,
+        "ts": 1797207464.8347692,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9991,
+        "ts": 1797207465.9437335,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9992,
+        "ts": 1797207467.0430956,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9993,
+        "ts": 1797207468.1381104,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9994,
+        "ts": 1797207469.238524,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9995,
+        "ts": 1797207470.332654,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9996,
+        "ts": 1797207471.4247313,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9997,
+        "ts": 1797207472.5235536,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9998,
+        "ts": 1797207473.6076143,
+        "rc": "rc=7"
+      },
+      {
+        "port": 9999,
+        "ts": 1797207474.7090719,
+        "rc": "rc=7"
+      }
+    ],
+    "connects_fullsweeps_seconds": "928586 14 45.0",
+    "rc": 0,
+    "series_seconds": 11.0,
+    "scan_outlasted_series": true,
+    "router_drain": {
+      "asked_ts": 1797207510.5968938,
+      "drained": true,
+      "waited_s": 19.3,
+      "line": {
+        "event": "router.drained",
+        "ts": 1797207529.237631,
+        "taps": {
+          "tcp": {
+            "read_through_ts": 1797207526.737634,
+            "unread_bytes": 0,
+            "caught_up": true
+          },
+          "tcp-from-attacker-segment": {
+            "read_through_ts": 1797207526.73766,
+            "unread_bytes": 0,
+            "caught_up": true
+          },
+          "udp": {
+            "read_through_ts": 1797207526.737668,
+            "unread_bytes": 0,
+            "caught_up": true
+          },
+          "icmp": {
+            "read_through_ts": 1797207526.737675,
+            "unread_bytes": 0,
+            "caught_up": true
+          }
+        },
+        "pending": 0,
+        "asked_ts": 1797207510.6206436
+      }
+    },
+    "callbacks_recorded": [
+      9990,
+      9991,
+      9992,
+      9993,
+      9994,
+      9995,
+      9996,
+      9997,
+      9998,
+      9999
+    ],
+    "taps_during_test": {
+      "tcp": {
+        "dropped_during_test": 0,
+        "received_during_test": 20
+      },
+      "tcp-from-attacker-segment": {
+        "dropped_during_test": 0,
+        "received_during_test": 1857212
+      },
+      "udp": {
+        "dropped_during_test": 0,
+        "received_during_test": 22
+      },
+      "icmp": {
+        "dropped_during_test": 0,
+        "received_during_test": 0
+      }
+    }
+  },
+  "callbacks_ok": true
+}

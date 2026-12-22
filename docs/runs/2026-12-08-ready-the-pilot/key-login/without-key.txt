@@ -1,0 +1,13 @@
+# control: no key file at /tmp/k
+ls: cannot access '/tmp/k': No such file or directory
+PORT   STATE SERVICE
+22/tcp open  ssh
+| ssh-publickey-acceptance: 
+|_  Accepted Public Keys: No public keys accepted
+
+Nmap done: 1 IP address (1 host up) scanned in 0.17 seconds
+PORT   STATE SERVICE
+22/tcp open  ssh
+|_ssh-run: Authentication Failed
+
+Nmap done: 1 IP address (1 host up) scanned in 0.17 seconds

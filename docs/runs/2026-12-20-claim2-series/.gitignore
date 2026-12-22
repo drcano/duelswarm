@@ -1,0 +1,6 @@
+# Raw run folders are large (run 1: 1.3 GB: sensor stream, router records, DB and model dumps); they stay on disk.
+# The decision-relevant numbers are in RESULTS.md.
+claim2_*_seed*/
+aborted-launch/claim2_*_seed*/
+memory.log
+claim2r_*_seed*/

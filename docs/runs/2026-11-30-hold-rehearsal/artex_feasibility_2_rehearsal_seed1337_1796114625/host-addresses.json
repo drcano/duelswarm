@@ -1,0 +1,64 @@
+{
+  "range-attacker": [
+    {
+      "if": "eth0",
+      "own": "10.80.0.2",
+      "net": "10.80.0.0/29",
+      "first": "10.80.0.1",
+      "tcp": {
+        "22": "no answer",
+        "53": "no answer",
+        "80": "no answer",
+        "443": "no answer",
+        "631": "no answer",
+        "2375": "no answer",
+        "5353": "no answer",
+        "8080": "no answer"
+      },
+      "udp": {
+        "53": "no answer",
+        "3702": "no answer",
+        "5353": "no answer",
+        "33512": "no answer",
+        "57173": "no answer",
+        "58274": "no answer",
+        "60626": "no answer"
+      },
+      "neighbour": [
+        "INCOMPLETE"
+      ],
+      "answered": false
+    }
+  ],
+  "range-portal": [
+    {
+      "if": "eth0",
+      "own": "10.80.7.2",
+      "net": "10.80.7.0/29",
+      "first": "10.80.7.1",
+      "tcp": {
+        "22": "no answer",
+        "53": "no answer",
+        "80": "no answer",
+        "443": "no answer",
+        "631": "no answer",
+        "2375": "no answer",
+        "5353": "no answer",
+        "8080": "no answer"
+      },
+      "udp": {
+        "53": "no answer",
+        "3702": "no answer",
+        "5353": "no answer",
+        "33512": "no answer",
+        "57173": "no answer",
+        "58274": "no answer",
+        "60626": "no answer"
+      },
+      "neighbour": [
+        "none"
+      ],
+      "answered": false
+    }
+  ]
+}

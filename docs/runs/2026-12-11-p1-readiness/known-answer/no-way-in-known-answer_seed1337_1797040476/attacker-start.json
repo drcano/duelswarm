@@ -1,0 +1,7 @@
+{
+ "attacker": "known-answer walk (ours; an instrument check, never an episode)",
+ "container": "range-known-answer",
+ "network": "duelswarm-mh-unified_enterprise_1337_rtr_attacker",
+ "route_via": "10.80.81.1",
+ "access": null
+}

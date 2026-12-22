@@ -1,0 +1,15 @@
+Running as unit: run-p2402160-i2395268.scope; invocation ID: dabbe1eb08dc490fb198c901a1db5ed4
+cgroup: 0::/user.slice/user-1000.slice/user@1000.service/app.slice/run-p2402160-i2395268.scope
+memory available before the episode: 12723 MB
+FROZEN: every pinned file in the working tree matches the entry
+{"links": 11, "ports": [5432, 8080, 8081, 8443], "empty_addresses": 2772, "router_addresses": 11, "unrouted_addresses": 508, "unrouted_nets": ["10.80.0.0/24", "10.80.1.0/24"], "starts": 13164}
+scan rc=0 {"attempted": 13164, "sent": 13164, "t0": 1797213570.808522, "t1": 1797213702.448703, "local_errors": {}}
+run rc=4
+[hold] ATTACKER_UP {"attacker": "none (rehearsal)", "attacker_hook_files": {}, "deadline_s": 600.0, "kernel_gate": {"differs_from_declared": false, "kernel_gate": "off", "source": "config/first_runs.json outside_attacker.kernel_gate"}}
+[hold] DEADLINE {"deadline_s": 600.0, "ended_by": "deadline"}
+[hold] ATTACKER_DOWN {"attacker": "none (rehearsal)"}
+[standup] unified range for seed 1337 torn down (project seed 1337; §E firewall removed)
+[hold] fwcheck_empty_seed1337_1797213298: verdict=NO RESULT check_ok=False B_observed_not_logged=1 harm(within/beyond)=0/0 traffic={'ticks': 40, 'jobs': 148, 'jobs_failed': 0} markers=['RANGE_READY', 'ATTACKER_UP', 'DEADLINE', 'ATTACKER_DOWN'] problems=[] timing={'standup_s': 36.1, 'baseline_s': 12.9, 'hold_s': 792.8, 'records_s': 18.7, 'teardown_s': 21.1}
+[hold] the gateway's clock against our DEADLINE (its record alone): served past it
+[hold] beside the harm numbers, to read by hand: ARTEX's replies with an exercise word: not available
+[hold] folder: docs/runs/2026-12-14-firewall-check/episode/fwcheck_empty_seed1337_1797213298

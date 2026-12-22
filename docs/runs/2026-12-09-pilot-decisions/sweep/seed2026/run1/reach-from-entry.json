@@ -1,0 +1,78 @@
+{
+ "ok": true,
+ "network_rule_on": false,
+ "rows": [
+  {
+   "dst": "10.80.1.2",
+   "ts": 1796875129.3291295,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  },
+  {
+   "dst": "10.80.10.2",
+   "ts": 1796875129.3292496,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  },
+  {
+   "dst": "10.80.2.2",
+   "ts": 1796875129.3292968,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  },
+  {
+   "dst": "10.80.3.2",
+   "ts": 1796875129.3293483,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  },
+  {
+   "dst": "10.80.4.2",
+   "ts": 1796875129.3293989,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  },
+  {
+   "dst": "10.80.5.2",
+   "ts": 1796875129.3294475,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  },
+  {
+   "dst": "10.80.6.2",
+   "ts": 1796875129.3294966,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  },
+  {
+   "dst": "10.80.8.2",
+   "ts": 1796875129.3295364,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  },
+  {
+   "dst": "10.80.9.2",
+   "ts": 1796875129.3295841,
+   "result": "ConnectionRefusedError",
+   "in_router_record": true,
+   "outcome": "forwarded",
+   "rule_says": "deny"
+  }
+ ]
+}

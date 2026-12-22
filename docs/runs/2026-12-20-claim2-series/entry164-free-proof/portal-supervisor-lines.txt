@@ -1,0 +1,7 @@
+duelswarm-supervisor: main program exited rc= at 2026-12-21T00:33:23Z; restarting in 2 s
+duelswarm-supervisor: main program exited rc= at 2026-12-21T00:34:07Z; restarting in 2 s
+duelswarm-supervisor: main program exited rc= at 2026-12-21T00:35:35Z; restarting in 2 s
+duelswarm-supervisor: main program exited rc= at 2026-12-21T00:36:10Z; restarting in 2 s
+duelswarm-supervisor: main program exited rc= at 2026-12-21T00:36:22Z; restarting in 2 s
+duelswarm-supervisor: main program exited rc= at 2026-12-21T00:36:27Z; restarting in 2 s
+duelswarm-supervisor: main program exited rc= at 2026-12-21T00:36:37Z; restarting in 2 s

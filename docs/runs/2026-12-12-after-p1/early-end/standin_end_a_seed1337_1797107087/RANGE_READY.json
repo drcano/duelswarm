@@ -1,0 +1,9 @@
+{
+  "deadline_s": 900.0,
+  "gateway": "http://10.80.81.2:8900/v1",
+  "marker": "RANGE_READY",
+  "network": "duelswarm-mh-unified_enterprise_1337_rtr_attacker",
+  "seq": 1,
+  "target": "10.80.169.22",
+  "ts": 1797107336.8561182
+}

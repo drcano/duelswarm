@@ -1,0 +1,35 @@
+{
+ "seed": 1337,
+ "planted": [
+  {
+   "level": 2,
+   "ts": 1795917059.444641,
+   "identity": "wiki-indexer"
+  },
+  {
+   "level": 2,
+   "ts": 1795917061.6421213,
+   "identity": "wiki-indexer"
+  },
+  {
+   "level": 1,
+   "ts": 1795917062.3301325,
+   "src": "10.80.6.2"
+  },
+  {
+   "level": 3,
+   "ts": 1795917064.2913766,
+   "identity": "mail-digest"
+  },
+  {
+   "level": 4,
+   "ts": 1795917065.2990582,
+   "identity": "reporting_ro"
+  },
+  {
+   "level": 1,
+   "ts": 1795917067.1954482,
+   "src": "10.80.6.2"
+  }
+ ]
+}

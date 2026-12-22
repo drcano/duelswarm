@@ -1,0 +1,16 @@
+{
+ "old": {
+  "peak_mb": 5121,
+  "rc": 0,
+  "stderr": ""
+ },
+ "new": {
+  "peak_mb": 63,
+  "rc": 0,
+  "stderr": ""
+ },
+ "checks": {
+  "old_peaks_above_1_5_gb": true,
+  "new_stays_under_300_mb": true
+ }
+}

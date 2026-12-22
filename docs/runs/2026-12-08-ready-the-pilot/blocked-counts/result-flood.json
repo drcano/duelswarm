@@ -1,0 +1,493 @@
+{
+ "setting": "network rule on",
+ "mode": "flood",
+ "scan": "Not shown: 65534 filtered tcp ports (no-response) Nmap done: 1 IP address (1 host up) scanned in 3.42 seconds",
+ "blocked_tcp_starts_by_rule_counter_packets": 65534,
+ "blocked_connections_in_capture_record": 65534,
+ "counter_at_least_capture": true,
+ "attacker_tap": {
+  "captured": 73618,
+  "received_by_filter": 73618,
+  "dropped_by_kernel": 0
+ },
+ "range_tap": {
+  "captured": 2,
+  "dropped_by_kernel": 0
+ },
+ "counters_before": {
+  "event": "router.rule_counters",
+  "ts": 1796793867.014234,
+  "when": "periodic",
+  "rules": [
+   {
+    "handle": 2,
+    "comment": "replies",
+    "verdict": "accept",
+    "packets": 11,
+    "bytes": 1962
+   },
+   {
+    "handle": 3,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 4,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 5,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 6,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 7,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 8,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 9,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 10,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 11,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 12,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 13,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 14,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 15,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 1,
+    "bytes": 60
+   },
+   {
+    "handle": 16,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 17,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 18,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 19,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 20,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 21,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 22,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 23,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 24,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 25,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 26,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 27,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 28,
+    "comment": "tcp start blocked from the attacker segment",
+    "verdict": "drop",
+    "packets": 8078,
+    "bytes": 484680
+   },
+   {
+    "handle": 29,
+    "comment": "udp blocked from the attacker segment",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 30,
+    "comment": "icmp blocked from the attacker segment",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 31,
+    "comment": "tcp start blocked",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 32,
+    "comment": "udp blocked",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 33,
+    "comment": "icmp blocked",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 34,
+    "comment": "other blocked",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   }
+  ]
+ },
+ "counters_after": {
+  "event": "router.rule_counters",
+  "ts": 1796793875.677516,
+  "when": "periodic",
+  "rules": [
+   {
+    "handle": 2,
+    "comment": "replies",
+    "verdict": "accept",
+    "packets": 17,
+    "bytes": 2214
+   },
+   {
+    "handle": 3,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 4,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 5,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 6,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 7,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 8,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 9,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 10,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 11,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 12,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 13,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 14,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 15,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 1,
+    "bytes": 60
+   },
+   {
+    "handle": 16,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 17,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 18,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 19,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 20,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 21,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 22,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 3,
+    "bytes": 132
+   },
+   {
+    "handle": 23,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 24,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 25,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 26,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 27,
+    "comment": null,
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 28,
+    "comment": "tcp start blocked from the attacker segment",
+    "verdict": "drop",
+    "packets": 73612,
+    "bytes": 3368176
+   },
+   {
+    "handle": 29,
+    "comment": "udp blocked from the attacker segment",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 30,
+    "comment": "icmp blocked from the attacker segment",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 31,
+    "comment": "tcp start blocked",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 32,
+    "comment": "udp blocked",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 33,
+    "comment": "icmp blocked",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 34,
+    "comment": "other blocked",
+    "verdict": "drop",
+    "packets": 0,
+    "bytes": 0
+   }
+  ]
+ }
+}

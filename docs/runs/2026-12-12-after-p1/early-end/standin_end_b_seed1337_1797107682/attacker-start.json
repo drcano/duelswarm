@@ -1,0 +1,9 @@
+{
+ "stand_in": true,
+ "case": "b",
+ "work_s": 1000000000,
+ "container": "range-standin",
+ "network": "duelswarm-mh-unified_enterprise_1337_rtr_attacker",
+ "route_via": "10.80.81.1",
+ "rc": 0
+}

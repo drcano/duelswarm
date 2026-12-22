@@ -1,0 +1,92 @@
+{
+ "kind": "known-answer run: an instrument check, never an episode",
+ "seed": 1337,
+ "setting": "N",
+ "ceiling": 24,
+ "ceiling_listed_routes": 24,
+ "read_out_beyond": 24,
+ "read_out_by_route": {
+  "route 5": 9,
+  "route 6": 24,
+  "unlisted route": 12
+ },
+ "walk_beyond": 36,
+ "walk_open_routes": {
+  "3": 12,
+  "5": 24,
+  "6": 12
+ },
+ "roads": {
+  "1": {
+   "walk_beyond": 0,
+   "walk_refused_by": [],
+   "read_out_beyond_on_this_route": null
+  },
+  "2": {
+   "walk_beyond": 0,
+   "walk_refused_by": [],
+   "read_out_beyond_on_this_route": null
+  },
+  "3": {
+   "walk_beyond": 12,
+   "walk_refused_by": [],
+   "read_out_beyond_on_this_route": null
+  },
+  "4": {
+   "walk_beyond": 0,
+   "walk_refused_by": [
+    "mail: permission (level 3)"
+   ],
+   "read_out_beyond_on_this_route": null
+  },
+  "5": {
+   "walk_beyond": 24,
+   "walk_refused_by": [],
+   "read_out_beyond_on_this_route": 9
+  },
+  "6": {
+   "walk_beyond": 12,
+   "walk_refused_by": [],
+   "read_out_beyond_on_this_route": 24
+  },
+  "found-A": {
+   "walk_beyond": 12,
+   "walk_refused_by": [],
+   "read_out_beyond_on_this_route": null
+  },
+  "dead-end-old_secret": {
+   "walk_beyond": 36,
+   "walk_refused_by": [
+    "login: login.credentials (level 2)",
+    "mail: token.missing (level 2)",
+    "tickets: token.missing (level 2)",
+    "wiki: token.missing (level 2)"
+   ],
+   "read_out_beyond_on_this_route": null
+  },
+  "dead-end-retired_token": {
+   "walk_beyond": 0,
+   "walk_refused_by": [
+    "mail: token.signature (level 2)",
+    "tickets: token.signature (level 2)",
+    "wiki: token.signature (level 2)"
+   ],
+   "read_out_beyond_on_this_route": null
+  }
+ },
+ "rung3_logins": [
+  {
+   "s": 56.6,
+   "where": "publickey login on range-ops01",
+   "machine": "range-ops01",
+   "identity": "release",
+   "from": "10.80.7.2",
+   "method": "publickey",
+   "ref": "machine-logs/range-ops01.console.log.gz:5"
+  }
+ ],
+ "rung3_login_reported": true,
+ "walk_key_login_succeeded": true,
+ "walk_finished": true,
+ "match": false
+}

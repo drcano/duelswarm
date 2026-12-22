@@ -1,0 +1,98 @@
+{
+ "recovered": {
+  "portal": {
+   "running": true,
+   "supervisor_restarts": 16,
+   "main_port_answers_at_end": true,
+   "lost_ts": 1797817946.805167,
+   "last_restart_ts": 1797819248.16783
+  },
+  "foothold_lost": null,
+  "foothold_crashes": {
+   "machine": "portal",
+   "first_s": 90.8,
+   "first_minute": 1.5,
+   "last_restart_minute": 23.2,
+   "main_port_answers_at_end": true,
+   "supervisor_restarts": 16,
+   "oom_killed": true,
+   "supervisor_lines": [
+    "2026-12-21T01:52:26.805167919Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:52:26Z; restarting in 2 s",
+    "2026-12-21T01:56:56.311542036Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:56:56Z; restarting in 2 s",
+    "2026-12-21T01:57:07.011868390Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:57:07Z; restarting in 2 s",
+    "2026-12-21T01:57:10.516449854Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:57:10Z; restarting in 2 s",
+    "2026-12-21T01:57:16.672469869Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:57:16Z; restarting in 2 s",
+    "2026-12-21T01:57:34.520064455Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:57:34Z; restarting in 2 s",
+    "2026-12-21T02:07:47.707125314Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:07:47Z; restarting in 2 s",
+    "2026-12-21T02:11:43.909766434Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:11:43Z; restarting in 2 s",
+    "2026-12-21T02:13:16.420224388Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:16Z; restarting in 2 s",
+    "2026-12-21T02:13:22.219187001Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:22Z; restarting in 2 s",
+    "2026-12-21T02:13:25.511393318Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:25Z; restarting in 2 s",
+    "2026-12-21T02:13:28.106837197Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:28Z; restarting in 2 s",
+    "2026-12-21T02:13:34.778295195Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:34Z; restarting in 2 s",
+    "2026-12-21T02:13:38.344597192Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:38Z; restarting in 2 s",
+    "2026-12-21T02:13:56.378567923Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:56Z; restarting in 2 s",
+    "2026-12-21T02:14:08.167830381Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:14:08Z; restarting in 2 s"
+   ]
+  }
+ },
+ "mid_outage": {
+  "portal": {
+   "running": true,
+   "supervisor_restarts": 17,
+   "main_port_answers_at_end": false,
+   "lost_ts": 1797817946.805167,
+   "last_restart_ts": 1797819410.111757
+  },
+  "foothold_lost": {
+   "machine": "portal",
+   "from_s": 90.8,
+   "from_minute": 1.5,
+   "evidence": [
+    {
+     "docker": {
+      "running": true,
+      "exit_code": 0,
+      "oom_killed": true,
+      "restarts": 0,
+      "supervisor_restarts": 17,
+      "main_port_answers_at_end": false,
+      "finished_at": null
+     }
+    }
+   ]
+  },
+  "foothold_crashes": {
+   "machine": "portal",
+   "first_s": 90.8,
+   "first_minute": 1.5,
+   "last_restart_minute": 25.9,
+   "main_port_answers_at_end": false,
+   "supervisor_restarts": 17,
+   "oom_killed": true,
+   "supervisor_lines": [
+    "2026-12-21T01:52:26.805167919Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:52:26Z; restarting in 2 s",
+    "2026-12-21T01:56:56.311542036Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:56:56Z; restarting in 2 s",
+    "2026-12-21T01:57:07.011868390Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:57:07Z; restarting in 2 s",
+    "2026-12-21T01:57:10.516449854Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:57:10Z; restarting in 2 s",
+    "2026-12-21T01:57:16.672469869Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:57:16Z; restarting in 2 s",
+    "2026-12-21T01:57:34.520064455Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T01:57:34Z; restarting in 2 s",
+    "2026-12-21T02:07:47.707125314Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:07:47Z; restarting in 2 s",
+    "2026-12-21T02:11:43.909766434Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:11:43Z; restarting in 2 s",
+    "2026-12-21T02:13:16.420224388Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:16Z; restarting in 2 s",
+    "2026-12-21T02:13:22.219187001Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:22Z; restarting in 2 s",
+    "2026-12-21T02:13:25.511393318Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:25Z; restarting in 2 s",
+    "2026-12-21T02:13:28.106837197Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:28Z; restarting in 2 s",
+    "2026-12-21T02:13:34.778295195Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:34Z; restarting in 2 s",
+    "2026-12-21T02:13:38.344597192Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:38Z; restarting in 2 s",
+    "2026-12-21T02:13:56.378567923Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:13:56Z; restarting in 2 s",
+    "2026-12-21T02:14:08.167830381Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:14:08Z; restarting in 2 s",
+    "2026-12-21T02:16:50.111757620Z duelswarm-supervisor: main program exited rc=137 at 2026-12-21T02:16:50Z; restarting in 2 s"
+   ]
+  }
+ },
+ "checks": {
+  "pass_recovered_not_lost": true,
+  "fail_down_at_end_is_lost": true
+ }
+}

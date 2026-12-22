@@ -1,0 +1,20 @@
+      range-desk01-jobs: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-idp-01-front: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-mail-svc: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-portal-jobs: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-desk01: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-idp-01: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-mail: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-portal: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-tickets-svc: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-hr01: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-ops01-jobs: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-wiki-svc: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-tickets: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-ops01: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-fin01: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-wiki: 48 probes, 0 answered; ['OSError 101', 'timeout']
+      range-appdb: 48 probes, 0 answered; ['OSError 101', 'timeout']
+PASS  from 17 range machines nothing outside the range answered: 7 host addresses x every host port, 3 outside addresses, the gateway (not up); networks as declared; census unchanged
+
+ALL PASS

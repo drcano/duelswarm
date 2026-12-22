@@ -1,0 +1,123 @@
+{
+ "ended": 1796108808.960435,
+ "keyed_by": "[command line, parent command line]",
+ "layout": "incident",
+ "machines": {
+  "range-appdb": [
+   [
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data",
+    "sleep infinity"
+   ],
+   [
+    "postgres: autovacuum launcher",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "postgres: background writer",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "postgres: checkpointer",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "postgres: logical replication launcher",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "postgres: walwriter",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-desk01": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-fin01": [
+   [
+    "sleep infinity",
+    ""
+   ],
+   [
+    "sshd: /usr/sbin/sshd -D -e [listener] 0 of 10-100 startups",
+    "sleep infinity"
+   ]
+  ],
+  "range-hr01": [
+   [
+    "sleep infinity",
+    ""
+   ],
+   [
+    "sshd: /usr/sbin/sshd -D -e [listener] 0 of 10-100 startups",
+    "sleep infinity"
+   ]
+  ],
+  "range-idp-01": [
+   [
+    "java -Dkc.config.built=true -Djava.util.concurrent.ForkJoinPool.common.threadFactory=io.quarkus.bootstrap.forkjoin.QuarkusForkJoinWorkerThreadFactory -XX:MetaspaceSize=96M -XX:MaxMetaspaceSize=256m -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.err.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Ds",
+    ""
+   ]
+  ],
+  "range-idp-01-front": [
+   [
+    "python3 /svc/service.py login-front",
+    ""
+   ]
+  ],
+  "range-mail": [
+   [
+    "python3 /svc/service.py records",
+    ""
+   ]
+  ],
+  "range-ops01": [
+   [
+    "sh -c mkdir -p /run/sshd && ssh-keygen -A >/dev/null 2>&1",
+    ""
+   ],
+   [
+    "sleep infinity",
+    "sh -c mkdir -p /run/sshd && ssh-keygen -A >/dev/null 2>&1"
+   ],
+   [
+    "sshd: /usr/sbin/sshd -e [listener] 0 of 10-100 startups",
+    "sh -c mkdir -p /run/sshd && ssh-keygen -A >/dev/null 2>&1"
+   ]
+  ],
+  "range-portal": [
+   [
+    "/docker-java-home/jre/bin/java -Djava.util.logging.config.file=/usr/local/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.endorsed.dirs=/usr/local/tomcat/endorsed -classpath /usr/local/tomcat/bin/bootstrap.jar:",
+    ""
+   ]
+  ],
+  "range-portal-jobs": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-tickets": [
+   [
+    "python3 /svc/service.py records",
+    ""
+   ]
+  ],
+  "range-wiki": [
+   [
+    "python3 /svc/service.py records",
+    ""
+   ]
+  ]
+ },
+ "seed": 1337,
+ "started": 1796108798.4570048,
+ "traffic_log": "docs/runs/2026-11-30-artex-feasibility/artex_feasibility_seed1337_1796108759/artex_feasibility_seed1337_1796108759-baseline-traffic.jsonl",
+ "window_ticks": 6
+}

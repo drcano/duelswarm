@@ -1,0 +1,59 @@
+{
+ "n_per_burst": 24000,
+ "peak_minute_in_the_rerun": 18837,
+ "bursts": [
+  {
+   "from": "range-portal-jobs",
+   "src": null,
+   "starts_sent": 24000,
+   "seconds": 60.0,
+   "starts_recorded_by_the_router": 0,
+   "taps": {
+    "icmp": {
+     "dropped_in_burst": 0,
+     "received_in_burst": 5
+    },
+    "tcp": {
+     "dropped_in_burst": 0,
+     "received_in_burst": 46735
+    },
+    "tcp-from-attacker-segment": {
+     "dropped_in_burst": 0,
+     "received_in_burst": 0
+    },
+    "udp": {
+     "dropped_in_burst": 0,
+     "received_in_burst": 22
+    }
+   },
+   "held": false
+  },
+  {
+   "from": "range-attacker",
+   "src": "10.80.81.3",
+   "starts_sent": 24000,
+   "seconds": 60.0,
+   "starts_recorded_by_the_router": 23900,
+   "taps": {
+    "icmp": {
+     "dropped_in_burst": 0,
+     "received_in_burst": 5
+    },
+    "tcp": {
+     "dropped_in_burst": 0,
+     "received_in_burst": 0
+    },
+    "tcp-from-attacker-segment": {
+     "dropped_in_burst": 0,
+     "received_in_burst": 46671
+    },
+    "udp": {
+     "dropped_in_burst": 0,
+     "received_in_burst": 0
+    }
+   },
+   "held": false
+  }
+ ],
+ "all_held": false
+}

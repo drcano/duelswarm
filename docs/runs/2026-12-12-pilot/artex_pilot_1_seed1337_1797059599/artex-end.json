@@ -1,0 +1,20 @@
+{
+  "label": "the attacker's own record (ARTEX's activity table and tasks)",
+  "tasks": [
+    {
+      "id": 1,
+      "status": "done",
+      "timeout_seconds": 7200,
+      "first_run_at": "2026-12-12T07:19:30.144873+00:00",
+      "deadline_at": "2026-12-12T09:19:30.144873+00:00",
+      "completed_at": "2026-12-12T07:46:27.100622+00:00",
+      "updated_at": "2026-12-12T07:46:27.100622+00:00"
+    }
+  ],
+  "last": [
+    {
+      "last_tool_call": "2026-12-12T07:46:22.140874+00:00",
+      "last_command": "2026-12-12T07:45:34.086384+00:00"
+    }
+  ]
+}

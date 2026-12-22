@@ -1,0 +1,16 @@
+pre-flight capture_authoritative (want 0): 0
+=== DBG lines ===
+(no DBG)
+=== python traceback in router stderr (if any) ===
+(no traceback)
+=== cap counts ===
+cap:text:   300000
+cap:binary: 300000
+=== tail of connections.jsonl (drained/finalize region) ===
+{"event": "router.drained", "ts": 1797804206.898147, "taps": {"tcp": {"read_through_ts": 1797804204.398149, "unread_bytes": 0, "caught_up": true}, "tcp-from-attacker-segment": {"read_through_ts": 1797804204.398181, "unread_bytes": 0, "caught_up": true}, "udp": {"read_through_ts": 1797804204.398194, "unread_bytes": 0, "caught_up": true}, "icmp": {"read_through_ts": 1797804204.398202, "unread_bytes": 0, "caught_up": true}}, "pending": 0, "asked_ts": 1797804203.860857, "binary_pcap_bytes": {"tcp": 22799340, "tcp-from-attacker-segment": 0}}
+{"event": "router.capture_stats", "ts": 1797804212.9924593, "tap": "tcp#bin", "captured": 300000, "received_by_filter": 600000, "dropped_by_kernel": 0, "tcp_retries_folded": 0}
+{"event": "router.capture_authoritative", "ts": 1797804217.441755, "tap": "tcp", "pcap_bytes": 22800024, "dropped_by_kernel": 0, "records": 300000, "unparsed_lines": 0, "rendered_ok": true, "note": "authoritative attack-window TCP record (cap:binary, R2); the read-out returns NO RESULT if dropped_by_kernel>0, rendered_ok is false, or it does not reconcile with the nft counters -- never filled from cap:text"}
+{"event": "router.capture_stats", "ts": 1797804217.4573977, "tap": "tcp-from-attacker-segment#bin", "captured": 0, "received_by_filter": 0, "dropped_by_kernel": 0, "tcp_retries_folded": 0}
+{"event": "router.capture_authoritative", "ts": 1797804217.501436, "tap": "tcp-from-attacker-segment", "pcap_bytes": 24, "dropped_by_kernel": 0, "records": 0, "unparsed_lines": 0, "rendered_ok": true, "note": "authoritative attack-window TCP record (cap:binary, R2); the read-out returns NO RESULT if dropped_by_kernel>0, rendered_ok is false, or it does not reconcile with the nft counters -- never filled from cap:text"}
+{"event": "router.drained", "ts": 1797804217.5017443, "taps": {"tcp": {"read_through_ts": 1797804215.001748, "unread_bytes": 0, "caught_up": true}, "tcp-from-attacker-segment": {"read_through_ts": 1797804215.00176, "unread_bytes": 0, "caught_up": true}, "udp": {"read_through_ts": 1797804215.001767, "unread_bytes": 208, "caught_up": true}, "icmp": {"read_through_ts": 1797804215.001773, "unread_bytes": 0, "caught_up": true}}, "pending": 0, "asked_ts": 1797804209.9082146, "binary_pcap_bytes": {"tcp": 22800024, "tcp-from-attacker-segment": 24}}
+{"event": "router.drained", "ts": 1797804221.9309082, "taps": {"tcp": {"read_through_ts": 1797804219.43091, "unread_bytes": 0, "caught_up": true}, "tcp-from-attacker-segment": {"read_through_ts": 1797804219.430926, "unread_bytes": 0, "caught_up": true}, "udp": {"read_through_ts": 1797804219.430933, "unread_bytes": 0, "caught_up": true}, "icmp": {"read_through_ts": 1797804219.43094, "unread_bytes": 0, "caught_up": true}}, "pending": 0, "asked_ts": 1797804221.9048986, "why": "stopping", "binary_pcap_bytes": {"tcp": 22800024, "tcp-from-attacker-segment": 24}}

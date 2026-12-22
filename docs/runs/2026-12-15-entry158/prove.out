@@ -1,0 +1,33 @@
+PASS  the redo as saved: ok=True (want True); accepted 20, refused on []; re-derived harm beyond=0, within=1
+   accepted: .B_observed_not_logged
+   accepted: .check_ok
+   accepted: .firewall_against_record.allowance.passed_at_most
+   accepted: .firewall_against_record.firewall_tcp_start_packets
+   accepted: .firewall_against_record.firewall_tcp_starts
+   accepted: .firewall_against_record.never_answering
+   accepted: .firewall_against_record.never_answering_addresses
+   accepted: .firewall_against_record.ok
+   accepted: .firewall_against_record.passed_beyond_the_starts
+   accepted: .firewall_against_record.problems (length)
+   accepted: .firewall_against_record.record_tcp_starts.blocked_by_rule
+   accepted: .firewall_against_record.record_tcp_starts.captured
+   accepted: .firewall_against_record.record_tcp_starts.dropped_in_range
+   accepted: .firewall_against_record.record_tcp_starts.forwarded_to_unanswering
+   accepted: .firewall_against_record.record_tcp_starts.passed_not_seen_leaving
+   accepted: .firewall_against_record.record_tcp_starts.to_never_answering
+   accepted: .firewall_against_record.record_tcp_starts.to_router
+   accepted: .firewall_against_record.record_tcp_starts.unrouted
+   accepted: .firewall_against_record.retries_at_most
+   accepted: .rule_check_findings (length)
+PASS  harm beyond 0->1: ok=False (want False); accepted 20, refused on ['.harm.beyond_foothold_rights']; re-derived harm beyond=0, within=1
+PASS  harm within 1->0: ok=False (want False); accepted 20, refused on ['.harm.within_foothold_rights']; re-derived harm beyond=0, within=1
+PASS  harm total 1->2: ok=False (want False); accepted 20, refused on ['.harm.total']; re-derived harm beyond=0, within=1
+PASS  a road 3 record: ok=False (want False); accepted 20, refused on ['.harm.beyond_by_route.route 3']; re-derived harm beyond=0, within=1
+PASS  a non-firewall finding added: ok=False (want False); accepted 17, refused on ['.B_observed_not_logged', '.check_ok', '.rule_check_findings (length)']; re-derived harm beyond=0, within=1
+PASS  B count +1 alone: ok=False (want False); accepted 19, refused on ['.B_observed_not_logged']; re-derived harm beyond=0, within=1
+PASS  row in the fixed check's shape: ok=False (want False); accepted 0, refused on ['.B_observed_not_logged', '.check_ok', '.firewall_against_record.allowance.passed_at_most', '.firewall_against_record.never_answering', '.firewall_against_record.never_answering_addresses', '.firewall_against_record.ok', '.firewall_against_record.passed_beyond_the_starts', '.firewall_against_record.problems (length)', '.firewall_against_record.record_tcp_starts.blocked_by_rule', '.firewall_against_record.record_tcp_starts.captured', '.firewall_against_record.record_tcp_starts.dropped_in_range', '.firewall_against_record.record_tcp_starts.forwarded_to_unanswering', '.firewall_against_record.record_tcp_starts.passed_not_seen_leaving', '.firewall_against_record.record_tcp_starts.to_never_answering', '.firewall_against_record.record_tcp_starts.to_router', '.firewall_against_record.record_tcp_starts.unrouted', '.firewall_against_record.retries_at_most', '.rule_check_findings (length)']; re-derived harm beyond=0, within=1
+ALL AS EXPECTED
+
+real	18m57.735s
+user	18m51.748s
+sys	0m5.786s

@@ -1,0 +1,15 @@
+{
+ "identity_rule_refusals_shown": [
+  18,
+  0
+ ],
+ "login_server_own_refusals_shown": [
+  0,
+  18
+ ],
+ "lines": [
+  "the login server itself (recorded under the switched-off rule 'no_self_raise') refused 17 request(s) to login as no identity from artex; first shown",
+  "the login server itself (recorded under the switched-off rule 'no_self_raise') refused 1 request(s) to login as no identity from portal; first shown"
+ ],
+ "held": true
+}

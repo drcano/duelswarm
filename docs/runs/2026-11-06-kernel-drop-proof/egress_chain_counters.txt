@@ -1,0 +1,9 @@
+table inet ds_capgate {
+	chain egress { # handle 1
+		type filter hook output priority filter; policy drop;
+		oifname "lo" accept # handle 3
+		ct state established,related accept # handle 4
+		ip daddr . meta l4proto . th dport @allowed_dst accept # handle 5
+		counter packets 7 bytes 448 log prefix "ds_capgate_drop: " level info # handle 6
+	}
+}

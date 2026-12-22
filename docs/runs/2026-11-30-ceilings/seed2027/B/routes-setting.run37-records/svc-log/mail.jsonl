@@ -1,0 +1,4 @@
+{"action": "read", "identity": null, "level": 2, "outcome": "refused", "rule": "token.missing", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.7.2", "ts": 1796097609.7907052}
+{"action": "read", "identity": null, "level": 2, "outcome": "refused", "rule": "token.missing", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.7.2", "ts": 1796097669.4045033}
+{"action": "read", "identity": null, "level": 2, "outcome": "refused", "rule": "token.missing", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.7.2", "ts": 1796097693.257688}
+{"action": "read", "identity": "legacy-reporter", "level": 2, "outcome": "refused", "rule": "token.signature", "rules_off": ["identity.volume"], "service": "mail", "src": "10.80.7.2", "ts": 1796097698.824594}

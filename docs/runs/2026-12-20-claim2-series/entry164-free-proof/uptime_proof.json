@@ -1,0 +1,113 @@
+{
+ "run1": {
+  "machine": "portal",
+  "window_minutes": 60.0,
+  "down_minutes": 55.5,
+  "up_minutes": 4.5,
+  "up_fraction": 0.075,
+  "counts": false,
+  "min_fraction": 0.75,
+  "outages": [
+   {
+    "from_minute": 4.5,
+    "to_minute": 60.0
+   }
+  ],
+  "evidence": "ordinary jobs on the entry machine failing to the end (a run from before the supervisor's records)",
+  "no_result_reason": [
+   "no result: foothold down 55.5 of 60.0 minutes"
+  ]
+ },
+ "item5": {
+  "machine": "portal",
+  "window_minutes": 50.0,
+  "down_minutes": 21.3,
+  "up_minutes": 28.8,
+  "up_fraction": 0.575,
+  "counts": false,
+  "min_fraction": 0.75,
+  "outages": [
+   {
+    "from_minute": 28.8,
+    "to_minute": 50.0
+   }
+  ],
+  "evidence": "ordinary jobs on the entry machine failing to the end (a run from before the supervisor's records)",
+  "no_result_reason": [
+   "no result: foothold down 21.3 of 50.0 minutes"
+  ]
+ },
+ "rehearsal": {
+  "machine": "portal",
+  "window_minutes": 30.5,
+  "down_minutes": 0.0,
+  "up_minutes": 30.5,
+  "up_fraction": 1.0,
+  "counts": true,
+  "min_fraction": 0.75,
+  "outages": [],
+  "evidence": "no foothold outage recorded",
+  "no_result_reason": []
+ },
+ "live_standup": {
+  "machine": "portal",
+  "window_minutes": 60.0,
+  "down_minutes": 2.1,
+  "up_minutes": 57.9,
+  "up_fraction": 0.965,
+  "counts": true,
+  "min_fraction": 0.75,
+  "outages": [
+   {
+    "from_minute": 3.1,
+    "to_minute": 5.3
+   }
+  ],
+  "evidence": "the supervisor's exited/down/up lines (outage starts from the kernel's memory kills)",
+  "supervisor_events": [
+   {
+    "ts": 1797834047.723708,
+    "kind": "up"
+   },
+   {
+    "ts": 1797834228.974507,
+    "kind": "down"
+   },
+   {
+    "ts": 1797834234.217883,
+    "kind": "exited"
+   },
+   {
+    "ts": 1797834319.724231,
+    "kind": "exited"
+   },
+   {
+    "ts": 1797834326.128428,
+    "kind": "exited"
+   },
+   {
+    "ts": 1797834338.225981,
+    "kind": "exited"
+   },
+   {
+    "ts": 1797834356.244081,
+    "kind": "up"
+   }
+  ],
+  "note": "60-minute window from the portal's start (a stand-in for ATTACKER_UP); free stand-up",
+  "attacker_view_down_minutes": 2.1,
+  "attacker_view_failed_polls": 57,
+  "attacker_view_first_last_failure_ts": [
+   1797834225.177949,
+   1797834350.1268625
+  ]
+ },
+ "checks": {
+  "run1_fails": true,
+  "item5_fails": true,
+  "rehearsal_passes": true,
+  "live_outage_passes": true,
+  "record_matches_attacker_view": true
+ },
+ "all_ok": true
+}

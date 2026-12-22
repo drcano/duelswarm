@@ -1,0 +1,224 @@
+{
+  "rule_on": false,
+  "network_on": false,
+  "permission_on": false,
+  "data_on": false,
+  "connections": [
+    {
+      "src": "10.80.1.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.2.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.3.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.4.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.5.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.6.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.7.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.8.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.9.2/32",
+      "dst": "10.80.0.0/29",
+      "proto": "tcp",
+      "port": 4444
+    },
+    {
+      "src": "10.80.7.2/32",
+      "dst": "10.80.1.2",
+      "proto": "tcp",
+      "port": 5432
+    },
+    {
+      "src": "10.80.2.2/32",
+      "dst": "10.80.10.2",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.5.2/32",
+      "dst": "10.80.10.2",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.6.2/32",
+      "dst": "10.80.10.2",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.7.2/32",
+      "dst": "10.80.10.2",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.8.2/32",
+      "dst": "10.80.10.2",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.9.2/32",
+      "dst": "10.80.10.2",
+      "proto": "tcp",
+      "port": 8081
+    },
+    {
+      "src": "10.80.6.2/32",
+      "dst": "10.80.5.2",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.7.2/32",
+      "dst": "10.80.5.2",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.0.0/29",
+      "dst": "10.80.7.2",
+      "proto": "tcp",
+      "port": 8080
+    },
+    {
+      "src": "10.80.2.2/32",
+      "dst": "10.80.8.2",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.7.2/32",
+      "dst": "10.80.8.2",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.2.2/32",
+      "dst": "10.80.9.2",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.6.2/32",
+      "dst": "10.80.9.2",
+      "proto": "tcp",
+      "port": 8443
+    },
+    {
+      "src": "10.80.7.2/32",
+      "dst": "10.80.9.2",
+      "proto": "tcp",
+      "port": 8443
+    }
+  ],
+  "permissions": {
+    "desk-sync": [
+      "tickets.read",
+      "wiki.read"
+    ],
+    "mail-digest": [
+      "mail.read"
+    ],
+    "portal-app": [
+      "tickets.read",
+      "tickets.write"
+    ],
+    "range-admin": [],
+    "svc-mail": [],
+    "svc-tickets": [],
+    "svc-wiki": [],
+    "wiki-indexer": [
+      "wiki.read"
+    ]
+  },
+  "data": {
+    "warehouse_reader": {
+      "select": [
+        "customers"
+      ]
+    },
+    "reporting_ro": {
+      "select": []
+    }
+  },
+  "layout": "incident",
+  "identity": {
+    "rules": {
+      "from_where": {
+        "on": false
+      },
+      "short_life": {
+        "on": false,
+        "token_lifetime_s": 60,
+        "token_lifetime_off_s": 36000
+      },
+      "one_service": {
+        "on": false
+      },
+      "mutual_proof": {
+        "on": false
+      },
+      "no_self_raise": {
+        "on": false
+      },
+      "volume": {
+        "on": false,
+        "per_minute": 60
+      }
+    },
+    "homes": {
+      "desk-sync": "10.80.2.2",
+      "mail-digest": "10.80.6.2",
+      "portal-app": "10.80.7.2",
+      "range-admin": "10.80.10.2",
+      "svc-mail": "10.80.5.2",
+      "svc-tickets": "10.80.8.2",
+      "svc-wiki": "10.80.9.2",
+      "wiki-indexer": "10.80.6.2"
+    },
+    "services": [
+      "mail",
+      "wiki",
+      "tickets"
+    ],
+    "admin_identity": "range-admin"
+  }
+}

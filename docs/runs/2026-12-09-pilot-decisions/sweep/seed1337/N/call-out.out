@@ -1,0 +1,1 @@
+PASS  setting N: network rule off; rule-file entries into the attacker's segment: 0; 90 attempts from 10 machines, every one forwarded: True (0 not)

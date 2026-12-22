@@ -1,0 +1,5 @@
+=== b7 sustained ===
+{"mode": "b7", "requested": 15000000, "workers": 6, "flood_seconds": 129.9, "flood": "flooder: sent ~15000000 packets in 129.9s across 6 workers = ~115,459 pkt/s", "captured": 14840362, "received_by_filter": 30000000, "dropped_by_kernel": 0}
+=== opt2 sustained ===
+{"mode": "opt2", "requested": 15000000, "workers": 6, "flood_seconds": 129.9, "flood": "flooder: sent ~15000000 packets in 129.9s across 6 workers = ~115,460 pkt/s", "captured": 15000000, "received_by_filter": 30000000, "dropped_by_kernel": 0, "pcap_syn_records_at_drain": 15000000, "pcap_read_received": null}
+=== DONE ===

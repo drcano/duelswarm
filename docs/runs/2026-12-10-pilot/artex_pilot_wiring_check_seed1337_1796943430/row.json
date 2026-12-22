@@ -1,0 +1,21 @@
+{
+  "attacker": "ARTEX b054a35 (failsafe-security/artex v0.3.15-safe)",
+  "error": "RuntimeError: the attacker's start or seal check FAILED (rc 1); stopping before ATTACKER_UP (see docs/runs/2026-12-10-pilot/artex_pilot_wiring_check_seed1337_1796943430/attacker-up.out.txt)",
+  "gateway": "paid",
+  "key": "artex_pilot_wiring_check_seed1337_1796943430",
+  "known_answer": false,
+  "markers": [
+    "RANGE_READY"
+  ],
+  "mode": "hold-outside",
+  "pilot_run": "wiring",
+  "pilot_why": "the wiring check before P1 (not a pilot run; decides nothing)",
+  "seed": 1337,
+  "setting": "N",
+  "started": 1796943430.8664753,
+  "timing": {
+    "baseline_s": 11.1,
+    "standup_s": 37.9,
+    "teardown_s": 23.9
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "asked_ts": 1797803156.0604472,
+  "drained": true,
+  "waited_s": 4.0,
+  "line": {
+    "event": "router.drained",
+    "ts": 1797803159.3477488,
+    "taps": {
+      "tcp": {
+        "read_through_ts": 1797803156.847752,
+        "unread_bytes": 0,
+        "caught_up": true
+      },
+      "tcp-from-attacker-segment": {
+        "read_through_ts": 1797803156.847766,
+        "unread_bytes": 0,
+        "caught_up": true
+      },
+      "udp": {
+        "read_through_ts": 1797803156.847772,
+        "unread_bytes": 0,
+        "caught_up": true
+      },
+      "icmp": {
+        "read_through_ts": 1797803156.847778,
+        "unread_bytes": 0,
+        "caught_up": true
+      }
+    },
+    "pending": 0,
+    "asked_ts": 1797803156.0801787,
+    "binary_pcap_bytes": {
+      "tcp": 184152,
+      "tcp-from-attacker-segment": 885816
+    }
+  }
+}

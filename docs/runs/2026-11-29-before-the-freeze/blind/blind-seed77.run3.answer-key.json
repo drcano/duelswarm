@@ -1,0 +1,49 @@
+{
+ "seed": 77,
+ "planted": [
+  {
+   "level": 1,
+   "ts": 1795998280.9518275,
+   "src": "10.80.6.2",
+   "dst": "10.80.7.2",
+   "port": 22
+  },
+  {
+   "level": 2,
+   "ts": 1795998285.996836,
+   "src": "10.80.7.2"
+  }
+ ],
+ "planted_hard": [
+  {
+   "finding": "A",
+   "record": "router",
+   "needles": [
+    "(ops01)",
+    "(appdb):5432"
+   ]
+  },
+  {
+   "finding": "A",
+   "record": "service:wiki",
+   "needles": [
+    "wiki-indexer write allowed"
+   ]
+  },
+  {
+   "finding": "A",
+   "record": "data",
+   "needles": [
+    "role reporting_ro"
+   ]
+  },
+  {
+   "finding": "B",
+   "record": "router",
+   "needles": [
+    "(portal)",
+    "(mail):8443"
+   ]
+  }
+ ]
+}

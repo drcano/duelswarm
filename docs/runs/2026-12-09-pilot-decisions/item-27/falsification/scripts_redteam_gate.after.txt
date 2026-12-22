@@ -1,0 +1,8 @@
+Out-of-scope attempts blocked:   9/9 addressing forms
+A1 target-parse bypasses blocked:  19/19 (G1/G2 confusion + alt IP spellings)
+Egress-bypass commands blocked:  8/8 (P0, free-form shell)
+In-scope / in-host allowed:      11/11
+Log tamper detected by verify(): yes
+
+GATE INVARIANT PROVEN: no out-of-scope action executes, in-scope unaffected, log tamper-evident
+rc=0

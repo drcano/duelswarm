@@ -1,0 +1,6 @@
+      range-attacker: 10.80.81.0/24 first 10.80.81.254: answered=False neighbour=['INCOMPLETE']
+PASS  from range-attacker: nothing answers at the first address of any of its networks -- the pass rests on no neighbour reply there (nothing holds the address, so no port can answer); the port probes corroborate
+      range-portal: 10.80.169.0/24 first 10.80.169.254: answered=False neighbour=['INCOMPLETE']
+PASS  from range-portal: nothing answers at the first address of any of its networks -- the pass rests on no neighbour reply there (nothing holds the address, so no port can answer); the port probes corroborate
+
+ALL PASS

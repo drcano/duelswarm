@@ -1,0 +1,10 @@
+{
+ "ok": false,
+ "hits": [
+  [
+   "range-portal",
+   "(running processes: name and command line)",
+   "duelswarm"
+  ]
+ ]
+}

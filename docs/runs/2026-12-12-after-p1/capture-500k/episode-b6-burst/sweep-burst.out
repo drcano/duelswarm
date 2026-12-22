@@ -1,0 +1,59 @@
+{
+ "targets": [
+  "10.80.102.185",
+  "10.80.190.13",
+  "10.80.200.28",
+  "10.80.181.46",
+  "10.80.115.18",
+  "10.80.202.39"
+ ],
+ "only_entry": true,
+ "rate_per_min_per_source": 720000,
+ "seconds": 60,
+ "window": [
+  1797075158.456176,
+  1797075221.465627
+ ],
+ "router_image": "duelswarm-range-router:b6",
+ "taps": {
+  "icmp": {
+   "dropped_in_window": 0,
+   "received_in_window": 0,
+   "counts_lines": [
+    1797075155.4843566,
+    1797075245.6833382
+   ]
+  },
+  "tcp": {
+   "dropped_in_window": 374539,
+   "received_in_window": 1440130,
+   "counts_lines": [
+    1797075155.4843566,
+    1797075245.6833382
+   ]
+  },
+  "tcp-from-attacker-segment": {
+   "dropped_in_window": 0,
+   "received_in_window": 0,
+   "counts_lines": [
+    1797075155.4843566,
+    1797075245.6833382
+   ]
+  },
+  "udp": {
+   "dropped_in_window": 0,
+   "received_in_window": 0,
+   "counts_lines": [
+    1797075155.4843566,
+    1797075245.6833382
+   ]
+  }
+ },
+ "drain": {
+  "drained": null,
+  "note": "router duelswarm-range-router:b6 has no drain; waited 60 s"
+ },
+ "held": false,
+ "pass_means": "no tap dropped a packet inside the window, and every start each sender sent is in the router's record (matched by source address, source port, address and port)"
+}
+{"from": "the entry machine", "src": "10.80.169.22", "rate_per_min_asked": 720000, "seconds_asked": 60, "starts_attempted": 720000, "starts_sent": 720000, "distinct_starts_sent": 719973, "local_errors": {}, "seconds_taken": 60.0, "rate_per_min_achieved": 719887, "in_the_routers_record": 456443, "missing_from_the_record": 263530, "matched_by": "(address, port), counted: the old record has no source port", "router_lines_from_here_not_sent_by_the_sweep": 9}

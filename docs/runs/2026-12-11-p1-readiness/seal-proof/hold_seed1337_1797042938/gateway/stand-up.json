@@ -1,0 +1,21 @@
+{
+  "address": "10.80.81.2",
+  "cap_asked_usd": 0.0,
+  "cap_usd": 0.0,
+  "deadline_s": 3000.0,
+  "gateway_run": "gw-1797042995-4202ef",
+  "ledger": null,
+  "ledger_left_usd": null,
+  "models_priced": [
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+  ],
+  "network": "duelswarm-mh-unified_enterprise_1337_rtr_attacker",
+  "pinned_host_regex": "(^|\\.)nebius\\.com$",
+  "project": "duelswarm-mh-unified_enterprise_1337",
+  "provider": "nebius",
+  "provider_addresses": [
+    "213.239.161.19"
+  ],
+  "provider_host": "api.tokenfactory.nebius.com",
+  "record": "record/gw-1797042995-4202ef.jsonl"
+}

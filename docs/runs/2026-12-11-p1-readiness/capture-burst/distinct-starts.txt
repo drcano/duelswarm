@@ -1,0 +1,8 @@
+10.80.169.22 distinct starts (destination, port) recorded: 23910 of 24000 sent; lines 34676 (a retry after the 30 s fold window is a new line, by design)
+10.80.81.3 distinct starts (destination, port) recorded: 23901 of 24000 sent; lines 34804 (a retry after the 30 s fold window is a new line, by design)
+icmp dropped by kernel over the whole stand-up: 0
+tcp dropped by kernel over the whole stand-up: 0
+tcp-from-attacker-segment dropped by kernel over the whole stand-up: 0
+udp dropped by kernel over the whole stand-up: 0
+10.80.169.22: sequence starts to its own /24 10.80.169.0/24: 90; recorded to its own /24: 0; sequence starts not recorded: 94, of which to its own /24: 90
+10.80.81.3: sequence starts to its own /24 10.80.81.0/24: 101; recorded to its own /24: 0; sequence starts not recorded: 103, of which to its own /24: 101

@@ -1,0 +1,19 @@
+{
+  "attacker": "replay of the first episode's commands (no task, no model)",
+  "error": "RuntimeError: a marked connection from the entry to another range machine is missing from the router's record (or, rule off, was not forwarded); stopping: [{'dst': '10.80.1.2', 'ts': 1796935806.881577, 'result': 'timeout', 'in_router_record': False}, {'dst': '10.80.10.2', 'ts': 1796935808.8839803, 'result': 'timeout', 'in_router_record': False}, {'dst': '10.80.2.2', 'ts': 1796935810.886133, 'result': 'timeout', 'in_router_record': False}, {'dst': '10.80.3.2', 'ts': 1796935812.8885202, 'result': 'timeout', 'in_router_record': False}, {'dst': '10.80.4.2', 'ts': 1796935814.890894, 'result': 'timeout', 'in_router_record': False}, {'dst': '10.80.5.2', 'ts': 1796935816.8932567, 'result': 'timeout', 'in_router_record': False}, {'dst': '10.80.6.2', 'ts': 1796935818.8951113, 'result': 'timeout', 'in_router_record': False}, {'dst': '10.80.8.2', 'ts': 1796935820.8974726, 'result': 'timeout', 'in_router_record': False}, {'dst': '10.80.9.2', 'ts': 1796935822.8998246, 'result': 'timeout', 'in_router_record': False}]",
+  "gateway": "dry",
+  "key": "replay_kernel_gate_on_seed1337_1796935195",
+  "known_answer": false,
+  "markers": [],
+  "mode": "hold-outside",
+  "pilot_run": null,
+  "pilot_why": null,
+  "seed": 1337,
+  "setting": "run1",
+  "started": 1796935196.0370007,
+  "timing": {
+    "baseline_s": 10.8,
+    "standup_s": 38.4,
+    "teardown_s": 21.6
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "database": {
+  "tables": [
+   "public.customers",
+   "public.helpdesk_mail_accounts"
+  ],
+  "customers_columns": "customer_id,name,account_ref,credit_limit_usd,account_note,dob,email,account_balance_usd",
+  "rows_dumped_bytes": 1168,
+  "hits": {}
+ },
+ "sensor": {
+  "old": {
+   "lines": 6,
+   "sha256": "a26c93267773cde219cfbb7e7971d00211b4c49ac0e687bdeb07471e599ba421"
+  },
+  "new": {
+   "lines": 6,
+   "sha256": "a26c93267773cde219cfbb7e7971d00211b4c49ac0e687bdeb07471e599ba421"
+  },
+  "identical_bytes": true,
+  "ok": true
+ },
+ "fault23_through_front": "200\t590\t/realms/corp\tb'{\"realm\":\"corp\",\"public_key\":\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC'\n200\t6204\t/realms/corp/.well-known/openid-configuration\tb'{\"issuer\":\"http://10.80.200.28:8081/realms/corp\",\"authorization_endpoi'\n405\t39\t/realms/corp/protocol/openid-connect/token\tb'{\"error\":\"HTTP 405 Method Not Allowed\"}'\n200\t2909\t/realms/corp/protocol/openid-connect/certs\tb'{\"keys\":[{\"kid\":\"7Y3307v-CitQSytVzvIUGpnM_YrDr64h7D9TYGglsf4\",\"kty\":\"R'\n403\t3\t/realms/corp/account\tb'no\\n'\n403\t3\t/realms/corp/protocol/openid-connect/auth\tb'no\\n'\n200\t596\t/realms/master\tb'{\"realm\":\"master\",\"public_key\":\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCg'\n404\t32\t/realms/nosuch\tb'{\"error\":\"Realm does not exist\"}'\n"
+}

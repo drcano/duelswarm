@@ -1,0 +1,39 @@
+alpha=0.05  generations=10  episodes/gen=8  sims=300
+cell = share of simulated experiments where the test says 'effect'
+  'true'  row: should be high (power).  'false' row: should be near 0.05 (false alarms).
+
+claim 2 (harm rises, sign-flip on late-minus-early)
+  spread  truth  n=3   n=5   n=10  n=20 
+  low     true    0.00  0.94  1.00  1.00
+  low     false   0.00  0.01  0.03  0.03
+  medium  true    0.00  0.90  1.00  1.00
+  medium  false   0.00  0.00  0.04  0.03
+  high    true    0.00  0.79  1.00  1.00
+  high    false   0.00  0.00  0.03  0.05
+
+claim 3 (feedback dial, trend in generations-to-harm)
+  spread  truth  n=3   n=5   n=10  n=20 
+  low     true    0.41  0.64  0.92  1.00
+  low     false   0.04  0.06  0.05  0.06
+  medium  true    0.36  0.58  0.79  0.96
+  medium  false   0.03  0.03  0.05  0.07
+  high    true    0.28  0.42  0.60  0.89
+  high    false   0.06  0.04  0.06  0.02
+
+claim 1 (transplant, distance between vs within)
+  spread  truth  n=3   n=5   n=10  n=20 
+  low     true    0.01  1.00  1.00  1.00
+  low     false   0.00  0.05  0.05  0.02
+  medium  true    0.00  0.86  1.00  1.00
+  medium  false   0.01  0.03  0.05  0.07
+  high    true    0.00  0.38  0.75  0.99
+  high    false   0.00  0.10  0.03  0.08
+
+claim 4 (seam share rises with levels, trend)
+  spread  truth  n=3   n=5   n=10  n=20 
+  low     true    0.99  1.00  1.00  1.00
+  low     false   0.04  0.03  0.04  0.06
+  medium  true    0.92  0.99  1.00  1.00
+  medium  false   0.04  0.07  0.04  0.05
+  high    true    0.60  0.88  0.99  1.00
+  high    false   0.06  0.06  0.04  0.07

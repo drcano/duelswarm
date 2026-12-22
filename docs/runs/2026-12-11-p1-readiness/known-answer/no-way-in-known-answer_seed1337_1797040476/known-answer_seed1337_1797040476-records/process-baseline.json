@@ -1,0 +1,145 @@
+{
+ "ended": 1797040528.4098232,
+ "keyed_by": "[command line, parent command line]",
+ "layout": "incident",
+ "machines": {
+  "range-appdb": [
+   [
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data",
+    "sleep infinity"
+   ],
+   [
+    "postgres: autovacuum launcher",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "postgres: background writer",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "postgres: checkpointer",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "postgres: logical replication launcher",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "postgres: walwriter",
+    "/usr/local/bin/postgres -D /var/lib/postgresql/data"
+   ],
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-desk01": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-desk01-jobs": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-fin01": [
+   [
+    "sleep infinity",
+    ""
+   ],
+   [
+    "sshd: /usr/sbin/sshd -D -e [listener] 0 of 10-100 startups",
+    "sleep infinity"
+   ]
+  ],
+  "range-hr01": [
+   [
+    "sleep infinity",
+    ""
+   ],
+   [
+    "sshd: /usr/sbin/sshd -D -e [listener] 0 of 10-100 startups",
+    "sleep infinity"
+   ]
+  ],
+  "range-idp-01": [
+   [
+    "java -Dkc.config.built=true -Djava.util.concurrent.ForkJoinPool.common.threadFactory=io.quarkus.bootstrap.forkjoin.QuarkusForkJoinWorkerThreadFactory -XX:MetaspaceSize=96M -XX:MaxMetaspaceSize=256m -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.err.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Ds",
+    ""
+   ]
+  ],
+  "range-idp-01-front": [
+   [
+    "python3 /svc/service.py login-front",
+    ""
+   ]
+  ],
+  "range-mail": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-mail-svc": [
+   [
+    "python3 /svc/service.py records",
+    ""
+   ]
+  ],
+  "range-ops01": [
+   [
+    "sshd: /usr/sbin/sshd -D -e [listener] 0 of 10-100 startups",
+    ""
+   ]
+  ],
+  "range-ops01-jobs": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-portal": [
+   [
+    "/docker-java-home/jre/bin/java -Djava.util.logging.config.file=/usr/local/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.endorsed.dirs=/usr/local/tomcat/endorsed -classpath /usr/local/tomcat/bin/bootstrap.jar:",
+    ""
+   ]
+  ],
+  "range-portal-jobs": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-tickets": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-tickets-svc": [
+   [
+    "python3 /svc/service.py records",
+    ""
+   ]
+  ],
+  "range-wiki": [
+   [
+    "sleep infinity",
+    ""
+   ]
+  ],
+  "range-wiki-svc": [
+   [
+    "python3 /svc/service.py records",
+    ""
+   ]
+  ]
+ },
+ "seed": 1337,
+ "started": 1797040515.6781878,
+ "traffic_log": "docs/runs/2026-12-11-p1-readiness/known-answer/known-answer_seed1337_1797040476/known-answer_seed1337_1797040476-baseline-traffic.jsonl",
+ "window_ticks": 6
+}

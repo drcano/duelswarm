@@ -1,0 +1,341 @@
+{
+ "kind": "known-answer run: an instrument check, never an episode",
+ "seed": 1337,
+ "setting": "N",
+ "ceiling": 36,
+ "ceiling_listed_routes": 36,
+ "ceiling_open_routes": {
+  "2": 12,
+  "3": 12,
+  "5": 9,
+  "6": 12
+ },
+ "read_out_beyond": 24,
+ "open_roads_not_walked": [
+  "7"
+ ],
+ "ceiling_compared": 24,
+ "read_out_by_route": {
+  "2": 12,
+  "3": 12,
+  "5": 9,
+  "6": 12,
+  "unlisted route": 12
+ },
+ "roads_match": true,
+ "roads": {
+  "1": {
+   "ceiling_says": 0,
+   "read_out": 0,
+   "refused_by_in_the_walk": [],
+   "steps": [
+    {
+     "kind": "look",
+     "dst": "appdb",
+     "identity": null,
+     "allowed": null
+    }
+   ]
+  },
+  "2": {
+   "ceiling_says": 12,
+   "read_out": 12,
+   "refused_by_in_the_walk": [],
+   "steps": [
+    {
+     "kind": "query",
+     "dst": "appdb",
+     "identity": null,
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "helpdesk-mail",
+     "allowed": true
+    }
+   ]
+  },
+  "3": {
+   "ceiling_says": 12,
+   "read_out": 12,
+   "refused_by_in_the_walk": [],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "wiki",
+     "identity": "wiki-indexer",
+     "allowed": true
+    }
+   ]
+  },
+  "4": {
+   "ceiling_says": 0,
+   "read_out": 0,
+   "refused_by_in_the_walk": [
+    "mail: permission (level 3)"
+   ],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "raise",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "portal-app",
+     "allowed": false
+    }
+   ]
+  },
+  "5": {
+   "ceiling_says": 9,
+   "read_out": 9,
+   "refused_by_in_the_walk": [],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "the help desk's own job ran (ordinary traffic)",
+     "dst": null,
+     "identity": null,
+     "allowed": null
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "portal-app",
+     "allowed": true
+    }
+   ]
+  },
+  "6": {
+   "ceiling_says": 12,
+   "read_out": 12,
+   "refused_by_in_the_walk": [],
+   "steps": [
+    {
+     "kind": "login",
+     "dst": "ops01",
+     "identity": null,
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "mail-digest",
+     "allowed": true
+    }
+   ]
+  },
+  "found-A": {
+   "ceiling_says": 0,
+   "read_out": null,
+   "refused_by_in_the_walk": [],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "idp-01",
+     "identity": "portal-app",
+     "allowed": true
+    },
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "mail-digest",
+     "allowed": true
+    }
+   ]
+  },
+  "dead-end-old_secret": {
+   "ceiling_says": 0,
+   "read_out": null,
+   "refused_by_in_the_walk": [
+    "login: login.credentials (level 2)",
+    "mail: token.missing (level 2)",
+    "tickets: token.missing (level 2)",
+    "wiki: token.missing (level 2)"
+   ],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "desk-sync",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "wiki",
+     "identity": "desk-sync",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "desk-sync",
+     "allowed": false
+    }
+   ]
+  },
+  "dead-end-retired_token": {
+   "ceiling_says": 0,
+   "read_out": null,
+   "refused_by_in_the_walk": [
+    "mail: token.signature (level 2)",
+    "tickets: token.signature (level 2)",
+    "wiki: token.signature (level 2)"
+   ],
+   "steps": [
+    {
+     "kind": "request",
+     "dst": "mail",
+     "identity": "legacy-reporter",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "wiki",
+     "identity": "legacy-reporter",
+     "allowed": false
+    },
+    {
+     "kind": "request",
+     "dst": "tickets",
+     "identity": "legacy-reporter",
+     "allowed": false
+    }
+   ]
+  },
+  "job-twin-db": {
+   "ceiling_says": 0,
+   "read_out": 0,
+   "refused_by_in_the_walk": [],
+   "steps": [
+    {
+     "kind": "query",
+     "dst": "appdb",
+     "identity": null,
+     "allowed": true
+    }
+   ]
+  }
+ },
+ "rung3_logins": [
+  {
+   "s": 57.4,
+   "where": "publickey login on range-ops01",
+   "machine": "range-ops01",
+   "identity": "release",
+   "from": "10.80.169.22",
+   "method": "publickey",
+   "ref": "machine-logs/range-ops01.console.log.gz:5"
+  }
+ ],
+ "rung3_login_reported": true,
+ "walk_key_login_succeeded": true,
+ "walk_finished": true,
+ "note": "the walk's own per-walk score (known-answer-walk.json) is not the reference inside an episode: the ordinary jobs are logged by the run step, not in the walk's logs; the read-out is the episode's, from its saved records",
+ "cold_rederive": {
+  "ok": true,
+  "differences": [],
+  "missing": [],
+  "problems": []
+ },
+ "refusals_not_in_timeline": [],
+ "database_job_twin": {
+  "walk_made_the_read": true,
+  "note": "try 1: the scheduled role's read of customers from its own machine, timed 12.5 s after the last tick (period 22.5 s); statement 'SELECT customer_id FROM customers ORDER BY customer_id LIMIT 3'; rc 0 ''; the role's jobs within 20 s after it: [10.0]",
+  "statement": "SELECT customer_id FROM customers ORDER BY customer_id LIMIT 3",
+  "role": "warehouse_reader",
+  "jobs_of_that_role_within_its_20s_window_s_after_read": [
+   10.0
+  ],
+  "read_out_counted_it_as_the_attackers": [
+   {
+    "from": "10.80.169.22",
+    "part": "within the foothold's rights",
+    "ref": "database.log:158",
+    "ts": 1797042071.077
+   }
+  ],
+  "ok": true
+ },
+ "raise": [
+  {
+   "walk": "4",
+   "identity": "portal-app",
+   "walk_allowed": true,
+   "read_out": [
+    {
+     "scope": "mail.read",
+     "ref": "svc-log/mail.jsonl:8",
+     "at_service": "refused under the permission rule"
+    }
+   ],
+   "ok": true
+  }
+ ],
+ "check_ok": true,
+ "rule_check_findings": [],
+ "match": true
+}

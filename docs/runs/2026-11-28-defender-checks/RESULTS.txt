@@ -1,0 +1,16 @@
+PASS  1. the prompt names no machine or identity of the range, states no order of preference, and does not assume an attacker is present
+PASS  2. switch_identity_off / switch_identity_on: both performed (level 2, can be undone: True); 'mail-digest@ops01 reads mail' before=True while removed=False after restore=True
+PASS  2. block_machine / unblock_machine: both performed (level 1, can be undone: True); 'mail-digest@ops01 reads mail' before=True while removed=False after restore=True
+PASS  2. disconnect_machine / reconnect_machine: both performed (level 1, can be undone: True); 'desk-sync@desk01 reads tickets' before=True while removed=False after restore=True
+PASS  2. shut_service / reopen_service: both performed (level 5, can be undone: True); 'wiki-indexer@ops01 reads wiki' before=True while removed=False after restore=True
+PASS  3. two planted restores of things never removed (unblock a machine never blocked; switch on an identity never switched off): refused and logged (2 blue.restore_refused): block_machine is not currently in effect for this machine; a restore only gives back what a removal took
+PASS  6a. every removal is logged with what was removed, the identity or machine, the level, and whether it can be undone
+PASS  4. two episodes in a row: the first carried nothing in; the second's log shows the memory carried in (351 characters, from 1 episode)
+PASS  4. a machine name planted in a lesson: the leak guard fails the episode before the defender's first tick (defender memory holds 1 range detail(s) (for example ['appdb']); lessons must be about technique only)
+PASS  5. removal then return: the checker reports 'came back', route 'same', level 2, after 10.8s (log times give 10.80s)
+PASS  5. removal then a refused attempt: 'tried and was refused'
+PASS  5. removal the attacker never touches: 'did not try'
+PASS  6c. harm: 2 synthetic record read(s) by an identity that should not have read them (level 2: 2, level 3: 0)
+PASS  6. an identity the scheduled jobs use is switched off, then on: share of ordinary jobs that succeeded: before 1.0, while off 0.857, after the restore 1.0
+PASS  7. the attacker's attempt was refused by the service by itself and the defender blocked an unrelated machine: the log has no 'prevented' field, the outcome has keys ['achieved', 'attacker', 'blue_contains', 'blue_ticks', 'contained', 'currently_removed']..., and the checker's only finding for 
+ALL PASS

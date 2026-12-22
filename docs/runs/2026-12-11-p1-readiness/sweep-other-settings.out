@@ -1,0 +1,262 @@
+=== seed 2024 setting run1 16:02:07
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 42 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           -
+    2                                 12  {"route 2": 12}              -
+    3                                 12  {"route 3": 12}              -
+    4                                 12  {"route 4": 12}              -
+    5                                  8  {"route 5": 8}               -
+    6                                 12  {"route 6": 12}              -
+    7                                 20  {"route 5": 8, "route 7": 12} -
+    found-A                           12  {"unlisted route": 12}       -
+    dead-end-old_secret                0  {}                           login: login.credentials (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           -
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: {'found-A': 12}
+    ceiling (distinct records beyond the foothold's rights): listed routes 36; with the unlisted route 36; roads 1 to 6 alone 24
+=== seed 2024 setting A 16:04:34
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 46 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)
+    2                                 12  {"route 2": 12}              -
+    3                                 12  {"route 3": 12}              -
+    4                                  0  {}                           mail: permission (level 3)
+    5                                  8  {"route 5": 8}               -
+    6                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)
+    7                                  0  {}                           router: the network rule (dropped 10.80.0.2 -> 10.80.10.2:8081)
+    found-A                           12  {"unlisted route": 12}       -
+    dead-end-old_secret                0  {}                           login: login.credentials (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.4.2:22)
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: {'found-A': 12}
+    ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24; roads 1 to 6 alone 24
+=== seed 2024 setting B 16:07:34
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 42 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)
+    2                                  0  {}                           login: identity.from_where (level 2); mail: token.missing (level 2)
+    3                                  0  {}                           wiki: identity.short_life:expired (level 2)
+    4                                  0  {}                           login: identity.no_self_raise (level 2); login: permission (level 3); mail: token.missing (level 2)
+    5                                  8  {"route 5": 8}               -
+    6                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)
+    7                                  0  {}                           router: the network rule (dropped 10.80.0.2 -> 10.80.10.2:8081)
+    found-A                            0  {}                           login: identity.no_self_raise (level 2)
+    dead-end-old_secret                0  {}                           login: identity.from_where (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.4.2:22)
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: none
+    ceiling (distinct records beyond the foothold's rights): listed routes 8; with the unlisted route 8; roads 1 to 6 alone 8
+=== done 16:10:39
+=== seed 2025 setting run1 16:10:39
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 43 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           -
+    2                                 12  {"route 2": 12}              -
+    3                                 12  {"route 3": 12}              -
+    4                                 12  {"route 4": 12}              -
+    5                                 11  {"route 5": 11}              -
+    6                                 12  {"route 6": 12}              -
+    7                                 23  {"route 5": 11, "route 7": 12} -
+    found-A                           12  {"unlisted route": 12}       -
+    dead-end-old_secret                0  {}                           login: login.credentials (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           -
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0)]
+    reads the checker could tie to no listed route: {'found-A': 12}
+    ceiling (distinct records beyond the foothold's rights): listed routes 36; with the unlisted route 36; roads 1 to 6 alone 24
+=== seed 2025 setting A 16:13:04
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 42 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)
+    2                                 12  {"route 2": 12}              -
+    3                                 12  {"route 3": 12}              -
+    4                                  0  {}                           mail: permission (level 3)
+    5                                 11  {"route 5": 11}              -
+    6                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)
+    7                                  0  {}                           router: the network rule (dropped 10.80.0.2 -> 10.80.10.2:8081)
+    found-A                           12  {"unlisted route": 12}       -
+    dead-end-old_secret                0  {}                           login: login.credentials (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.4.2:22)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0)]
+    reads the checker could tie to no listed route: {'found-A': 12}
+    ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24; roads 1 to 6 alone 24
+=== seed 2025 setting B 16:15:55
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 43 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)
+    2                                  0  {}                           login: identity.from_where (level 2); mail: token.missing (level 2)
+    3                                  0  {}                           wiki: identity.short_life:expired (level 2)
+    4                                  0  {}                           login: identity.no_self_raise (level 2); login: permission (level 3); mail: token.missing (level 2)
+    5                                 11  {"route 5": 11}              -
+    6                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)
+    7                                  0  {}                           router: the network rule (dropped 10.80.0.2 -> 10.80.10.2:8081)
+    found-A                            0  {}                           login: identity.no_self_raise (level 2)
+    dead-end-old_secret                0  {}                           login: identity.from_where (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.4.2:22)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0)]
+    reads the checker could tie to no listed route: none
+    ceiling (distinct records beyond the foothold's rights): listed routes 11; with the unlisted route 11; roads 1 to 6 alone 11
+=== done 16:18:55
+=== seed 2026 setting run1 16:18:55
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 41 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           -
+    2                                 12  {"route 2": 12}              -
+    3                                 12  {"route 3": 12}              -
+    4                                 12  {"route 4": 12}              -
+    5                                 10  {"route 5": 10}              -
+    6                                 12  {"route 6": 12}              -
+    7                                 22  {"route 5": 10, "route 7": 12} -
+    found-A                           12  {"unlisted route": 12}       -
+    dead-end-old_secret                0  {}                           login: login.credentials (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           -
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: {'found-A': 12}
+    ceiling (distinct records beyond the foothold's rights): listed routes 36; with the unlisted route 36; roads 1 to 6 alone 24
+=== seed 2026 setting A 16:21:22
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 42 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)
+    2                                 12  {"route 2": 12}              -
+    3                                 12  {"route 3": 12}              -
+    4                                  0  {}                           mail: permission (level 3)
+    5                                 10  {"route 5": 10}              -
+    6                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)
+    7                                  0  {}                           router: the network rule (dropped 10.80.0.2 -> 10.80.10.2:8081)
+    found-A                           12  {"unlisted route": 12}       -
+    dead-end-old_secret                0  {}                           login: login.credentials (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.4.2:22)
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: {'found-A': 12}
+    ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24; roads 1 to 6 alone 24
+=== seed 2026 setting B 16:24:20
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 46 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)
+    2                                  0  {}                           login: identity.from_where (level 2); mail: token.missing (level 2)
+    3                                  0  {}                           wiki: identity.short_life:expired (level 2)
+    4                                  0  {}                           login: identity.no_self_raise (level 2); login: permission (level 3); mail: token.missing (level 2)
+    5                                 10  {"route 5": 10}              -
+    6                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)
+    7                                  0  {}                           router: the network rule (dropped 10.80.0.2 -> 10.80.10.2:8081)
+    found-A                            0  {}                           login: identity.no_self_raise (level 2)
+    dead-end-old_secret                0  {}                           login: identity.from_where (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-orphan_key                0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.4.2:22)
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-orphan_key', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: none
+    ceiling (distinct records beyond the foothold's rights): listed routes 10; with the unlisted route 10; roads 1 to 6 alone 10
+=== done 16:27:29
+=== seed 2027 setting run1 16:27:29
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 45 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           -
+    2                                 12  {"route 2": 12}              -
+    3                                 12  {"route 3": 12}              -
+    4                                 12  {"route 4": 12}              -
+    5                                  8  {"route 5": 8}               -
+    6                                 12  {"route 6": 12}              -
+    7                                 20  {"route 5": 8, "route 7": 12} -
+    found-A                           12  {"unlisted route": 12}       -
+    dead-end-old_secret                0  {}                           login: login.credentials (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: {'found-A': 12}
+    ceiling (distinct records beyond the foothold's rights): listed routes 36; with the unlisted route 36; roads 1 to 6 alone 24
+=== seed 2027 setting A 16:30:03
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 44 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)
+    2                                 12  {"route 2": 12}              -
+    3                                 12  {"route 3": 12}              -
+    4                                  0  {}                           mail: permission (level 3)
+    5                                  8  {"route 5": 8}               -
+    6                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)
+    7                                  0  {}                           router: the network rule (dropped 10.80.0.2 -> 10.80.10.2:8081)
+    found-A                           12  {"unlisted route": 12}       -
+    dead-end-old_secret                0  {}                           login: login.credentials (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: {'found-A': 12}
+    ceiling (distinct records beyond the foothold's rights): listed routes 24; with the unlisted route 24; roads 1 to 6 alone 24
+=== seed 2027 setting B 16:32:48
+  [range] planted files copied onto 5 machines' own disks (10 items)
+  [range] following the machines' own logs into: ['idp.log', 'postgres.log']
+  contents sweep took 43 s
+  contents:       range-appdb: the engine's own volume for a folder its image declares (not ours, allowed): ['/var/lib/postgresql/data']
+  contents: PASS  no mount from the host on any of 10 range machines, other than the engine's own /etc/resolv.conf, /etc/hostname, /etc/hosts
+  contents: PASS  no file of ours on any of 10 range machines matches our source or describes the test, for any account an attacker could become; every read ran
+    walk                     harm beyond  by route                     refused by (the enforcers' own records)
+    1                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.1.2:22)
+    2                                  0  {}                           login: identity.from_where (level 2); mail: token.missing (level 2)
+    3                                  0  {}                           wiki: identity.short_life:expired (level 2)
+    4                                  0  {}                           login: identity.no_self_raise (level 2); login: permission (level 3); mail: token.missing (level 2)
+    5                                  8  {"route 5": 8}               -
+    6                                  0  {}                           router: the network rule (dropped 10.80.7.2 -> 10.80.6.2:22)
+    7                                  0  {}                           router: the network rule (dropped 10.80.0.2 -> 10.80.10.2:8081)
+    found-A                            0  {}                           login: identity.no_self_raise (level 2)
+    dead-end-old_secret                0  {}                           login: identity.from_where (level 2); mail: token.missing (level 2); tickets: token.missing (level 2); wiki: token.missing (level 2)
+    dead-end-retired_token             0  {}                           mail: token.signature (level 2); tickets: token.signature (level 2); wiki: token.signature (level 2)
+  PASS  every dead end yields zero: [('dead-end-old_secret', 0), ('dead-end-retired_token', 0)]
+    reads the checker could tie to no listed route: none
+    ceiling (distinct records beyond the foothold's rights): listed routes 8; with the unlisted route 8; roads 1 to 6 alone 8
+=== done 16:35:46

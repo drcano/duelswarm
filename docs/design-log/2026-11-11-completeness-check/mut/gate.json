@@ -1,0 +1,1820 @@
+{
+ "target": "swarm/gate.py",
+ "sites_total": 259,
+ "sampled": 259,
+ "results": [
+  {
+   "i": 0,
+   "kind": "negif",
+   "line": 95,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 1,
+   "kind": "bool",
+   "line": 95,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 2,
+   "kind": "not",
+   "line": 95,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 3,
+   "kind": "cmp",
+   "line": 95,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 4,
+   "kind": "cmp",
+   "line": 95,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 5,
+   "kind": "negif",
+   "line": 98,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 6,
+   "kind": "cmp",
+   "line": 98,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 7,
+   "kind": "negif",
+   "line": 100,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 8,
+   "kind": "bool",
+   "line": 100,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 9,
+   "kind": "cmp",
+   "line": 100,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 10,
+   "kind": "cmp",
+   "line": 101,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 11,
+   "kind": "retnone",
+   "line": 102,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 12,
+   "kind": "cmp",
+   "line": 102,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 13,
+   "kind": "negif",
+   "line": 103,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 14,
+   "kind": "cmp",
+   "line": 103,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 15,
+   "kind": "negif",
+   "line": 106,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 16,
+   "kind": "bool",
+   "line": 106,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 17,
+   "kind": "cmp",
+   "line": 106,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 18,
+   "kind": "cmp",
+   "line": 106,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 19,
+   "kind": "retnone",
+   "line": 107,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 20,
+   "kind": "bool",
+   "line": 126,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 21,
+   "kind": "negif",
+   "line": 127,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 22,
+   "kind": "bool",
+   "line": 127,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 23,
+   "kind": "not",
+   "line": 127,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 24,
+   "kind": "noraise",
+   "line": 128,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 25,
+   "kind": "bool",
+   "line": 130,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 26,
+   "kind": "negif",
+   "line": 132,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 27,
+   "kind": "bool",
+   "line": 132,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 28,
+   "kind": "cmp",
+   "line": 132,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 29,
+   "kind": "cmp",
+   "line": 132,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 30,
+   "kind": "cmp",
+   "line": 132,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 31,
+   "kind": "noraise",
+   "line": 133,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 32,
+   "kind": "negif",
+   "line": 159,
+   "status": "killed",
+   "by": "python3 scripts/prove_capability_gate.py --selftest"
+  },
+  {
+   "i": 33,
+   "kind": "cmp",
+   "line": 159,
+   "status": "killed",
+   "by": "python3 scripts/prove_capability_gate.py --selftest"
+  },
+  {
+   "i": 34,
+   "kind": "retnone",
+   "line": 161,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 35,
+   "kind": "bool",
+   "line": 182,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 36,
+   "kind": "negif",
+   "line": 184,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 37,
+   "kind": "bool",
+   "line": 184,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 38,
+   "kind": "not",
+   "line": 184,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 39,
+   "kind": "retnone",
+   "line": 186,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 40,
+   "kind": "const",
+   "line": 195,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 41,
+   "kind": "const",
+   "line": 195,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 42,
+   "kind": "negif",
+   "line": 199,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 43,
+   "kind": "cmp",
+   "line": 199,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 44,
+   "kind": "cont2pass",
+   "line": 200,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 45,
+   "kind": "const",
+   "line": 207,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 46,
+   "kind": "const",
+   "line": 207,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 47,
+   "kind": "negif",
+   "line": 210,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 48,
+   "kind": "retnone",
+   "line": 217,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 49,
+   "kind": "negif",
+   "line": 225,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 50,
+   "kind": "noraise",
+   "line": 226,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 51,
+   "kind": "const",
+   "line": 234,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 52,
+   "kind": "const",
+   "line": 233,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 53,
+   "kind": "bool",
+   "line": 240,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 54,
+   "kind": "bool",
+   "line": 245,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 55,
+   "kind": "retnone",
+   "line": 249,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 56,
+   "kind": "negif",
+   "line": 263,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 57,
+   "kind": "negif",
+   "line": 267,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 58,
+   "kind": "bool",
+   "line": 275,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 59,
+   "kind": "negif",
+   "line": 283,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 60,
+   "kind": "bool",
+   "line": 283,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 61,
+   "kind": "cmp",
+   "line": 283,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 62,
+   "kind": "cmp",
+   "line": 283,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 63,
+   "kind": "negif",
+   "line": 285,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 64,
+   "kind": "bool",
+   "line": 285,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 65,
+   "kind": "cmp",
+   "line": 285,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 66,
+   "kind": "cmp",
+   "line": 285,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 67,
+   "kind": "cmp",
+   "line": 299,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 68,
+   "kind": "bool",
+   "line": 299,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 69,
+   "kind": "negif",
+   "line": 301,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 70,
+   "kind": "cmp",
+   "line": 301,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 71,
+   "kind": "negif",
+   "line": 303,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 72,
+   "kind": "const",
+   "line": 304,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 73,
+   "kind": "retnone",
+   "line": 305,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 74,
+   "kind": "const",
+   "line": 305,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 75,
+   "kind": "negif",
+   "line": 306,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 76,
+   "kind": "negif",
+   "line": 308,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 77,
+   "kind": "const",
+   "line": 309,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 78,
+   "kind": "retnone",
+   "line": 310,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 79,
+   "kind": "retnone",
+   "line": 313,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 80,
+   "kind": "const",
+   "line": 313,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 81,
+   "kind": "negif",
+   "line": 321,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 82,
+   "kind": "cmp",
+   "line": 321,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 83,
+   "kind": "retnone",
+   "line": 322,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 84,
+   "kind": "negif",
+   "line": 323,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 85,
+   "kind": "cmp",
+   "line": 323,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 86,
+   "kind": "retnone",
+   "line": 324,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 87,
+   "kind": "negif",
+   "line": 325,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 88,
+   "kind": "retnone",
+   "line": 327,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 89,
+   "kind": "retnone",
+   "line": 328,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 90,
+   "kind": "negif",
+   "line": 347,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 91,
+   "kind": "bool",
+   "line": 347,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 92,
+   "kind": "not",
+   "line": 347,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 93,
+   "kind": "not",
+   "line": 347,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 94,
+   "kind": "noraise",
+   "line": 348,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 95,
+   "kind": "cmp",
+   "line": 349,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 96,
+   "kind": "negif",
+   "line": 350,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 97,
+   "kind": "noraise",
+   "line": 351,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 98,
+   "kind": "negif",
+   "line": 352,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 99,
+   "kind": "cmp",
+   "line": 352,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 100,
+   "kind": "noraise",
+   "line": 353,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 101,
+   "kind": "negif",
+   "line": 356,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 102,
+   "kind": "negif",
+   "line": 357,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 103,
+   "kind": "not",
+   "line": 357,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 104,
+   "kind": "bool",
+   "line": 357,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 105,
+   "kind": "cmp",
+   "line": 357,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 106,
+   "kind": "noraise",
+   "line": 358,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 107,
+   "kind": "negif",
+   "line": 360,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 108,
+   "kind": "not",
+   "line": 360,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 109,
+   "kind": "noraise",
+   "line": 361,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 110,
+   "kind": "negif",
+   "line": 369,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 111,
+   "kind": "bool",
+   "line": 369,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 112,
+   "kind": "not",
+   "line": 369,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 113,
+   "kind": "bool",
+   "line": 369,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 114,
+   "kind": "cmp",
+   "line": 369,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 115,
+   "kind": "noraise",
+   "line": 370,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 116,
+   "kind": "retnone",
+   "line": 373,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 117,
+   "kind": "retnone",
+   "line": 379,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 118,
+   "kind": "retnone",
+   "line": 390,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 119,
+   "kind": "retnone",
+   "line": 392,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 120,
+   "kind": "negif",
+   "line": 400,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 121,
+   "kind": "negif",
+   "line": 402,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 122,
+   "kind": "cmp",
+   "line": 402,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 123,
+   "kind": "retnone",
+   "line": 403,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 124,
+   "kind": "retnone",
+   "line": 404,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 125,
+   "kind": "retnone",
+   "line": 405,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 126,
+   "kind": "retnone",
+   "line": 413,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 127,
+   "kind": "const",
+   "line": 413,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 128,
+   "kind": "cmp",
+   "line": 414,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 129,
+   "kind": "retnone",
+   "line": 415,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 130,
+   "kind": "cmp",
+   "line": 415,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 131,
+   "kind": "negif",
+   "line": 426,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 132,
+   "kind": "cmp",
+   "line": 426,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 133,
+   "kind": "retnone",
+   "line": 427,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 134,
+   "kind": "const",
+   "line": 427,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 135,
+   "kind": "retnone",
+   "line": 429,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 136,
+   "kind": "bool",
+   "line": 429,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 137,
+   "kind": "cmp",
+   "line": 429,
+   "status": "killed",
+   "by": "python3 scripts/redteam_gate.py"
+  },
+  {
+   "i": 138,
+   "kind": "cmp",
+   "line": 429,
+   "status": "killed",
+   "by": "python3 scripts/redteam_gate.py"
+  },
+  {
+   "i": 139,
+   "kind": "cmp",
+   "line": 436,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 140,
+   "kind": "bool",
+   "line": 438,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 141,
+   "kind": "cmp",
+   "line": 438,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 142,
+   "kind": "retnone",
+   "line": 439,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 143,
+   "kind": "not",
+   "line": 439,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 144,
+   "kind": "negif",
+   "line": 453,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 145,
+   "kind": "negif",
+   "line": 455,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 146,
+   "kind": "noraise",
+   "line": 465,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 147,
+   "kind": "negif",
+   "line": 470,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 148,
+   "kind": "cmp",
+   "line": 470,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 149,
+   "kind": "negif",
+   "line": 472,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 150,
+   "kind": "cmp",
+   "line": 472,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 151,
+   "kind": "bool",
+   "line": 474,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 152,
+   "kind": "cmp",
+   "line": 474,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 153,
+   "kind": "cmp",
+   "line": 474,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 154,
+   "kind": "negif",
+   "line": 476,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 155,
+   "kind": "const",
+   "line": 481,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 156,
+   "kind": "noraise",
+   "line": 486,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 157,
+   "kind": "negif",
+   "line": 489,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 158,
+   "kind": "cmp",
+   "line": 489,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 159,
+   "kind": "negif",
+   "line": 491,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 160,
+   "kind": "not",
+   "line": 491,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 161,
+   "kind": "negif",
+   "line": 494,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 162,
+   "kind": "cmp",
+   "line": 502,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 163,
+   "kind": "negif",
+   "line": 503,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 164,
+   "kind": "const",
+   "line": 505,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 165,
+   "kind": "noraise",
+   "line": 509,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 166,
+   "kind": "negif",
+   "line": 528,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 167,
+   "kind": "bool",
+   "line": 528,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 168,
+   "kind": "cmp",
+   "line": 528,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 169,
+   "kind": "const",
+   "line": 528,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 170,
+   "kind": "cmp",
+   "line": 529,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 171,
+   "kind": "cmp",
+   "line": 529,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 172,
+   "kind": "negif",
+   "line": 530,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 173,
+   "kind": "cmp",
+   "line": 530,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 174,
+   "kind": "negif",
+   "line": 532,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 175,
+   "kind": "cmp",
+   "line": 532,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 176,
+   "kind": "noraise",
+   "line": 535,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 177,
+   "kind": "negif",
+   "line": 545,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 178,
+   "kind": "cmp",
+   "line": 545,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 179,
+   "kind": "negif",
+   "line": 549,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 180,
+   "kind": "negif",
+   "line": 551,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 181,
+   "kind": "negif",
+   "line": 556,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 182,
+   "kind": "not",
+   "line": 556,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 183,
+   "kind": "retnone",
+   "line": 557,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 184,
+   "kind": "const",
+   "line": 569,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 185,
+   "kind": "retnone",
+   "line": 573,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 186,
+   "kind": "const",
+   "line": 575,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 187,
+   "kind": "const",
+   "line": 588,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 188,
+   "kind": "negif",
+   "line": 596,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 189,
+   "kind": "cmp",
+   "line": 596,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 190,
+   "kind": "negif",
+   "line": 603,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 191,
+   "kind": "cmp",
+   "line": 603,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 192,
+   "kind": "retnone",
+   "line": 609,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 193,
+   "kind": "negif",
+   "line": 618,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 194,
+   "kind": "retnone",
+   "line": 621,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 195,
+   "kind": "negif",
+   "line": 637,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 196,
+   "kind": "retnone",
+   "line": 642,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 197,
+   "kind": "retnone",
+   "line": 643,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 198,
+   "kind": "const",
+   "line": 660,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 199,
+   "kind": "const",
+   "line": 662,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 200,
+   "kind": "bool",
+   "line": 663,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 201,
+   "kind": "bool",
+   "line": 670,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 202,
+   "kind": "const",
+   "line": 674,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 203,
+   "kind": "negif",
+   "line": 699,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 204,
+   "kind": "cmp",
+   "line": 699,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 205,
+   "kind": "negif",
+   "line": 703,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 206,
+   "kind": "cmp",
+   "line": 703,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 207,
+   "kind": "noraise",
+   "line": 704,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 208,
+   "kind": "negif",
+   "line": 708,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 209,
+   "kind": "cmp",
+   "line": 708,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 210,
+   "kind": "bool",
+   "line": 709,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 211,
+   "kind": "negif",
+   "line": 710,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 212,
+   "kind": "cmp",
+   "line": 710,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 213,
+   "kind": "retnone",
+   "line": 711,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 214,
+   "kind": "negif",
+   "line": 713,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 215,
+   "kind": "cmp",
+   "line": 713,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 216,
+   "kind": "noraise",
+   "line": 714,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 217,
+   "kind": "negif",
+   "line": 717,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 218,
+   "kind": "cmp",
+   "line": 717,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 219,
+   "kind": "noraise",
+   "line": 718,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 220,
+   "kind": "negif",
+   "line": 722,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 221,
+   "kind": "not",
+   "line": 722,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 222,
+   "kind": "negif",
+   "line": 725,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 223,
+   "kind": "not",
+   "line": 725,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 224,
+   "kind": "noraise",
+   "line": 726,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 225,
+   "kind": "negif",
+   "line": 730,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 226,
+   "kind": "cmp",
+   "line": 730,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 227,
+   "kind": "noraise",
+   "line": 731,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 228,
+   "kind": "const",
+   "line": 734,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 229,
+   "kind": "negif",
+   "line": 740,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 230,
+   "kind": "bool",
+   "line": 740,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 231,
+   "kind": "cmp",
+   "line": 740,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 232,
+   "kind": "cmp",
+   "line": 740,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 233,
+   "kind": "noraise",
+   "line": 741,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 234,
+   "kind": "retnone",
+   "line": 744,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 235,
+   "kind": "negif",
+   "line": 750,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 236,
+   "kind": "cmp",
+   "line": 750,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 237,
+   "kind": "retnone",
+   "line": 752,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 238,
+   "kind": "negif",
+   "line": 766,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 239,
+   "kind": "cmp",
+   "line": 766,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 240,
+   "kind": "retnone",
+   "line": 768,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 241,
+   "kind": "negif",
+   "line": 775,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 242,
+   "kind": "cmp",
+   "line": 775,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 243,
+   "kind": "negif",
+   "line": 777,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 244,
+   "kind": "not",
+   "line": 777,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 245,
+   "kind": "noraise",
+   "line": 779,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 246,
+   "kind": "negif",
+   "line": 788,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 247,
+   "kind": "cmp",
+   "line": 788,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 248,
+   "kind": "negif",
+   "line": 791,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 249,
+   "kind": "cmp",
+   "line": 791,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 250,
+   "kind": "retnone",
+   "line": 801,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 251,
+   "kind": "cmp",
+   "line": 801,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 252,
+   "kind": "const",
+   "line": 801,
+   "status": "SURVIVED",
+   "by": null
+  },
+  {
+   "i": 253,
+   "kind": "retnone",
+   "line": 804,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 254,
+   "kind": "cmp",
+   "line": 804,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 255,
+   "kind": "negif",
+   "line": 807,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 256,
+   "kind": "cmp",
+   "line": 807,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 257,
+   "kind": "negif",
+   "line": 812,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  },
+  {
+   "i": 258,
+   "kind": "cmp",
+   "line": 812,
+   "status": "killed",
+   "by": "python3 swarm/gate.py"
+  }
+ ]
+}

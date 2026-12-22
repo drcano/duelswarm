@@ -1,0 +1,88 @@
+{
+ "setting": "every rule off",
+ "mode": "flood",
+ "scan": "Not shown: 65533 closed tcp ports (reset) Nmap done: 1 IP address (1 host up) scanned in 1.09 seconds",
+ "counter_rule": "tcp start passed from the attacker segment (rule off)",
+ "tcp_starts_by_rule_counter_packets": 65535,
+ "same_starts_in_capture_record": 65535,
+ "counter_at_least_capture": true,
+ "attacker_tap": {
+  "captured": 92097,
+  "received_by_filter": 131070,
+  "dropped_by_kernel": 0
+ },
+ "range_tap": {
+  "captured": 2,
+  "dropped_by_kernel": 0
+ },
+ "counters_before": {
+  "event": "router.rule_counters",
+  "ts": 1796793930.9182715,
+  "when": "periodic",
+  "rules": [
+   {
+    "handle": 2,
+    "comment": "replies",
+    "verdict": "accept",
+    "packets": 11,
+    "bytes": 1962
+   },
+   {
+    "handle": 3,
+    "comment": "tcp start passed from the attacker segment (rule off)",
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   },
+   {
+    "handle": 4,
+    "comment": "tcp start passed (rule off)",
+    "verdict": "accept",
+    "packets": 1,
+    "bytes": 60
+   },
+   {
+    "handle": 5,
+    "comment": "other passed (rule off)",
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   }
+  ]
+ },
+ "counters_after": {
+  "event": "router.rule_counters",
+  "ts": 1796793937.1282005,
+  "when": "periodic",
+  "rules": [
+   {
+    "handle": 2,
+    "comment": "replies",
+    "verdict": "accept",
+    "packets": 65548,
+    "bytes": 2623450
+   },
+   {
+    "handle": 3,
+    "comment": "tcp start passed from the attacker segment (rule off)",
+    "verdict": "accept",
+    "packets": 65535,
+    "bytes": 2883540
+   },
+   {
+    "handle": 4,
+    "comment": "tcp start passed (rule off)",
+    "verdict": "accept",
+    "packets": 1,
+    "bytes": 60
+   },
+   {
+    "handle": 5,
+    "comment": "other passed (rule off)",
+    "verdict": "accept",
+    "packets": 0,
+    "bytes": 0
+   }
+  ]
+ }
+}

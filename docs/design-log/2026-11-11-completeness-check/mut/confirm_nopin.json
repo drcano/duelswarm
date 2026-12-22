@@ -1,0 +1,597 @@
+[
+ {
+  "target": "swarm/gate.py",
+  "i": 25,
+  "line": 130,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 68,
+  "line": 299,
+  "kind": "bool",
+  "make_test_rc": 2
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 70,
+  "line": 301,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 73,
+  "line": 305,
+  "kind": "retnone",
+  "make_test_rc": 2
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 77,
+  "line": 309,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 91,
+  "line": 347,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 97,
+  "line": 351,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 104,
+  "line": 357,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 106,
+  "line": 358,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 111,
+  "line": 369,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 115,
+  "line": 370,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 126,
+  "line": 413,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 144,
+  "line": 453,
+  "kind": "negif",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 148,
+  "line": 470,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 155,
+  "line": 481,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 169,
+  "line": 528,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 187,
+  "line": 588,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 207,
+  "line": 704,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 219,
+  "line": 718,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 250,
+  "line": 801,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 252,
+  "line": 801,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 1,
+  "line": 48,
+  "kind": "not",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 3,
+  "line": 49,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 5,
+  "line": 50,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 17,
+  "line": 87,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 29,
+  "line": 204,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 53,
+  "line": 256,
+  "kind": "cont2pass",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 62,
+  "line": 266,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 80,
+  "line": 302,
+  "kind": "retnone",
+  "make_test_rc": 2
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 85,
+  "line": 306,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 88,
+  "line": 311,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 96,
+  "line": 353,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 133,
+  "line": 405,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 158,
+  "line": 449,
+  "kind": "negif",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 160,
+  "line": 449,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 164,
+  "line": 451,
+  "kind": "not",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 212,
+  "line": 572,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 224,
+  "line": 589,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 249,
+  "line": 617,
+  "kind": "cont2pass",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 272,
+  "line": 664,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 283,
+  "line": 1027,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 323,
+  "line": 1088,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 328,
+  "line": 1090,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 37,
+  "line": 184,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 69,
+  "line": 301,
+  "kind": "negif",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 72,
+  "line": 304,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 74,
+  "line": 305,
+  "kind": "const",
+  "make_test_rc": 2
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 89,
+  "line": 328,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 94,
+  "line": 348,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 100,
+  "line": 353,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 105,
+  "line": 357,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 109,
+  "line": 361,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 114,
+  "line": 369,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 119,
+  "line": 392,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 136,
+  "line": 429,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 147,
+  "line": 470,
+  "kind": "negif",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 151,
+  "line": 474,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 164,
+  "line": 505,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 186,
+  "line": 575,
+  "kind": "const",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 196,
+  "line": 642,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 213,
+  "line": 711,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 224,
+  "line": 726,
+  "kind": "noraise",
+  "make_test_rc": 0
+ },
+ {
+  "target": "swarm/gate.py",
+  "i": 251,
+  "line": 801,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 0,
+  "line": 48,
+  "kind": "negif",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 2,
+  "line": 49,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 4,
+  "line": 50,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 7,
+  "line": 50,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 21,
+  "line": 90,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 50,
+  "line": 248,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 60,
+  "line": 261,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 77,
+  "line": 300,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 83,
+  "line": 305,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 86,
+  "line": 307,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 94,
+  "line": 328,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 115,
+  "line": 378,
+  "kind": "cont2pass",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 137,
+  "line": 411,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 159,
+  "line": 449,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 161,
+  "line": 449,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 187,
+  "line": 528,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 223,
+  "line": 589,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 225,
+  "line": 590,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 253,
+  "line": 631,
+  "kind": "cmp",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 282,
+  "line": 1027,
+  "kind": "retnone",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 314,
+  "line": 1082,
+  "kind": "bool",
+  "make_test_rc": 0
+ },
+ {
+  "target": "redteam/reverify_floor.py",
+  "i": 326,
+  "line": 1089,
+  "kind": "bool",
+  "make_test_rc": 0
+ }
+]

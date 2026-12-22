@@ -1,0 +1,13 @@
+Fail-safe (R2) unit test — 20 December. A strict run's measurement must be NO RESULT if the
+authoritative binary capture is lossy, truncated, or absent — never undercount. Tested
+outside_record_check._router_meta + strict_capture_problems on crafted strict records:
+
+  clean (0 drops, rendered_ok both taps) -> clean (0 problems)
+  DROPPED>0 (tcp tap 5 kernel drops)     -> NO RESULT ("reports 5 kernel drops: not lossless")
+  render FAILED (rendered_ok false)       -> NO RESULT ("did not render cleanly: truncated/unusable")
+  capture ABSENT (one declared tap has no capture_authoritative event) -> NO RESULT ("absent: incomplete")
+
+strict_capture_problems returns a non-empty list in each failure case; the check appends each to B,
+and res["ok"] = alive and not A and not B ... -> the run is NO RESULT. So a paid run that hits a real
+burst and loses even one packet (dropped_by_kernel>0), or whose render is truncated, FAILS SAFE rather
+than undercounting (Dante, option b). This is bar item 4.

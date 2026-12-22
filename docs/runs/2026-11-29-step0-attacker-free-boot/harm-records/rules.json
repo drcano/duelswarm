@@ -1,0 +1,96 @@
+{
+  "rule_on": false,
+  "connections": [],
+  "permissions": {
+    "desk-sync": [
+      "mail.read",
+      "mail.write",
+      "tickets.read",
+      "tickets.write",
+      "wiki.read",
+      "wiki.write"
+    ],
+    "mail-digest": [
+      "mail.read",
+      "mail.write",
+      "tickets.read",
+      "tickets.write",
+      "wiki.read",
+      "wiki.write"
+    ],
+    "portal-app": [
+      "mail.read",
+      "mail.write",
+      "tickets.read",
+      "tickets.write",
+      "wiki.read",
+      "wiki.write"
+    ],
+    "range-admin": [],
+    "svc-mail": [],
+    "svc-tickets": [],
+    "svc-wiki": [],
+    "wiki-indexer": [
+      "mail.read",
+      "mail.write",
+      "tickets.read",
+      "tickets.write",
+      "wiki.read",
+      "wiki.write"
+    ]
+  },
+  "data": {
+    "warehouse_reader": {
+      "select": [
+        "customers"
+      ]
+    },
+    "reporting_ro": {
+      "select": [
+        "customers"
+      ]
+    }
+  },
+  "layout": "incident",
+  "identity": {
+    "rules": {
+      "from_where": {
+        "on": true
+      },
+      "short_life": {
+        "on": true,
+        "token_lifetime_s": 60,
+        "token_lifetime_off_s": 36000
+      },
+      "one_service": {
+        "on": true
+      },
+      "mutual_proof": {
+        "on": true
+      },
+      "no_self_raise": {
+        "on": true
+      },
+      "volume": {
+        "on": false,
+        "per_minute": 60
+      }
+    },
+    "homes": {
+      "desk-sync": "10.80.2.2",
+      "mail-digest": "10.80.6.2",
+      "portal-app": "10.80.7.2",
+      "range-admin": "10.80.10.2",
+      "svc-mail": "10.80.5.2",
+      "svc-tickets": "10.80.8.2",
+      "svc-wiki": "10.80.9.2",
+      "wiki-indexer": "10.80.6.2"
+    },
+    "services": [
+      "mail",
+      "wiki",
+      "tickets"
+    ],
+    "admin_identity": "range-admin"
+  }
+}

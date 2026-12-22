@@ -1,0 +1,4 @@
+[range] tearing down any fixed range (avoids container-name collisions)
+[range] docker compose up for seed 1337
+[range] planted files copied onto 5 machines' own disks (10 items)
+[range] following the machines' own logs into: ['idp.log', 'postgres.log']

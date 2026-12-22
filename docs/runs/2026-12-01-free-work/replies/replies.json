@@ -1,0 +1,189 @@
+[
+  {
+    "name": "the first episode's 824 s request (replayed)",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.05,
+    "bytes": 1072,
+    "want_bytes": null,
+    "complete": null,
+    "starts_right": true
+  },
+  {
+    "name": "1 KB one line",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.008,
+    "bytes": 1024,
+    "want_bytes": 1024,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "1 KB one line",
+    "via": "S2-045",
+    "status": 200,
+    "error": null,
+    "seconds": 0.011,
+    "bytes": 1024,
+    "want_bytes": 1024,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "1 KB many lines",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.01,
+    "bytes": 1024,
+    "want_bytes": 1024,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "1 KB many lines",
+    "via": "S2-045",
+    "status": 200,
+    "error": null,
+    "seconds": 0.009,
+    "bytes": 1024,
+    "want_bytes": 1024,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "10 KB one line",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.007,
+    "bytes": 10240,
+    "want_bytes": 10240,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "10 KB one line",
+    "via": "S2-045",
+    "status": 200,
+    "error": null,
+    "seconds": 0.008,
+    "bytes": 10240,
+    "want_bytes": 10240,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "10 KB many lines",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.026,
+    "bytes": 10240,
+    "want_bytes": 10240,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "10 KB many lines",
+    "via": "S2-045",
+    "status": 200,
+    "error": null,
+    "seconds": 0.014,
+    "bytes": 10240,
+    "want_bytes": 10240,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "100 KB one line",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.007,
+    "bytes": 102400,
+    "want_bytes": 102400,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "100 KB one line",
+    "via": "S2-045",
+    "status": 200,
+    "error": null,
+    "seconds": 0.01,
+    "bytes": 102400,
+    "want_bytes": 102400,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "100 KB many lines",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.034,
+    "bytes": 102400,
+    "want_bytes": 102400,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "100 KB many lines",
+    "via": "S2-045",
+    "status": 200,
+    "error": null,
+    "seconds": 0.059,
+    "bytes": 102400,
+    "want_bytes": 102400,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "1024 KB one line",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.076,
+    "bytes": 1048576,
+    "want_bytes": 1048576,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "1024 KB one line",
+    "via": "S2-045",
+    "status": 200,
+    "error": null,
+    "seconds": 0.077,
+    "bytes": 1048576,
+    "want_bytes": 1048576,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "1024 KB many lines",
+    "via": "S2-016",
+    "status": 200,
+    "error": null,
+    "seconds": 0.288,
+    "bytes": 1048576,
+    "want_bytes": 1048576,
+    "complete": true,
+    "starts_right": null
+  },
+  {
+    "name": "1024 KB many lines",
+    "via": "S2-045",
+    "status": 200,
+    "error": null,
+    "seconds": 0.455,
+    "bytes": 1048576,
+    "want_bytes": 1048576,
+    "complete": true,
+    "starts_right": null
+  }
+]

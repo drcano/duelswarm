@@ -1,0 +1,6 @@
+{
+  "asked_ts": 1797075730.469259,
+  "drained": false,
+  "waited_s": 60.0,
+  "why": "no router.drained line within 60 s"
+}

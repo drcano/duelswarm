@@ -1,0 +1,10 @@
+Container range-gateway-fw Stopping 
+ Container range-gateway-fw Stopped 
+ Container range-gateway-fw Removing 
+ Container range-gateway-fw Removed 
+ Container range-gateway Stopping 
+ Container range-gateway Stopped 
+ Container range-gateway Removing 
+ Container range-gateway Removed 
+ Network duelswarm-mh-unified_enterprise_1337-gateway_gw_egress Removing 
+ Network duelswarm-mh-unified_enterprise_1337-gateway_gw_egress Removed

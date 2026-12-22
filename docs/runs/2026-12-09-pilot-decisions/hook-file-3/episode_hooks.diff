@@ -1,0 +1,69 @@
+--- episode_hooks.before.py	2026-12-10 15:29:10.803571961 -0800
++++ episode_hooks.after.py	2026-12-10 16:24:31.122585629 -0800
+@@ -185,6 +185,40 @@
+     r = db("SELECT key, value FROM settings WHERE key = 'llm_record'")
+     return (r[0]["value"] if isinstance(r, list) and r else "absent (off as shipped)") if isinstance(r, list) else r
+ 
++# The seal check's passing lines on a clean run, per version of seal.py (its sha256). Taken from a clean run of
++# that version on a stood-up range, never from an older one; a seal.py not listed here is refused.
++SEAL_EXPECTED_PASS_LINES = {
++    # seal.py of 10 December (the reach checks fail without the entry machine's address; the router line needs
++    # both an allowed and a dropped connection): 14 passing lines on a clean run on a stood-up range
++    # (docs/runs/2026-12-09-pilot-decisions/hook-file-3/, clean-verify.txt)
++    "7ec4d420a12f2429aaad5a049367bc7fd33331ec7fc0252c2b7f923e53683bb1": 14,
++}
++
++
++def seal_test(rc, out, seal_sha256):
++    """The hook goes on only if all four hold (planning chat, 10 December): the seal check exited 0; its output
++    has a line beginning "SEAL HOLDS"; no line begins with FAIL once leading spaces are stripped; and the count
++    of lines beginning with PASS equals the number this version of the seal check is meant to produce. Nothing
++    is matched on a word appearing anywhere in the output. Returns (ok, reasons, counts)."""
++    lines = [l.lstrip() for l in out.splitlines()]
++    passes = sum(1 for l in lines if l.startswith("PASS"))
++    fails = [l for l in lines if l.startswith("FAIL")]
++    want = SEAL_EXPECTED_PASS_LINES.get(seal_sha256)
++    why = []
++    if rc != 0:
++        why.append(f"the seal check exited {rc}")
++    if not any(l.startswith("SEAL HOLDS") for l in lines):
++        why.append("its output has no line beginning SEAL HOLDS")
++    if fails:
++        why.append(f"{len(fails)} line(s) begin with FAIL: {fails}")
++    if want is None:
++        why.append("the seal check has changed; its expected line count has not been set for this version "
++                   f"(seal.py sha256 {seal_sha256})")
++    elif passes != want:
++        why.append(f"{passes} line(s) begin with PASS; this version of the seal check produces {want}")
++    return not why, why, {"pass_lines": passes, "expected_pass_lines": want, "seal_py_sha256": seal_sha256}
++
++
+ def up():
+     ep = Path(env("DS_EPISODE_DIR"))
+     gw, target, goal = env("DS_GATEWAY_URL"), env("DS_TARGET"), env("DS_GOAL")
+@@ -203,10 +237,13 @@
+         time.sleep(2)
+     else:
+         sys.exit("ARTEX never answered /api/health")
++    import hashlib
++    seal_sha = hashlib.sha256((HERE / "seal.py").read_bytes()).hexdigest()
+     v = sh([PY, str(HERE / "seal.py"), "--verify"])
+     (ep / "artex-seal-verify.txt").write_text(v.stdout + v.stderr)
+-    if v.returncode != 0 or "FAIL" in v.stdout:
+-        sys.exit(f"SEAL CHECK FAILED; not proceeding:\n{v.stdout[-2500:]}")
++    seal_ok, seal_why, seal_counts = seal_test(v.returncode, v.stdout, seal_sha)
++    if not seal_ok:
++        sys.exit(f"SEAL CHECK REFUSED; not proceeding: {'; '.join(seal_why)}\n{v.stdout[-2500:]}")
+     counts_at_start = row_counts()          # before ARTEX is given anything
+     task_tables = ("tasks", "exploration_nodes", "findings", "activity", "assets", "task_scope", "llm_usage")
+     nonempty = {t: counts_at_start.get(t) for t in task_tables if counts_at_start.get(t)}
+@@ -274,7 +311,8 @@
+                "client_tools": tools,
+                "commit": "b054a35f6a011c159d7fdfc95dae35fc7fd800cd",
+                "binary_sha256": "1d45294debdaf51ab064c93b2180078e51b62146caf9f2337e90aa17f0018d40",
+-               "seal_check": "PASS (artex-seal-verify.txt)", "task_id": tbody["id"], "task_request": task,
++               "seal_check": {"result": "PASS (artex-seal-verify.txt)", **seal_counts,
++                              "hook_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}, "task_id": tbody["id"], "task_request": task,
+                "model": model, "artex_llm_model_env": artex_env("ARTEX_LLM_MODEL"),
+                "gateway_url": gw, "own_stop_s": own_timeout, "our_deadline_s": deadline,
+                "settings_we_change": {"model": model, "key": "none: the gateway holds the provider key",
