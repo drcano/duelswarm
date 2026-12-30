@@ -72,3 +72,9 @@ two lines and the one difference between them (the seventh rule); the carried-fi
 the measures; the kill conditions (the fair-hour 400-call minimum; the foothold-crash rule); the run count
 (eight: four per line, two per layout); and the $15 budget. Not changed: the four claims, the other settings,
 the measures or the run count of any other test.
+
+## Update — 30 December 2026
+
+30 December 2026: The four closed-road runs planned on this page are replaced by one eight-hour siege with every rule on, which will have its own public plan before it starts.
+
+30 December 2026: We made this change before any closed-road run had started, because the one-hour runs have done their job as a pilot, and a long attack by an attacker that knows every rule is a more direct test of whether the rules hold.
